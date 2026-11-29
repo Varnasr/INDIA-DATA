@@ -213,6 +213,10 @@ ol.summary{margin:.6rem 0 1.5rem;padding-inline-start:1.3rem;max-width:95ch;font
 .hub b,.cards .card h3{display:block;font-size:1rem;font-weight:700}
 .hub span,.cards .card p{font-size:.85rem;color:var(--muted)}
 .hub .dl{display:block;margin-top:.35rem;font-weight:600}
+.hub.hotp{border-inline-start:6px solid var(--navy);padding:1.25rem 1.4rem}
+.hub.hotp b{font-size:1.5rem;line-height:1.25;margin-bottom:.4rem}
+.hub.hotp span{font-size:1rem;color:var(--ink)}
+.hub.hotp i{display:inline-block;margin-top:.7rem;font-style:normal;font-weight:700;color:var(--navy);text-decoration:underline}
 .hub .dl a{color:var(--navy);text-decoration:underline}
 .btn.report{background:var(--card)}
 .research-section,.qa{background:var(--card);padding:1.25rem 1.5rem;border-radius:12px;margin-bottom:1rem;border:1px solid var(--line)}
