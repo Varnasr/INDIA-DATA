@@ -69,7 +69,7 @@ def feed(cfg):
     rows = [(e['date'], 0, e) for e in U] + [(i['week_ending'], 1, i) for i in G]
     for _, kind, e in sorted(rows, key=lambda r: (r[0], r[1]), reverse=True):
         if kind == 1:
-            items = ''.join('<li><a href="%s%s">%s</a>. %s</li>' % (url, html.escape(p['link']), html.escape(p['label']), html.escape(p['text']))
+            items = ''.join('<li><a href="%s%s">%s</a>. %s</li>' % ('' if p['link'].startswith('http') else url, html.escape(p['link']), html.escape(p['label']), html.escape(p['text']))
                             for p in e['paragraphs'])
             out += ['  <entry>',
                     '    <title>Week ending %s</title>' % long_date(e['week_ending']),
@@ -80,7 +80,7 @@ def feed(cfg):
                     '    <content type="html">%s</content>' % html.escape('<ul>%s</ul>' % items),
                     '  </entry>']
             continue
-        items = ''.join('<li>%s</li>' % ('<a href="%s%s">%s</a>' % (url, html.escape(it[1]), html.escape(it[0])) if it[1] else html.escape(it[0]))
+        items = ''.join('<li>%s</li>' % ('<a href="%s%s">%s</a>' % ('' if it[1].startswith('http') else url, html.escape(it[1]), html.escape(it[0])) if it[1] else html.escape(it[0]))
                         for it in e['items'])
         first = e['items'][0][0] if e['items'] else ''
         title = '%s: %d %s' % (long_date(e['date']), len(e['items']), 'addition' if len(e['items']) == 1 else 'additions')
