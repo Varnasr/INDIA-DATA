@@ -94,3 +94,9 @@ main{padding-top:0}
 /* the pagination plugin fades Previous and Next to 30% until hovered,
    which takes their ink under 2:1 */
 .docsify-pagination-container .pagination-item,.docsify-pagination-container .pagination-item *{opacity:1!important}
+/* headings scale with the screen: at the theme's fixed size "documentation"
+   did not fit a phone and broke mid-word */
+:root{--heading-h1-font-size:clamp(1.6rem,1.15rem + 2.2vw,2.4rem);--heading-h2-font-size:clamp(1.3rem,1.05rem + 1.2vw,1.75rem);--heading-h3-font-size:clamp(1.1rem,1rem + .6vw,1.35rem)}
+.markdown-section h1,.markdown-section h2,.markdown-section h3,.markdown-section h4{line-height:1.25;overflow-wrap:normal;word-break:normal;hyphens:manual}
+.markdown-section h1{margin-bottom:.6em}
+@media (max-width:768px){.markdown-section{padding-left:16px;padding-right:16px}}
