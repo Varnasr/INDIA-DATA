@@ -357,7 +357,7 @@ def cite_block(out, meta):
     (scripts/stamp.py) and a date; sir.js puts today's date in its place."""
     title = re.sub(r':\s*%s$' % re.escape(CFG['title']), '', meta['title'])
     when = BF.long_date(LATEST)
-    ref = ('%s. "%s." <i>Off the Roll: %s</i>, %s. %s%s. Build <span class="cite-build"></span>, %s. Accessed <span class="cite-acc">%s</span>.'
+    ref = ('%s. "%s." <i>%s</i>, %s. %s%s. Build <span class="cite-build"></span>, %s. Accessed <span class="cite-acc">%s</span>.'
            % (html.escape(CITE_AUTHOR), html.escape(title), html.escape(CFG['title']), html.escape(CFG['credit']), CFG['url'],
               html.escape(out if out != '404.html' else ''), when, when))
     return ('<details class="cite"><summary>Cite this page</summary>'

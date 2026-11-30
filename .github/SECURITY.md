@@ -26,7 +26,7 @@ See [LICENSE](../LICENSE). The code is MIT. The analysis, charts, maps and
 tables are CC BY 4.0, which allows reuse with credit. Third-party data keeps its
 publishers' terms.
 
-A fork must keep the credit to "SIR analysis for India, ImpactMojo" and the
+A fork must keep the credit to "Off the Roll, ImpactMojo" and the
 credit to the official sources. A fork must not present these figures as its own
 research, remove the notes on what a count cannot show, or add voter-level lists
 (names or EPIC numbers) to the repository. This project publishes aggregate

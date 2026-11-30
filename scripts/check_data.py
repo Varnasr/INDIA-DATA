@@ -685,7 +685,7 @@ def _digest():
             src = os.path.join(ROOT, 'site', 'pages', path, 'index.html')
             assert path.endswith('/') and os.path.exists(src), '%s: %s is not a page' % (w, p['link'])
             title = json.loads(re.match(r'<!--page (\{.*?\}) -->', open(src, encoding='utf-8').read()).group(1))['title']
-            name = re.sub(r'(, All India|: SIR analysis for India)$', '', title)
+            name = re.sub(r'(, All India|: Off the Roll)$', '', title)
             assert p['label'] == name, '%s: %s is labelled "%s", and the page is "%s"' % (w, p['link'], p['label'], name)
             if frag:
                 built = _page_with_scripts(os.path.join(ROOT, path, 'index.html'))

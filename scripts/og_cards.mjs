@@ -99,7 +99,7 @@ body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"
 .l1{font-size:38px;line-height:1.25;margin-top:16px;max-width:1040px}
 .l2{font-size:30px;color:var(--muted);margin-top:18px}
 </style></head><body data-theme="light"><div class="band ${place[c[0]].band}"></div><div class="c">
-<div class="k">SIR analysis for India</div><div class="pl"${c[1].length > 30 ? ' style="font-size:44px;margin-bottom:26px"' : ''}>${esc(c[1])}</div>
+<div class="k">Off the Roll</div><div class="pl"${c[1].length > 30 ? ' style="font-size:44px;margin-bottom:26px"' : ''}>${esc(c[1])}</div>
 <div class="big">${esc(c[2])}</div><div class="l1">${esc(c[3])}</div><div class="l2">${esc(c[4])}</div></div></body></html>`;
 
 const port = 8700 + Math.floor(Math.random() * 200);
