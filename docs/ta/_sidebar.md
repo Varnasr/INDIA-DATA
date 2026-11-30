@@ -1,7 +1,5 @@
 <!-- Written by scripts/build_site.py from docs/ta/SUMMARY.md. Edit that file. -->
 
-[English](/README.md) · [हिन्दी](/hi/README.md) · [اردو](/ur/README.md) · [বাংলা](/bn/README.md) · [தமிழ்](/ta/README.md) · [తెలుగు](/te/README.md)
-
 - [வரவேற்பு](/ta/README.md)
 
 - **வாசகர்களுக்கு**
@@ -27,16 +25,16 @@
   - [தரவுக் கோப்புகளும் வடிவங்களும்](/ta/journalists/data-formats.md)
   - [திருத்தக் கொள்கை](/ta/journalists/corrections-policy.md)
 
-- **பராமரிப்பாளர்களுக்கு (ஆங்கிலத்தில்)**
-  - [கட்டமைப்பு](/maintainers/architecture.md)
-  - [சரிபார்ப்புகளும் CI யும்](/maintainers/checks-and-ci.md)
-  - [வரிசைப்படுத்துதலும் வெளியிடுதலும்](/maintainers/deploy-and-publish.md)
-  - [ஓர் இறுதி வாக்காளர் பட்டியலைச் சேர்த்தல்](/maintainers/adding-a-final-roll.md)
-  - [ஒரு சுருக்கத் திருத்த வரைவைச் சேர்த்தல்](/maintainers/adding-a-draft-roll.md)
-  - [ஒரு சர்ச்சைப் பதிவையும் பிற ஆய்வுப் பதிவுகளையும் சேர்த்தல்](/maintainers/adding-research-items.md)
-  - [மொழிபெயர்ப்புகள்](/maintainers/translations.md)
-  - [எழுத்து விதிகள்](/maintainers/writing-rules.md)
-  - [தனியுரிமை விதிகள்](/maintainers/privacy-rules.md)
+- **பராமரிப்பாளர்களுக்கு**
+  - [கட்டமைப்பு](/ta/maintainers/architecture.md)
+  - [சரிபார்ப்புகளும் CI யும்](/ta/maintainers/checks-and-ci.md)
+  - [வரிசைப்படுத்துதலும் வெளியிடுதலும்](/ta/maintainers/deploy-and-publish.md)
+  - [ஓர் இறுதி வாக்காளர் பட்டியலைச் சேர்த்தல்](/ta/maintainers/adding-a-final-roll.md)
+  - [ஒரு சுருக்கத் திருத்த வரைவைச் சேர்த்தல்](/ta/maintainers/adding-a-draft-roll.md)
+  - [ஒரு சர்ச்சைப் பதிவையும் பிற ஆய்வுப் பதிவுகளையும் சேர்த்தல்](/ta/maintainers/adding-research-items.md)
+  - [மொழிபெயர்ப்புகள்](/ta/maintainers/translations.md)
+  - [எழுத்து விதிகள்](/ta/maintainers/writing-rules.md)
+  - [தனியுரிமை விதிகள்](/ta/maintainers/privacy-rules.md)
 
 - **பற்றி**
   - [உரிமம்](/ta/about/licence.md)

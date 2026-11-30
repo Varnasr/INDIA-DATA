@@ -1,7 +1,5 @@
 <!-- Written by scripts/build_site.py from docs/bn/SUMMARY.md. Edit that file. -->
 
-[English](/README.md) · [हिन्दी](/hi/README.md) · [اردو](/ur/README.md) · [বাংলা](/bn/README.md) · [தமிழ்](/ta/README.md) · [తెలుగు](/te/README.md)
-
 - [স্বাগত](/bn/README.md)
 
 - **পাঠকদের জন্য**
@@ -27,16 +25,16 @@
   - [ডেটা ফাইল ও ফরম্যাট](/bn/journalists/data-formats.md)
   - [সংশোধনের নীতি](/bn/journalists/corrections-policy.md)
 
-- **রক্ষণাবেক্ষণকারীদের জন্য (ইংরেজিতে)**
-  - [স্থাপত্য](/maintainers/architecture.md)
-  - [যাচাই ও CI](/maintainers/checks-and-ci.md)
-  - [ডিপ্লয় ও প্রকাশ](/maintainers/deploy-and-publish.md)
-  - [একটি চূড়ান্ত ভোটার তালিকা যোগ করা](/maintainers/adding-a-final-roll.md)
-  - [সংক্ষিপ্ত সংশোধনের একটি খসড়া যোগ করা](/maintainers/adding-a-draft-roll.md)
-  - [বিরোধের একটি এন্ট্রি ও অন্যান্য গবেষণা করা এন্ট্রি যোগ করা](/maintainers/adding-research-items.md)
-  - [অনুবাদ](/maintainers/translations.md)
-  - [লেখার নিয়ম](/maintainers/writing-rules.md)
-  - [গোপনীয়তার নিয়ম](/maintainers/privacy-rules.md)
+- **রক্ষণাবেক্ষণকারীদের জন্য**
+  - [স্থাপত্য](/bn/maintainers/architecture.md)
+  - [যাচাই ও CI](/bn/maintainers/checks-and-ci.md)
+  - [ডিপ্লয় ও প্রকাশ](/bn/maintainers/deploy-and-publish.md)
+  - [একটি চূড়ান্ত ভোটার তালিকা যোগ করা](/bn/maintainers/adding-a-final-roll.md)
+  - [সংক্ষিপ্ত সংশোধনের একটি খসড়া যোগ করা](/bn/maintainers/adding-a-draft-roll.md)
+  - [বিরোধের একটি এন্ট্রি ও অন্যান্য গবেষণা করা এন্ট্রি যোগ করা](/bn/maintainers/adding-research-items.md)
+  - [অনুবাদ](/bn/maintainers/translations.md)
+  - [লেখার নিয়ম](/bn/maintainers/writing-rules.md)
+  - [গোপনীয়তার নিয়ম](/bn/maintainers/privacy-rules.md)
 
 - **সম্পর্কে**
   - [লাইসেন্স](/bn/about/licence.md)

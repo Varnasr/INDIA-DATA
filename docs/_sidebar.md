@@ -1,7 +1,5 @@
 <!-- Written by scripts/build_site.py from docs/SUMMARY.md. Edit that file. -->
 
-[English](/README.md) · [हिन्दी](/hi/README.md) · [اردو](/ur/README.md) · [বাংলা](/bn/README.md) · [தமிழ்](/ta/README.md) · [తెలుగు](/te/README.md)
-
 - [Welcome](/README.md)
 
 - **For readers**

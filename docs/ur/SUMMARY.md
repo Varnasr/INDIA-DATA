@@ -1,7 +1,5 @@
 # فہرست مضامین
 
-یہ صفحہ مشین سے ترجمہ کیا گیا ہے۔ جہاں یہ انگریزی سے مختلف ہو، وہاں انگریزی صفحہ درست ہے۔ [English](../SUMMARY.md)
-
 * [خوش آمدید](README.md)
 
 ## قارئین کے لیے
@@ -29,17 +27,17 @@
 * [ڈیٹا فائلیں اور فارمیٹ](journalists/data-formats.md)
 * [تصحیح کی پالیسی](journalists/corrections-policy.md)
 
-## منتظمین کے لیے (انگریزی میں)
+## منتظمین کے لیے
 
-* [ساخت](../maintainers/architecture.md)
-* [جانچ اور CI](../maintainers/checks-and-ci.md)
-* [ڈیپلائے اور اشاعت](../maintainers/deploy-and-publish.md)
-* [حتمی فہرست شامل کرنا](../maintainers/adding-a-final-roll.md)
-* [سمری نظرثانی کا مسودہ شامل کرنا](../maintainers/adding-a-draft-roll.md)
-* [تنازعات کا اندراج اور دوسرے تحقیق شدہ اندراجات شامل کرنا](../maintainers/adding-research-items.md)
-* [ترجمے](../maintainers/translations.md)
-* [تحریر کے قواعد](../maintainers/writing-rules.md)
-* [رازداری کے قواعد](../maintainers/privacy-rules.md)
+* [ساخت](maintainers/architecture.md)
+* [جانچ اور CI](maintainers/checks-and-ci.md)
+* [ڈیپلائے اور اشاعت](maintainers/deploy-and-publish.md)
+* [حتمی فہرست شامل کرنا](maintainers/adding-a-final-roll.md)
+* [سمری نظرثانی کا مسودہ شامل کرنا](maintainers/adding-a-draft-roll.md)
+* [تنازعات کا اندراج اور دوسرے تحقیق شدہ اندراجات شامل کرنا](maintainers/adding-research-items.md)
+* [ترجمے](maintainers/translations.md)
+* [تحریر کے قواعد](maintainers/writing-rules.md)
+* [رازداری کے قواعد](maintainers/privacy-rules.md)
 
 ## تعارف
 
