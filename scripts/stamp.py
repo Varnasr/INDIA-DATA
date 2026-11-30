@@ -22,8 +22,8 @@ Three kinds of reference:
   * the stamps in a page are taken after that, so the page's own reference
     to `i18n.js` changes when any data file does.
 
-Netlify runs this as its build command and the Pages workflow runs it before
-staging, so a deploy is always stamped and nobody has to remember. Run it by
+Netlify runs this as its build command, so a deploy is always stamped and
+nobody has to remember. Run it by
 hand to see the result locally; `--check` fails if anything is stale.
 """
 import hashlib

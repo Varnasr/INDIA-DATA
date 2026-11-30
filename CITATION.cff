@@ -1,23 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this project in your research, please cite it as below."
-type: software
-title: "INDIA-DATA: Special Intensive Revision analyses, Bihar and Hyderabad"
+message: "If you use these figures or this code, please cite them as below."
+type: dataset
+title: "Off the Roll: names left off and deleted in India's Special Intensive Revision of the electoral rolls"
 authors:
-  - family-names: Raman
-    given-names: Varna Sri
-url: "https://github.com/Varnasr/INDIA-DATA"
+  - name: ImpactMojo
+    website: "https://www.impactmojo.in/"
+url: "https://offtheroll.in/"
 repository-code: "https://github.com/Varnasr/INDIA-DATA"
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 keywords:
-  - bihar
-  - hyderabad
   - special-intensive-revision
+  - electoral-rolls
   - elections
-  - voter-rolls
-  - electoral-integrity
   - india
-  - data-analysis
-  - caste
-  - demographics
-date-released: "2026-09-29"
-
+  - election-commission
+  - voter-rolls
+date-released: "2026-11-30"

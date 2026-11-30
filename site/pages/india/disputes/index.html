@@ -140,7 +140,7 @@ Promise.all([SIR.json('data/india/disputes.json'), SIR.json('data/geo/india.json
   });
   var li = function (it) {
     var where = it.place ? esc(it.place) : esc(it.state);
-    var src = '<a href="' + esc(it.url) + '" rel="noopener">' + esc(it.outlet) + '</a>, ' + SIR.date(it.date) + ', ' + where + (it.case ? ', ' + esc(it.case) : '') + '.' +
+    var src = (it.url ? '<a href="' + esc(it.url) + '" rel="noopener">' + esc(it.outlet) + '</a>' : esc(it.outlet)) + ', ' + SIR.date(it.date) + ', ' + where + (it.case ? ', ' + esc(it.case) : '') + '.' +
       (it.kind === 'primary' ? ' <span class="tag primary">document</span>' : ' <span class="tag press">report</span>');
     return '<li id="d-' + esc(it.id) + '"><p>' + esc(it.claim) + '</p>' +
       (it.response ? '<p class="nresp">' + esc(it.response) + '</p>' : '') +
