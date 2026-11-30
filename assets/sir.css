@@ -1437,4 +1437,7 @@ footer .sister{max-width:40rem;margin:1.5rem auto .5rem}
   -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z'/%3E%3C/svg%3E") center/contain no-repeat;
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 17v5'/%3E%3Cpath d='M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z'/%3E%3C/svg%3E") center/contain no-repeat}
 .sister-badge{display:inline-block;margin:0 0 .8rem;padding:.25rem .7rem;border-radius:999px;background:var(--sister-btn);color:var(--sister-on-btn);font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-.sister .sister-btn{white-space:nowrap;max-width:100%}
+.sister p a{color:var(--sister-bar);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.sister p a:focus-visible{outline:3px solid var(--sister-ink);outline-offset:2px}
+.sister .sister-btn{max-width:100%;text-decoration:underline;text-underline-offset:3px}
+.sister .sister-btn::after{content:"\00a0\2192";white-space:nowrap}
