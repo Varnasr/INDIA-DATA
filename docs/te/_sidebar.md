@@ -1,7 +1,5 @@
 <!-- Written by scripts/build_site.py from docs/te/SUMMARY.md. Edit that file. -->
 
-[English](/README.md) · [हिन्दी](/hi/README.md) · [اردو](/ur/README.md) · [বাংলা](/bn/README.md) · [தமிழ்](/ta/README.md) · [తెలుగు](/te/README.md)
-
 - [స్వాగతం](/te/README.md)
 
 - **పాఠకుల కోసం**
@@ -27,16 +25,16 @@
   - [డేటా ఫైళ్లు, ఫార్మాట్‌లు](/te/journalists/data-formats.md)
   - [సవరణల విధానం](/te/journalists/corrections-policy.md)
 
-- **నిర్వాహకుల కోసం (ఇంగ్లీష్‌లో)**
-  - [నిర్మాణం](/maintainers/architecture.md)
-  - [తనిఖీలు, CI](/maintainers/checks-and-ci.md)
-  - [డిప్లాయ్ చేయడం, ప్రచురించడం](/maintainers/deploy-and-publish.md)
-  - [తుది జాబితాను జోడించడం](/maintainers/adding-a-final-roll.md)
-  - [సంక్షిప్త సవరణ ముసాయిదాను జోడించడం](/maintainers/adding-a-draft-roll.md)
-  - [వివాద అంశాన్ని, ఇతర పరిశోధిత అంశాలను జోడించడం](/maintainers/adding-research-items.md)
-  - [అనువాదాలు](/maintainers/translations.md)
-  - [రచనా నియమాలు](/maintainers/writing-rules.md)
-  - [గోప్యతా నియమాలు](/maintainers/privacy-rules.md)
+- **నిర్వాహకుల కోసం**
+  - [నిర్మాణం](/te/maintainers/architecture.md)
+  - [తనిఖీలు, CI](/te/maintainers/checks-and-ci.md)
+  - [డిప్లాయ్ చేయడం, ప్రచురించడం](/te/maintainers/deploy-and-publish.md)
+  - [తుది జాబితాను జోడించడం](/te/maintainers/adding-a-final-roll.md)
+  - [సంక్షిప్త సవరణ ముసాయిదాను జోడించడం](/te/maintainers/adding-a-draft-roll.md)
+  - [వివాద అంశాన్ని, ఇతర పరిశోధిత అంశాలను జోడించడం](/te/maintainers/adding-research-items.md)
+  - [అనువాదాలు](/te/maintainers/translations.md)
+  - [రచనా నియమాలు](/te/maintainers/writing-rules.md)
+  - [గోప్యతా నియమాలు](/te/maintainers/privacy-rules.md)
 
 - **గురించి**
   - [లైసెన్స్](/te/about/licence.md)

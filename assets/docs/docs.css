@@ -54,11 +54,22 @@
   --content-max-width:46rem;
 }
 body{background:var(--bg);color:var(--ink)}
-.docs-band{position:fixed;top:0;left:0;right:0;z-index:30}
-.docs-top{position:fixed;top:12px;right:0;z-index:30;padding:6px 16px;background:var(--bg);font-size:14px}
-.docs-top a{color:var(--navy)}
-main{padding-top:12px}
-.sidebar{padding-top:44px}
+.docs-band{position:fixed;top:0;left:0;right:0;z-index:40}
+/* the top bar: the site's name and the six languages, above the sidebar */
+.docs-top{position:fixed;top:12px;left:0;right:0;z-index:40;display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;min-height:48px;padding:6px 16px;background:var(--card);border-bottom:1px solid var(--line);font-size:15px}
+.docs-home{font-weight:700;color:var(--ink);text-decoration:none}
+.docs-langs{display:flex;flex-wrap:wrap;gap:2px 4px;margin-inline-start:auto}
+.docs-langs a{padding:4px 8px;border-radius:6px;color:var(--navy);text-decoration:none}
+.docs-langs a:hover{text-decoration:underline}
+.docs-langs a[aria-current]{background:var(--navy);color:var(--card);font-weight:600}
+body{padding-top:60px}
+main{padding-top:0}
+.sidebar{top:60px;padding-top:12px;height:calc(100% - 60px)}
+.sidebar-toggle{top:72px}
+.content{padding-top:12px}
+/* the notice on a translated page, as on House of the People */
+.docs-notice{margin:0 0 1.5em;padding:10px 14px;background:var(--soft);border-inline-start:4px solid var(--amber);font-size:.95rem}
+.docs-notice a{color:var(--navy);text-decoration:underline}
 .sidebar .app-name-link{color:var(--ink)}
 /* the table of contents: its title is the reader's name already, and its
    section headings are group labels */
@@ -74,7 +85,7 @@ main{padding-top:12px}
 .docs-loading{max-width:40rem;margin:5rem auto;padding:0 16px}
 .pagination-item-label,.pagination-item-subtitle{color:var(--muted)}
 .pagination-item-title{color:var(--navy)}
-@media (max-width:768px){.docs-top{top:12px;font-size:13px}}
+@media (max-width:768px){.docs-top{font-size:14px;gap:2px 8px}.docs-langs{margin-inline-start:0}.docs-langs a{padding:4px 6px}body{padding-top:84px}.sidebar{top:84px;height:calc(100% - 84px)}.sidebar-toggle{top:92px}}
 /* sir.css uses .anchor for its own copy-link buttons, hidden and 28px
    square; Docsify wraps every heading's text in a.anchor */
 .markdown-section .anchor{display:inline!important;width:auto;height:auto;margin:0;padding:0;border-radius:0;background:none;vertical-align:baseline;color:inherit;cursor:pointer}

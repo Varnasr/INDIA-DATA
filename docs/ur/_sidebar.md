@@ -1,7 +1,5 @@
 <!-- Written by scripts/build_site.py from docs/ur/SUMMARY.md. Edit that file. -->
 
-[English](/README.md) · [हिन्दी](/hi/README.md) · [اردو](/ur/README.md) · [বাংলা](/bn/README.md) · [தமிழ்](/ta/README.md) · [తెలుగు](/te/README.md)
-
 - [خوش آمدید](/ur/README.md)
 
 - **قارئین کے لیے**
@@ -27,16 +25,16 @@
   - [ڈیٹا فائلیں اور فارمیٹ](/ur/journalists/data-formats.md)
   - [تصحیح کی پالیسی](/ur/journalists/corrections-policy.md)
 
-- **منتظمین کے لیے (انگریزی میں)**
-  - [ساخت](/maintainers/architecture.md)
-  - [جانچ اور CI](/maintainers/checks-and-ci.md)
-  - [ڈیپلائے اور اشاعت](/maintainers/deploy-and-publish.md)
-  - [حتمی فہرست شامل کرنا](/maintainers/adding-a-final-roll.md)
-  - [سمری نظرثانی کا مسودہ شامل کرنا](/maintainers/adding-a-draft-roll.md)
-  - [تنازعات کا اندراج اور دوسرے تحقیق شدہ اندراجات شامل کرنا](/maintainers/adding-research-items.md)
-  - [ترجمے](/maintainers/translations.md)
-  - [تحریر کے قواعد](/maintainers/writing-rules.md)
-  - [رازداری کے قواعد](/maintainers/privacy-rules.md)
+- **منتظمین کے لیے**
+  - [ساخت](/ur/maintainers/architecture.md)
+  - [جانچ اور CI](/ur/maintainers/checks-and-ci.md)
+  - [ڈیپلائے اور اشاعت](/ur/maintainers/deploy-and-publish.md)
+  - [حتمی فہرست شامل کرنا](/ur/maintainers/adding-a-final-roll.md)
+  - [سمری نظرثانی کا مسودہ شامل کرنا](/ur/maintainers/adding-a-draft-roll.md)
+  - [تنازعات کا اندراج اور دوسرے تحقیق شدہ اندراجات شامل کرنا](/ur/maintainers/adding-research-items.md)
+  - [ترجمے](/ur/maintainers/translations.md)
+  - [تحریر کے قواعد](/ur/maintainers/writing-rules.md)
+  - [رازداری کے قواعد](/ur/maintainers/privacy-rules.md)
 
 - **تعارف**
   - [لائسنس](/ur/about/licence.md)

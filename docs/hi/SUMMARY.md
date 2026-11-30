@@ -1,7 +1,5 @@
 # विषय-सूची
 
-यह पेज मशीन से अनुवाद किया गया है। जहाँ यह अंग्रेज़ी से अलग हो, वहाँ अंग्रेज़ी पेज सही है। [English](../SUMMARY.md)
-
 * [स्वागत](README.md)
 
 ## पाठकों के लिए
@@ -29,17 +27,17 @@
 * [डेटा फ़ाइलें और फ़ॉर्मैट](journalists/data-formats.md)
 * [सुधार की नीति](journalists/corrections-policy.md)
 
-## मेंटेनरों के लिए (अंग्रेज़ी में)
+## मेंटेनरों के लिए
 
-* [संरचना](../maintainers/architecture.md)
-* [जाँच और CI](../maintainers/checks-and-ci.md)
-* [डिप्लॉय और प्रकाशन](../maintainers/deploy-and-publish.md)
-* [अंतिम सूची जोड़ना](../maintainers/adding-a-final-roll.md)
-* [संक्षिप्त पुनरीक्षण की मसौदा सूची जोड़ना](../maintainers/adding-a-draft-roll.md)
-* [विवाद की प्रविष्टि और दूसरी शोधित प्रविष्टियाँ जोड़ना](../maintainers/adding-research-items.md)
-* [अनुवाद](../maintainers/translations.md)
-* [लेखन के नियम](../maintainers/writing-rules.md)
-* [निजता के नियम](../maintainers/privacy-rules.md)
+* [संरचना](maintainers/architecture.md)
+* [जाँच और CI](maintainers/checks-and-ci.md)
+* [डिप्लॉय और प्रकाशन](maintainers/deploy-and-publish.md)
+* [अंतिम सूची जोड़ना](maintainers/adding-a-final-roll.md)
+* [संक्षिप्त पुनरीक्षण की मसौदा सूची जोड़ना](maintainers/adding-a-draft-roll.md)
+* [विवाद की प्रविष्टि और दूसरी शोधित प्रविष्टियाँ जोड़ना](maintainers/adding-research-items.md)
+* [अनुवाद](maintainers/translations.md)
+* [लेखन के नियम](maintainers/writing-rules.md)
+* [निजता के नियम](maintainers/privacy-rules.md)
 
 ## परिचय
 

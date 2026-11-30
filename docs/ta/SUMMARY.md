@@ -1,7 +1,5 @@
 # உள்ளடக்கப் பட்டியல்
 
-இந்தப் பக்கம் இயந்திரத்தால் மொழிபெயர்க்கப்பட்டது. இது ஆங்கிலத்திலிருந்து வேறுபடும் இடங்களில் ஆங்கிலப் பக்கமே சரியானது. [English](../SUMMARY.md)
-
 * [வரவேற்பு](README.md)
 
 ## வாசகர்களுக்கு
@@ -29,17 +27,17 @@
 * [தரவுக் கோப்புகளும் வடிவங்களும்](journalists/data-formats.md)
 * [திருத்தக் கொள்கை](journalists/corrections-policy.md)
 
-## பராமரிப்பாளர்களுக்கு (ஆங்கிலத்தில்)
+## பராமரிப்பாளர்களுக்கு
 
-* [கட்டமைப்பு](../maintainers/architecture.md)
-* [சரிபார்ப்புகளும் CI யும்](../maintainers/checks-and-ci.md)
-* [வரிசைப்படுத்துதலும் வெளியிடுதலும்](../maintainers/deploy-and-publish.md)
-* [ஓர் இறுதி வாக்காளர் பட்டியலைச் சேர்த்தல்](../maintainers/adding-a-final-roll.md)
-* [ஒரு சுருக்கத் திருத்த வரைவைச் சேர்த்தல்](../maintainers/adding-a-draft-roll.md)
-* [ஒரு சர்ச்சைப் பதிவையும் பிற ஆய்வுப் பதிவுகளையும் சேர்த்தல்](../maintainers/adding-research-items.md)
-* [மொழிபெயர்ப்புகள்](../maintainers/translations.md)
-* [எழுத்து விதிகள்](../maintainers/writing-rules.md)
-* [தனியுரிமை விதிகள்](../maintainers/privacy-rules.md)
+* [கட்டமைப்பு](maintainers/architecture.md)
+* [சரிபார்ப்புகளும் CI யும்](maintainers/checks-and-ci.md)
+* [வரிசைப்படுத்துதலும் வெளியிடுதலும்](maintainers/deploy-and-publish.md)
+* [ஓர் இறுதி வாக்காளர் பட்டியலைச் சேர்த்தல்](maintainers/adding-a-final-roll.md)
+* [ஒரு சுருக்கத் திருத்த வரைவைச் சேர்த்தல்](maintainers/adding-a-draft-roll.md)
+* [ஒரு சர்ச்சைப் பதிவையும் பிற ஆய்வுப் பதிவுகளையும் சேர்த்தல்](maintainers/adding-research-items.md)
+* [மொழிபெயர்ப்புகள்](maintainers/translations.md)
+* [எழுத்து விதிகள்](maintainers/writing-rules.md)
+* [தனியுரிமை விதிகள்](maintainers/privacy-rules.md)
 
 ## பற்றி
 

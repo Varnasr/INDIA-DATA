@@ -268,11 +268,14 @@ contents: `build_site.py` writes `docs/_sidebar.md` from it with addresses
 from the docs root, and `--check` fails if it is stale. `stage_site.py`
 publishes Markdown under `docs/` and nowhere else.
 
-The reader, journalist and About pages are translated into Hindi, Urdu,
-Bengali, Tamil and Telugu under `docs/<lang>/`, by machine, each page
-saying so with a link to the English. The maintainers' pages are English
-only, and each language's `SUMMARY.md` links to them. `build_site.py`
-writes one `_sidebar.md` per language, with the language links at the top;
-`DOC_LANGS` lists them. Change an English page and change its five copies
-in the same commit, or the translations say something the English no
-longer does.
+Every page is translated into Hindi, Urdu, Bengali, Tamil and Telugu
+under `docs/<lang>/`, by machine. The pages carry no notice of their own:
+`assets/docs/docs.js` puts House of the People's notice at the top of every
+translated page (machine translated, no native speaker has read it, the
+English page is the reference) with a link to the same page in English, and
+the language links in the top bar point at the same page in each language.
+`build_site.py` writes one `_sidebar.md` per language from its `SUMMARY.md`;
+`DOC_LANGS` lists them. Docsify applies an alias to its own result, so the
+English sidebar alias must not match a language folder. Change an English
+page and change its five copies in the same commit, or the translations say
+something the English no longer does.

@@ -1,7 +1,5 @@
 # সূচিপত্র
 
-এই পাতাটি যন্ত্রের মাধ্যমে অনুবাদ করা। যেখানে এটি ইংরেজি থেকে আলাদা, সেখানে ইংরেজি পাতাটিই সঠিক। [English](../SUMMARY.md)
-
 * [স্বাগত](README.md)
 
 ## পাঠকদের জন্য
@@ -29,17 +27,17 @@
 * [ডেটা ফাইল ও ফরম্যাট](journalists/data-formats.md)
 * [সংশোধনের নীতি](journalists/corrections-policy.md)
 
-## রক্ষণাবেক্ষণকারীদের জন্য (ইংরেজিতে)
+## রক্ষণাবেক্ষণকারীদের জন্য
 
-* [স্থাপত্য](../maintainers/architecture.md)
-* [যাচাই ও CI](../maintainers/checks-and-ci.md)
-* [ডিপ্লয় ও প্রকাশ](../maintainers/deploy-and-publish.md)
-* [একটি চূড়ান্ত ভোটার তালিকা যোগ করা](../maintainers/adding-a-final-roll.md)
-* [সংক্ষিপ্ত সংশোধনের একটি খসড়া যোগ করা](../maintainers/adding-a-draft-roll.md)
-* [বিরোধের একটি এন্ট্রি ও অন্যান্য গবেষণা করা এন্ট্রি যোগ করা](../maintainers/adding-research-items.md)
-* [অনুবাদ](../maintainers/translations.md)
-* [লেখার নিয়ম](../maintainers/writing-rules.md)
-* [গোপনীয়তার নিয়ম](../maintainers/privacy-rules.md)
+* [স্থাপত্য](maintainers/architecture.md)
+* [যাচাই ও CI](maintainers/checks-and-ci.md)
+* [ডিপ্লয় ও প্রকাশ](maintainers/deploy-and-publish.md)
+* [একটি চূড়ান্ত ভোটার তালিকা যোগ করা](maintainers/adding-a-final-roll.md)
+* [সংক্ষিপ্ত সংশোধনের একটি খসড়া যোগ করা](maintainers/adding-a-draft-roll.md)
+* [বিরোধের একটি এন্ট্রি ও অন্যান্য গবেষণা করা এন্ট্রি যোগ করা](maintainers/adding-research-items.md)
+* [অনুবাদ](maintainers/translations.md)
+* [লেখার নিয়ম](maintainers/writing-rules.md)
+* [গোপনীয়তার নিয়ম](maintainers/privacy-rules.md)
 
 ## সম্পর্কে
 

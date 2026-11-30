@@ -726,13 +726,13 @@ def build():
     # the documentation reader's tables of contents (docs/index.html, Docsify),
     # one per language, from the GitBook ones in docs/SUMMARY.md and
     # docs/<lang>/SUMMARY.md: the same entries, every address taken from the
-    # docs root so it resolves from any page, and the languages at the top
+    # docs root so it resolves from any page (the languages are in the
+    # reader's top bar, assets/docs/docs.js)
     langs = [('', 'English')] + [(l, n) for l, n in DOC_LANGS if os.path.exists(os.path.join(ROOT, 'docs', l, 'SUMMARY.md'))]
-    switch = ' · '.join('[%s](/%sREADME.md)' % (n, l + '/' if l else '') for l, n in langs)
     for lang, _ in langs:
         base = os.path.join(ROOT, 'docs', lang)
         summ = open(os.path.join(base, 'SUMMARY.md'), encoding='utf-8').read()
-        side = ['<!-- Written by scripts/build_site.py from docs/%sSUMMARY.md. Edit that file. -->' % (lang + '/' if lang else ''), '', switch, '']
+        side = ['<!-- Written by scripts/build_site.py from docs/%sSUMMARY.md. Edit that file. -->' % (lang + '/' if lang else ''), '']
         for line in summ.splitlines():
             m = re.match(r'^\* \[(.*?)\]\((.*?)\)', line)
             if line.startswith('## '):

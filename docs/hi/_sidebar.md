@@ -1,7 +1,5 @@
 <!-- Written by scripts/build_site.py from docs/hi/SUMMARY.md. Edit that file. -->
 
-[English](/README.md) · [हिन्दी](/hi/README.md) · [اردو](/ur/README.md) · [বাংলা](/bn/README.md) · [தமிழ்](/ta/README.md) · [తెలుగు](/te/README.md)
-
 - [स्वागत](/hi/README.md)
 
 - **पाठकों के लिए**
@@ -27,16 +25,16 @@
   - [डेटा फ़ाइलें और फ़ॉर्मैट](/hi/journalists/data-formats.md)
   - [सुधार की नीति](/hi/journalists/corrections-policy.md)
 
-- **मेंटेनरों के लिए (अंग्रेज़ी में)**
-  - [संरचना](/maintainers/architecture.md)
-  - [जाँच और CI](/maintainers/checks-and-ci.md)
-  - [डिप्लॉय और प्रकाशन](/maintainers/deploy-and-publish.md)
-  - [अंतिम सूची जोड़ना](/maintainers/adding-a-final-roll.md)
-  - [संक्षिप्त पुनरीक्षण की मसौदा सूची जोड़ना](/maintainers/adding-a-draft-roll.md)
-  - [विवाद की प्रविष्टि और दूसरी शोधित प्रविष्टियाँ जोड़ना](/maintainers/adding-research-items.md)
-  - [अनुवाद](/maintainers/translations.md)
-  - [लेखन के नियम](/maintainers/writing-rules.md)
-  - [निजता के नियम](/maintainers/privacy-rules.md)
+- **मेंटेनरों के लिए**
+  - [संरचना](/hi/maintainers/architecture.md)
+  - [जाँच और CI](/hi/maintainers/checks-and-ci.md)
+  - [डिप्लॉय और प्रकाशन](/hi/maintainers/deploy-and-publish.md)
+  - [अंतिम सूची जोड़ना](/hi/maintainers/adding-a-final-roll.md)
+  - [संक्षिप्त पुनरीक्षण की मसौदा सूची जोड़ना](/hi/maintainers/adding-a-draft-roll.md)
+  - [विवाद की प्रविष्टि और दूसरी शोधित प्रविष्टियाँ जोड़ना](/hi/maintainers/adding-research-items.md)
+  - [अनुवाद](/hi/maintainers/translations.md)
+  - [लेखन के नियम](/hi/maintainers/writing-rules.md)
+  - [निजता के नियम](/hi/maintainers/privacy-rules.md)
 
 - **परिचय**
   - [लाइसेंस](/hi/about/licence.md)
