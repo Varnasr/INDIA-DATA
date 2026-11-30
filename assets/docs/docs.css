@@ -1,0 +1,85 @@
+/* The documentation reader at /docs/: Docsify with the themeable "simple"
+   theme, painted with the site's own tokens from sir.css, so the guide
+   follows the site's light and dark themes without a second palette. */
+:root{
+  --theme-color:var(--navy);
+  --base-background-color:var(--bg);
+  --base-color:var(--ink);
+  --base-font-family:"Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;
+  --base-font-size:16px;
+  --base-line-height:1.65;
+  --heading-color:var(--ink);
+  --heading-h2-border-color:var(--line);
+  --link-color:var(--navy);
+  --link-text-decoration:underline;
+  --hr-border:1px solid var(--line);
+  --mark-background:var(--soft);
+  --code-inline-background:var(--soft);
+  --code-inline-color:var(--ink);
+  --code-theme-background:var(--soft);
+  --code-theme-text:var(--ink);
+  --blockquote-background:var(--soft);
+  --blockquote-border-color:var(--navy);
+  --table-cell-border-color:var(--line);
+  --table-head-border-color:var(--line);
+  --table-row-odd-background:var(--soft);
+  --sidebar-background:var(--card);
+  --sidebar-border-color:var(--line);
+  --sidebar-border-width:0 1px 0 0;
+  --sidebar-name-color:var(--ink);
+  --sidebar-name-font-size:1.05rem;
+  --sidebar-name-font-weight:700;
+  --sidebar-name-text-align:left;
+  --sidebar-nav-link-color:var(--ink);
+  --sidebar-nav-link-color--active:var(--red);
+  --sidebar-nav-link-font-weight:400;
+  --sidebar-nav-strong-color:var(--muted);
+  --sidebar-nav-pagelink-background:none;
+  --sidebar-nav-pagelink-background--active:none;
+  --sidebar-nav-pagelink-background--collapse:none;
+  --sidebar-nav-pagelink-background--loaded:none;
+  --sidebar-nav-pagelink-padding:0;
+  --sidebar-toggle-background:var(--card);
+  --sidebar-toggle-icon-color:var(--ink);
+  --search-input-background-color:var(--bg);
+  --search-input-border-color:var(--line);
+  --search-input-placeholder-color:var(--muted);
+  --search-result-heading-color:var(--navy);
+  --search-result-item-border-color:var(--line);
+  --search-result-keyword-background:var(--soft);
+  --search-result-keyword-color:var(--red);
+  --search-clear-icon-color1:var(--muted);
+  --pagination-border-top:1px solid var(--line);
+  --pagination-chevron-stroke:var(--muted);
+  --content-max-width:46rem;
+}
+body{background:var(--bg);color:var(--ink)}
+.docs-band{position:fixed;top:0;left:0;right:0;z-index:30}
+.docs-top{position:fixed;top:12px;right:0;z-index:30;padding:6px 16px;background:var(--bg);font-size:14px}
+.docs-top a{color:var(--navy)}
+main{padding-top:12px}
+.sidebar{padding-top:44px}
+.sidebar .app-name-link{color:var(--ink)}
+/* the table of contents: its title is the reader's name already, and its
+   section headings are group labels */
+.sidebar-nav h1{display:none}
+.sidebar-nav h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:1.4em 0 .4em;border:0;padding:0}
+.sidebar-nav ul{margin:0;padding:0;list-style:none}
+.sidebar-nav li{margin:.15em 0}
+.sidebar-nav li a{text-decoration:none}
+.sidebar-nav li.active>a{color:var(--red);font-weight:600}
+.markdown-section a{color:var(--navy);text-decoration:underline}
+.markdown-section code{color:var(--ink);background:var(--soft)}
+.markdown-section table{display:block;overflow-x:auto}
+.docs-loading{max-width:40rem;margin:5rem auto;padding:0 16px}
+.pagination-item-label,.pagination-item-subtitle{color:var(--muted)}
+.pagination-item-title{color:var(--navy)}
+@media (max-width:768px){.docs-top{top:12px;font-size:13px}}
+/* sir.css uses .anchor for its own copy-link buttons, hidden and 28px
+   square; Docsify wraps every heading's text in a.anchor */
+.markdown-section .anchor{display:inline!important;width:auto;height:auto;margin:0;padding:0;border-radius:0;background:none;vertical-align:baseline;color:inherit;cursor:pointer}
+.markdown-section .anchor span{color:var(--ink)}
+.markdown-section h2{border-inline-start:0;padding-inline-start:0}
+/* the pagination plugin fades Previous and Next to 30% until hovered,
+   which takes their ink under 2:1 */
+.docsify-pagination-container .pagination-item,.docsify-pagination-container .pagination-item *{opacity:1!important}

@@ -54,6 +54,9 @@
 /dnhdd/*
   Content-Security-Policy: frame-ancestors 'none'
   X-Frame-Options: DENY
+/docs/*
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Frame-Options: DENY
 /downloads/*
   Content-Security-Policy: frame-ancestors 'none'
   X-Frame-Options: DENY
