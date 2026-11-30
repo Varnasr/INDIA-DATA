@@ -1422,15 +1422,12 @@ body.embed .emcredit{margin:0;padding:.5rem 1rem 1rem;color:var(--muted);font-si
 .statesum .ssrecent li{margin-bottom:.5rem}
 .statesum .sslinks{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;list-style:none;padding:0;margin-top:.8rem}
 [dir="rtl"] .statesum{border-left:1px solid var(--line);border-right:4px solid var(--navy)}
-.hotp-banner{display:grid;grid-template-columns:1fr auto;gap:.6rem 2rem;align-items:center;background:var(--ink);color:var(--on-ink);border-radius:14px;padding:1.75rem 2rem;margin:1.5rem 0 1.25rem;text-decoration:none;box-shadow:0 6px 20px var(--shadow)}
-.hotp-banner b{grid-column:1;font-family:var(--serif);font-size:2.1rem;line-height:1.15;font-weight:700}
-.hotp-banner span{grid-column:1;font-size:1.08rem;line-height:1.55;max-width:50rem}
-.hotp-banner i{grid-column:2;grid-row:1/span 2;font-style:normal;font-weight:700;font-size:1.08rem;padding:.85rem 1.4rem;border:2px solid var(--on-ink);border-radius:10px;white-space:nowrap}
-.hotp-banner:hover i{background:var(--on-ink);color:var(--ink)}
-.hotp-banner:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-@media (max-width:699px){.hotp-banner{grid-template-columns:1fr;padding:1.3rem 1.2rem}.hotp-banner b{font-size:1.65rem}.hotp-banner i{grid-column:1;grid-row:auto;justify-self:start;white-space:normal}}
-footer .hotp-foot{display:block;max-width:34rem;margin:1.4rem auto .4rem;padding:1.1rem 1.3rem;background:var(--ink);color:var(--on-ink);border-radius:12px;text-decoration:none;text-align:center}
-footer .hotp-foot b{display:block;font-family:var(--serif);font-size:1.6rem;line-height:1.2}
-footer .hotp-foot span{display:block;margin-top:.35rem;font-size:1rem;line-height:1.45}
-footer .hotp-foot:hover b{text-decoration:underline}
-footer .hotp-foot:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+:root{--sister-bg:#10291f;--sister-ink:#f3efe6;--sister-bar:#f2b53c;--sister-btn:#f2b53c;--sister-on-btn:#1a1408}
+.sister{background:var(--sister-bg);color:var(--sister-ink);border-inline-start:8px solid var(--sister-bar);border-radius:10px;padding:1.6rem 1.8rem;margin:1.5rem 0 1.25rem;text-align:start}
+.sister p{margin:0 0 1.1rem;font-size:1.3rem;line-height:1.45;max-width:44rem;color:var(--sister-ink)}
+.sister .sister-btn{display:inline-block;background:var(--sister-btn);color:var(--sister-on-btn);font-weight:700;font-size:1.1rem;padding:.8rem 1.4rem;border-radius:10px;text-decoration:none}
+.sister .sister-btn:hover{text-decoration:underline}
+.sister .sister-btn:focus-visible{outline:3px solid var(--sister-ink);outline-offset:3px}
+footer .sister{max-width:40rem;margin:1.5rem auto .5rem}
+@media (max-width:699px){.sister{padding:1.3rem 1.2rem}.sister p{font-size:1.12rem}}
