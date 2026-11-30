@@ -504,10 +504,10 @@ def shell(out, meta, content, scripts):
         fab = ('<a class="fab fab-share" href="%sshare/">%s<span>Share a list</span></a>' % (root, svg(ICONS['i24']))) + fab
     fab = '<div class="fabs">%s</div>' % fab if fab else ''
     footer = ('<footer data-i18n-each><span>Research by <a href="%s">%s</a>. Only totals are published. No name or EPIC number is.</span>'
-              ' · <a href="%s#why-this-site-exists">About this site</a> · <a href="%shelp/">Left off the roll? What to do</a> · <a href="%sdownloads/%s">Downloads</a> · <a href="%sshare/">Share a list</a> · <a href="%ssupport/">Support our work</a> · <a href="%sterms/">Terms and privacy</a> · <a href="%supdates/">What\'s new</a> · <a href="%sfeed.xml">Follow by feed</a> · <a href="%scorrections/">Corrections</a> · <a href="%sfeedback/?from=%s">Feedback</a>'
+              ' · <a href="%s#why-this-site-exists">About this site</a> · <a href="%shelp/">Left off the roll? What to do</a> · <a href="%sdownloads/%s">Downloads</a> · <a href="%sshare/">Share a list</a> · <a href="%ssupport/">Support our work</a> · <a href="%sterms/">Terms and privacy</a> · <a href="%supdates/">What\'s new</a> · <a href="%sfeed.xml">Follow by feed</a> · <a href="%scorrections/">Corrections</a> · <a href="%sdocs/">Documentation</a> · <a href="%sfeedback/?from=%s">Feedback</a>'
               ' · <a href="mailto:%s">%s</a>'
               '<div class="sister"><p><a href="https://varnasr.github.io/house-of-the-people/">House of the People</a>, also from ImpactMojo, shows who gets India\'s seats in Parliament and what the delimitation bills before Parliament would change.</p><a class="sister-btn" href="https://varnasr.github.io/house-of-the-people/">Visit House of the People</a></div>'
-              '<p class="credit" lang="en" dir="ltr" data-no-i18n>@@CREDIT@@</p></footer>' % (CFG['credit_url'], html.escape(CFG['credit']), root or './', root, root, '#w-' + book if book else '', root, root, root, root, root, root, root, urllib.parse.quote(here or 'home', safe=''), CFG['email'], CFG['email']))
+              '<p class="credit" lang="en" dir="ltr" data-no-i18n>@@CREDIT@@</p></footer>' % (CFG['credit_url'], html.escape(CFG['credit']), root or './', root, root, '#w-' + book if book else '', root, root, root, root, root, root, root, root, urllib.parse.quote(here or 'home', safe=''), CFG['email'], CFG['email']))
     footer = footer.replace('@@CREDIT@@', CREDIT_LINE)
     # On a phone the header's Downloads button is inside the menu, and the
     # footer link opened the downloads page at its top, where the first button
@@ -719,6 +719,17 @@ def build():
     import stage_site
     pub = [f for f in stage_site.published() if f != 'data/index.json']
     put(os.path.join(ROOT, 'data', 'index.json'), BF.data_index(CFG, pub, {f: os.path.getsize(os.path.join(ROOT, f)) for f in pub}), compare_unstamped=False)
+    # the documentation reader's table of contents (docs/index.html, Docsify),
+    # from the GitBook one in docs/SUMMARY.md: the same entries, with every
+    # address taken from the docs root, so it resolves from any page
+    summ = open(os.path.join(ROOT, 'docs', 'SUMMARY.md'), encoding='utf-8').read()
+    side = ['<!-- Written by scripts/build_site.py from docs/SUMMARY.md. Edit that file. -->', '']
+    for line in summ.splitlines():
+        if line.startswith('## '):
+            side += ['', '- **%s**' % line[3:].strip()]
+        elif line.startswith('* ['):
+            side.append(re.sub(r'^\* \[(.*?)\]\((?!/|https?:)(.*?)\)', r'  - [\1](/\2)', line) if side[-1].startswith(('- **', '  - ')) else re.sub(r'^\* \[(.*?)\]\((?!/|https?:)(.*?)\)', r'- [\1](/\2)', line))
+    put(os.path.join(ROOT, 'docs', '_sidebar.md'), '\n'.join(side).rstrip() + '\n', compare_unstamped=False)
     put(os.path.join(ROOT, '_headers'), BF.headers(stage_site.PUBLIC_DIRS, stage_site.ROOT_FILES), compare_unstamped=False)
     for h, body in sorted(page_js.items()):
         put(os.path.join(PAGE_JS, h + '.js'), body.strip('\n') + '\n', compare_unstamped=False)

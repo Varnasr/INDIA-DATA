@@ -253,3 +253,17 @@ The key and the password are the Netlify environment variables `IYCC_KEY` and
 signs everyone out. The text is kept in the owner's Claude Docs note and is
 re-encrypted from there when it changes. Nothing links to the page, and it sends
 `noindex`.
+
+## Documentation
+
+`docs/` is the guide for readers, journalists and maintainers, and it is
+published at `/docs/`, linked from every footer. `docs/index.html` is a
+Docsify reader, the same arrangement as JanVayu and ImpactMojo: it reads the
+Markdown in the browser. Docsify, its search and pagination plugins and the
+themeable "simple" theme are copied into `assets/docs/` (licences in
+`LICENSES.txt`), because the policy allows no inline script and no CDN but
+cdnjs; `assets/docs/docs.js` holds the settings and `docs.css` paints the
+theme with the tokens from `sir.css`. Edit `docs/SUMMARY.md` for the table of
+contents: `build_site.py` writes `docs/_sidebar.md` from it with addresses
+from the docs root, and `--check` fails if it is stale. `stage_site.py`
+publishes Markdown under `docs/` and nowhere else.

@@ -8,7 +8,7 @@ The site publishes counts only. No name, EPIC number or address of any elector i
 
 ## Documentation
 
-The documentation is in [`docs/`](docs/README.md), as a GitBook folder with its table of contents in [`docs/SUMMARY.md`](docs/SUMMARY.md).
+The documentation is published at [offtheroll.in/docs](https://offtheroll.in/docs/), linked from every page's footer. Its source is [`docs/`](docs/README.md), with the table of contents in [`docs/SUMMARY.md`](docs/SUMMARY.md).
 
 - Readers can start with [using the site](docs/readers/using-the-site.md), [what to do if you were left off](docs/readers/what-to-do-now.md), and a guide to each part of the site.
 - Journalists and researchers can start with [the words we use](docs/journalists/words-we-use.md), [sources and checking](docs/journalists/sources-and-checking.md), [citing and reusing](docs/journalists/citing-and-reuse.md) and [data formats](docs/journalists/data-formats.md).
