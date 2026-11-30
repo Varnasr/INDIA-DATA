@@ -1,83 +1,45 @@
-# INDIA-DATA: Special Intensive Revision analyses
+# Off the Roll
 
-Who was struck off India's electoral rolls in the 2025-26 Special Intensive
-Revision: across India, in Bihar, in five Old City constituencies of
-Hyderabad, in Tamil Nadu, Karnataka, West Bengal and Kerala. Static
-site at [offtheroll.in](https://offtheroll.in), by ImpactMojo. Every page is built
-from `site/` by `scripts/build_site.py`.
+[Off the Roll](https://offtheroll.in) counts the names left off and deleted from India's electoral rolls in the Special Intensive Revision of 2025 and 2026, state by state, from the lists and tables the Election Commission and the Chief Electoral Officers published. It is published by [ImpactMojo](https://www.impactmojo.in/). This repository holds the site's sources, data, build scripts and checks.
 
-| Page | What it covers |
-|---|---|
-| [`/`](https://offtheroll.in/) | What the site is, why it exists, how to read it, and who made it (ImpactMojo) |
-| [`/india/`](https://offtheroll.in/india/) | All India: the reasons recorded for 13.39 crore names left off the draft rolls, state by state, with a source for every row |
-| [`/bihar/`](https://offtheroll.in/bihar/) | The Bihar dashboard: twelve tabs of charts and the table of all 243 constituencies |
-| `/bihar/explorer/` | Explorer: 69,10,559 names removed across 243 constituencies and 77,837 booths, every seat and every booth |
-| `/bihar/results/` | Deletions against the 2020, 2024 and 2025 results, within seats and across them |
-| `/bihar/border/`, `/bihar/districts/` | Nepal and Bengal border seats; district economy and census against deletions |
-| `/bihar/people/` | Gender, religion as a range, caste under two classifications with bounds |
-| `/bihar/faq/` | Questions and answers: the criticisms put to the analysis, answered from the lists |
-| `/bihar/method/` | Sources, how the lists were prepared, research questions |
-| [`/hyderabad/`](https://offtheroll.in/hyderabad/) | The Hyderabad dashboard: 6,62,063 of 16,57,207 electors struck off in Charminar, Yakutpura, Malakpet, Chandrayangutta and Bahadurpura, in ten tabs |
-| `/hyderabad/explorer/` | Any constituency, any of its 1,158 polling parts |
-| `/hyderabad/people/`, `/parts/`, `/hearings/`, `/faq/`, `/method/` | Rates by age, sex, religion and 2002 linkage within parts; part outliers; hearings; fourteen research questions |
-| [`/tamilnadu/`](https://offtheroll.in/tamilnadu/) | Tamil Nadu: 97,37,831 names left off the draft roll in 234 constituencies, by district and reason, and what the final roll put back |
-| [`/karnataka/`](https://offtheroll.in/karnataka/) | Karnataka: 1,07,96,339 names left off the draft roll in 34 districts, by reason, with Bengaluru's four districts and the roll of 25 September |
-| [`/westbengal/`](https://offtheroll.in/westbengal/) | West Bengal: the state's removals and adjudication, and the fall in the roll from 2024 to the 2026 election in 294 constituencies, against the result |
-| [`/kerala/`](https://offtheroll.in/kerala/) | Kerala: the fall in the roll from January 2025 to the draft and the election in 140 constituencies, women's share, and the 2026 result |
-| `/tamilnadu/elections/`, `/faq/`, `/method/` | Removals against the 2026 margins and by the party that won, read against each seat's district |
+On 30 November 2026 the site covered all India and 33 states and union territories. Thirteen have an analysis of their own (Bihar, Telangana with Hyderabad's Old City, Tamil Nadu, Karnataka, West Bengal, Kerala, Rajasthan, Uttar Pradesh, Delhi, Maharashtra, Gujarat, Uttarakhand and Assam), and twenty share one page design. Where a state published its figures by constituency or district, each has its own page. The site also follows the special summary revision with 1 January 2027 as the qualifying date, the court cases, protests and RTI replies about the revision, and what electors can do in each state at the stage its revision has reached.
 
-## Reports
+The site publishes counts only. No name, EPIC number or address of any elector is published, committed or linked.
 
-The full reports, in the structure of the Sabar Institute's SIR reports, are
-in `reports/` as PDF and are linked from every page:
-`bihar-sir-2025-report` and `hyderabad-old-city-sir-2026-report`. Rebuild with
-`scripts/reports/build.sh`, which also writes the two slide decks
-(`bihar-sir-2025-deck.pptx`, `hyderabad-old-city-sir-2026-deck.pptx`).
+## Documentation
 
-## The two kinds of evidence
+The documentation is in [`docs/`](docs/README.md), as a GitBook folder with its table of contents in [`docs/SUMMARY.md`](docs/SUMMARY.md).
 
-Bihar's files hold the removed only, by booth, so the Bihar pages compare shares
-of the removed against the roll and the census. Hyderabad's files hold every
-elector on the pre-revision roll, so the Hyderabad pages give true deletion
-rates for each group and compare groups inside the same polling part.
+- Readers can start with [using the site](docs/readers/using-the-site.md), [what to do if you were left off](docs/readers/what-to-do-now.md), and a guide to each part of the site.
+- Journalists and researchers can start with [the words we use](docs/journalists/words-we-use.md), [sources and checking](docs/journalists/sources-and-checking.md), [citing and reusing](docs/journalists/citing-and-reuse.md) and [data formats](docs/journalists/data-formats.md).
+- Maintainers can start with [architecture](docs/maintainers/architecture.md), [checks and CI](docs/maintainers/checks-and-ci.md), [deploying and publishing](docs/maintainers/deploy-and-publish.md), [adding a final roll](docs/maintainers/adding-a-final-roll.md) and the other guides.
 
-## Build and check
+`CLAUDE.md` is the maintainer's runbook.
+
+## Commands
 
 ```bash
 pip install -r requirements.txt
-python3 scripts/build_bihar.py        # data/bihar/raw -> data/bihar/*.json
-python3 scripts/build_hyderabad.py    # data/hyderabad/explorer.json -> summary.json, parts.json
-python3 scripts/build_tamilnadu.py    # data/tamilnadu/raw -> data/tamilnadu/*
-python3 scripts/check_data.py         # 21 checks, run by CI
-python3 scripts/verify_bihar.py       # recomputes every Bihar figure from the raw files, run by CI
-python3 scripts/check_contrast.py     # 72 colour pairs, both themes, run by CI
-python3 -m http.server 8000
+python3 scripts/check_data.py           # data checks, run by CI; rebuilds the data files with --check
+python3 scripts/add_final.py --due      # final rolls: due and recorded
+python3 scripts/add_draft.py --due      # summary-revision drafts: due and recorded
+python3 scripts/check_contrast.py       # assets/sir.css tokens, both themes
+python3 scripts/build_site.py           # every page, from site/places.json and site/pages; --check in CI
+python3 scripts/build_i18n.py           # translation pieces, from i18n/<lang>.json; after build_site, before stamp
+python3 scripts/stamp.py                # cache busting; run on every deploy
+python3 -m http.server 8000             # then open http://localhost:8000
 ```
 
-## Sources
+CI (`.github/workflows/ci.yml`) runs `check_data.py`, `verify_bihar.py`, `build_site.py --check`, `stamp.py --check`, `build_i18n.py --check`, `stage_site.py`, `check_contrast.py`, `check_i18n.py` and `check_writing.py`, and checks that every CSV under `data/` parses. [Checks and CI](docs/maintainers/checks-and-ci.md) describes each.
 
-- Bihar: CEO Bihar SIR deletion lists by booth (phase 1) and by constituency,
-  phase and sex; Form 20 booth results for 2024, reconciled to the declared
-  seat results; 2020 and 2025 Assembly results; Census 2011; Bihar caste-based
-  survey, 2 October 2023.
-- Hyderabad: CEO Telangana SIR lists for the five constituencies, September
-  2026; ECI 2023 Assembly results.
-- Tamil Nadu: CEO Tamil Nadu tables of removals by constituency and reason,
-  and of the draft and final rolls; ECI 2026 constituency results; the 2021
-  result from the ECI statistical report.
-- Karnataka: CEO Karnataka press notes of 24 August 2026 (removals by
-  district and reason, draft roll by sex) and 25 September 2026 (the roll by
-  district and sex).
-- West Bengal: CEO press note PN-05-2026; CEO rolls by AC for the 2024 Lok
-  Sabha nominations, the SIR draft and the 2026 nominations; ECI 2026 results.
-- Kerala: CEO Kerala rolls by AC of January 2025, the SIR draft and final, and
-  March 2026; ECI 2026 results.
+## Deploying
 
-Aggregates only. No names, EPIC numbers or addresses are published or committed.
+Netlify builds the site from `main` with `build_site.py`, `stamp.py` and `stage_site.py _site`, and publishes only `_site`, which holds the pages and the data they read. Scripts, raw research files, notes, `archive/` and these documents are not published. Auto-publishing is locked, so a merge goes live at the next daily publish at 20:00 IST. [Deploying and publishing](docs/maintainers/deploy-and-publish.md) has the details.
 
 ## Licence
 
-MIT for the code. Election Commission and Census data keep their original terms.
+MIT for the code. The analysis, charts, maps, tables and compiled data are under CC BY 4.0, with the credit "Off the Roll, ImpactMojo". Official data and other third-party material keep their own terms. See [`LICENSE`](LICENSE) and [Licence](docs/about/licence.md).
 
-The live site serves the pages and the aggregate JSON they read. Source files,
-scripts, notes and `archive/` are not published (`_redirects`).
+## Contact
+
+Write to info@impactmojo.in, or use the [feedback form](https://offtheroll.in/feedback/).

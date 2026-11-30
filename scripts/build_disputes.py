@@ -58,7 +58,7 @@ FROM_PROCESS = {
     'Errors and duplicates in the roll': 'errors',
     'Booth officers\' deaths and workload': 'deaths', 'Deaths families linked to hearings': 'deaths',
 }
-KEEP = ('id', 'section', 'state', 'place', 'date', 'kind', 'outlet', 'case', 'headline', 'url', 'claim', 'quote', 'response')
+KEEP = ('id', 'section', 'state', 'place', 'date', 'kind', 'outlet', 'case', 'headline', 'url', 'claim', 'quote', 'response', 'print')
 # the page's filters read these, from tags.json: the court, the parties and
 # bodies that act, the constituencies or districts named, and the issues
 TAGS = ('court', 'actors', 'places', 'issues')
@@ -135,7 +135,8 @@ def build():
     for it in items:
         if it['section'] not in known:
             raise SystemExit('FAIL - %s has no section %r' % (it['id'], it['section']))
-        if not (it['url'] and it['date'] and it['claim']):
+        # a report read in a print edition the owner supplied, not online: no address, and its outlet says so
+        if not ((it['url'] or (it.get('print') and 'print edition' in it['outlet'])) and it['date'] and it['claim']):
             raise SystemExit('FAIL - %s lacks a source, date or claim' % it['id'])
         if '—' in it['claim'] or '–' in it['claim']:
             raise SystemExit('FAIL - %s carries a dash the writing rules forbid' % it['id'])

@@ -365,7 +365,7 @@ def cite_block(out, meta):
             '<p><button type="button" class="btn cite-copy">Copy the reference</button></p></details>' % ref)
 
 
-CREDIT_LINE = ('Built and maintained by Varna Sri Raman at Pinpoint Ventures, which also takes research and advisory work. Write to <a href="mailto:hello@pinpointventures.in?subject=Enquiry%20from%20offtheroll.in">hello@pinpointventures.in</a> or message on <a href="https://wa.me/919871777110?text=Hi%20Pinpoint%20Ventures%2C%20I%20found%20you%20through%20offtheroll.in.%20I%27d%20like%20to%20discuss%20a%20research%20or%20advisory%20engagement." target="_blank" rel="noopener">WhatsApp</a>.')
+CREDIT_LINE = ('Published by <a href="https://www.impactmojo.in/">ImpactMojo</a>. Write to <a href="mailto:info@impactmojo.in?subject=Enquiry%20from%20offtheroll.in">info@impactmojo.in</a>.')
 
 
 def embed_shell(out, meta, content, scripts, place, root):

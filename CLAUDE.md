@@ -179,8 +179,9 @@ this site.
 ## Summary-revision drafts
 
 The Commission's special summary revisions (1 January 2027 qualifying date)
-publish draft rolls on 12 November 2026 in 17 states and union territories,
-23 November in West Bengal and 30 November in six more. They are the
+publish draft rolls on dates that the Commission has moved more than once
+(West Bengal's went from 23 November to 15 December). Read the current date
+for each state from `scripts/add_draft.py --due`, not from this file. They are the
 `ssr` blocks of timeline steps in `data/india/process.json`, and a later
 block naming a state replaces an earlier one.
 

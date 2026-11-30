@@ -10,7 +10,7 @@ data/india/raw/events_research/ holds two files.
 
 Only events the second reading confirmed or corrected are kept, and its
 corrections are applied. Whether an event is coming up or past is decided
-by the page on the reader's own date, so the file never goes stale on that
+by the page on the date in India, so the file never goes stale on that
 count. Events organised by political parties are listed and carry
 party: true, which the page marks. Government and Election Commission events
 are left out; their dates are on the Rules page. The build fails on any of the site's own text
