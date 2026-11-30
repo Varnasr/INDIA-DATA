@@ -267,3 +267,12 @@ theme with the tokens from `sir.css`. Edit `docs/SUMMARY.md` for the table of
 contents: `build_site.py` writes `docs/_sidebar.md` from it with addresses
 from the docs root, and `--check` fails if it is stale. `stage_site.py`
 publishes Markdown under `docs/` and nowhere else.
+
+The reader, journalist and About pages are translated into Hindi, Urdu,
+Bengali, Tamil and Telugu under `docs/<lang>/`, by machine, each page
+saying so with a link to the English. The maintainers' pages are English
+only, and each language's `SUMMARY.md` links to them. `build_site.py`
+writes one `_sidebar.md` per language, with the language links at the top;
+`DOC_LANGS` lists them. Change an English page and change its five copies
+in the same commit, or the translations say something the English no
+longer does.

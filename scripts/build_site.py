@@ -365,6 +365,10 @@ def cite_block(out, meta):
             '<p><button type="button" class="btn cite-copy">Copy the reference</button></p></details>' % ref)
 
 
+# the languages the documentation is translated into, in the order the
+# reader's switcher lists them; a language appears once docs/<lang>/SUMMARY.md exists
+DOC_LANGS = [('hi', 'हिन्दी'), ('ur', 'اردو'), ('bn', 'বাংলা'), ('ta', 'தமிழ்'), ('te', 'తెలుగు')]
+
 CREDIT_LINE = ('Published by <a href="https://www.impactmojo.in/">ImpactMojo</a>. Write to <a href="mailto:info@impactmojo.in?subject=Enquiry%20from%20offtheroll.in">info@impactmojo.in</a>.')
 
 
@@ -719,17 +723,27 @@ def build():
     import stage_site
     pub = [f for f in stage_site.published() if f != 'data/index.json']
     put(os.path.join(ROOT, 'data', 'index.json'), BF.data_index(CFG, pub, {f: os.path.getsize(os.path.join(ROOT, f)) for f in pub}), compare_unstamped=False)
-    # the documentation reader's table of contents (docs/index.html, Docsify),
-    # from the GitBook one in docs/SUMMARY.md: the same entries, with every
-    # address taken from the docs root, so it resolves from any page
-    summ = open(os.path.join(ROOT, 'docs', 'SUMMARY.md'), encoding='utf-8').read()
-    side = ['<!-- Written by scripts/build_site.py from docs/SUMMARY.md. Edit that file. -->', '']
-    for line in summ.splitlines():
-        if line.startswith('## '):
-            side += ['', '- **%s**' % line[3:].strip()]
-        elif line.startswith('* ['):
-            side.append(re.sub(r'^\* \[(.*?)\]\((?!/|https?:)(.*?)\)', r'  - [\1](/\2)', line) if side[-1].startswith(('- **', '  - ')) else re.sub(r'^\* \[(.*?)\]\((?!/|https?:)(.*?)\)', r'- [\1](/\2)', line))
-    put(os.path.join(ROOT, 'docs', '_sidebar.md'), '\n'.join(side).rstrip() + '\n', compare_unstamped=False)
+    # the documentation reader's tables of contents (docs/index.html, Docsify),
+    # one per language, from the GitBook ones in docs/SUMMARY.md and
+    # docs/<lang>/SUMMARY.md: the same entries, every address taken from the
+    # docs root so it resolves from any page, and the languages at the top
+    langs = [('', 'English')] + [(l, n) for l, n in DOC_LANGS if os.path.exists(os.path.join(ROOT, 'docs', l, 'SUMMARY.md'))]
+    switch = ' · '.join('[%s](/%sREADME.md)' % (n, l + '/' if l else '') for l, n in langs)
+    for lang, _ in langs:
+        base = os.path.join(ROOT, 'docs', lang)
+        summ = open(os.path.join(base, 'SUMMARY.md'), encoding='utf-8').read()
+        side = ['<!-- Written by scripts/build_site.py from docs/%sSUMMARY.md. Edit that file. -->' % (lang + '/' if lang else ''), '', switch, '']
+        for line in summ.splitlines():
+            m = re.match(r'^\* \[(.*?)\]\((.*?)\)', line)
+            if line.startswith('## '):
+                side += ['', '- **%s**' % line[3:].strip()]
+            elif m:
+                target = m.group(2)
+                if not target.startswith(('http:', 'https:', '/')):
+                    target = os.path.normpath(os.path.join('/', lang, target)).replace(os.sep, '/')
+                indent = '  ' if side[-1].startswith(('- **', '  - ')) else ''
+                side.append('%s- [%s](%s)' % (indent, m.group(1), target))
+        put(os.path.join(base, '_sidebar.md'), '\n'.join(side).rstrip() + '\n', compare_unstamped=False)
     put(os.path.join(ROOT, '_headers'), BF.headers(stage_site.PUBLIC_DIRS, stage_site.ROOT_FILES), compare_unstamped=False)
     for h, body in sorted(page_js.items()):
         put(os.path.join(PAGE_JS, h + '.js'), body.strip('\n') + '\n', compare_unstamped=False)
