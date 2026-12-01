@@ -796,10 +796,12 @@ def _now():
     js = open(os.path.join(ROOT, 'assets', 'now.js'), encoding='utf-8').read()
     # a page's own sources: the Delhi bench, and the steps some states carry
     # (Delhi's Form 7, Goa's Form 8, the seven states' second chance for
-    # electors marked absent, shifted, dead or duplicate), named in
+    # electors marked absent, shifted, dead or duplicate, and Delhi's later
+    # dates for it), named in
     # build_now.PAGES
     own = lambda pg: ([pg['bench']] if pg.get('bench') else []) + list(pg.get('form7') or []) + \
-        [pg[k] for k in ('form8', 'asdd', 'asdd_dates', 'asdd_local') if pg.get(k)]
+        [pg[k] for k in ('form8', 'asdd', 'asdd_dates', 'asdd_local') if pg.get(k)] + \
+        ([pg['asdd_moved']['cite']] if pg.get('asdd_moved') else [])
     named = set(re.findall(r"\bc_[A-Za-z0-9_]+", js)) | {k for pg in X['pages'].values() for k in own(pg)}
     for k in sorted(named):
         assert k in X['cite'], 'assets/now.js names the source %s, which data/india/now.json does not hold' % k

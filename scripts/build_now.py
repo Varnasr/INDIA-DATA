@@ -45,6 +45,9 @@ MONTHS = 'January February March April May June July August September October No
 PAGES = [
     {'state': 'Delhi', 'place': 'dl', 'path': 'delhi/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
      'asdd_local': 'c_dl_asdd',
+     # the Commission's order of 30 November 2026 moved Delhi's dates for
+     # these forms; "until" and "decided" are the dates the order set
+     'asdd_moved': {'cite': 'c_dl_asdd_moved', 'until': '2026-12-07', 'decided': '2026-12-15'},
      'ceo': [['site', 'https://ceodelhi.gov.in/'], ['x', 'https://x.com/CeodelhiOffice']],
      'bench': 'c_bench', 'split': True, 'form7': ['c_dl_form7', 'c_dl_form7_verify']},
     {'state': 'Maharashtra', 'place': 'mh', 'path': 'maharashtra/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
@@ -166,6 +169,11 @@ CITE = {
     # Delhi: the Chief Electoral Officer's press note of 17 November 2026 on
     # the drive, with Annexures B and C
     'c_dl_asdd': ('timeline', '2026-11-17', "Delhi's drive for electors marked absent, shifted, dead or duplicate"),
+    # Delhi: the Commission's order of 30 November 2026, on the Chief
+    # Electoral Officer's request of 27 November, moving the last day for
+    # handing out and collecting those forms to 7 December and the day for
+    # deciding them to 15 December
+    'c_dl_asdd_moved': ('timeline', '2026-11-30', "Delhi's forms for electors marked absent, shifted, dead or duplicate taken until 7 December"),
     # the special summary revision of 15 October 2026 in 17 states and union
     # territories, and the forms of the 1960 Rules used outside the revision
     'c_ssr': ('timeline', '2026-10-15', 'A summary revision where the revision is over'),
@@ -305,6 +313,18 @@ def build():
                     if key not in CITE:
                         raise SystemExit('FAIL - %s: its %s source %r is not in CITE' % (name, k, key))
                 page[k] = row[k]
+        if row.get('asdd_moved'):
+            m = row['asdd_moved']
+            if m['cite'] not in CITE:
+                raise SystemExit('FAIL - %s: its asdd_moved source %r is not in CITE' % (name, m['cite']))
+            # the dates must be ones the cited step states, in its own words
+            spec = CITE[m['cite']]
+            said = [x['text'] for x in P[spec[0]] if x['date'] == spec[1] and x['title'] == spec[2]][0]
+            for k in ('until', 'decided'):
+                y, mo, d = m[k].split('-')
+                if '%d %s' % (int(d), MONTHS[int(mo) - 1]) not in said:
+                    raise SystemExit('FAIL - %s: its asdd_moved date %s (%s) is not in the step it cites' % (name, k, m[k]))
+            page['asdd_moved'] = {'cite': m['cite'], 'until': m['until'], 'decided': m['decided']}
         if row.get('bench'):
             if row['bench'] not in CITE:
                 raise SystemExit('FAIL - %s: its bench %r is not a source in CITE' % (name, row['bench']))
