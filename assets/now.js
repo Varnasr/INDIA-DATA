@@ -110,9 +110,16 @@
       [pg.asdd, pg.asdd_dates, mv ? mv.cite : null, pg.asdd_local]) : '';
     // the dates for these forms in the short list: a state's own later dates
     // where the Commission moved them, else the letter of 17 November
+    // "decision" where the day for deciding them was kept, as in the
+    // paragraph above
+    var mvA = mv ? { d: D(C[mv.cite].date), s: s, u: D(mv.until), x: D(mv.decided) } : null;
     var asddWhen = mv ? (T <= mv.until
-        ? L('Under the Commission\'s order of {d}, those forms can be handed out and collected in {s} until {u} and are to be decided by {x}.', { d: D(C[mv.cite].date), s: s, u: D(mv.until), x: D(mv.decided) })
-        : L('Under the Commission\'s order of {d}, the last day for handing out and collecting those forms in {s} was {u}, and the day for deciding them {x}.', { d: D(C[mv.cite].date), s: s, u: D(mv.until), x: D(mv.decided) }))
+        ? (mv.kept
+          ? L('Under the Commission\'s decision of {d}, those forms can be handed out and collected in {s} until {u} and are to be decided by {x}.', mvA)
+          : L('Under the Commission\'s order of {d}, those forms can be handed out and collected in {s} until {u} and are to be decided by {x}.', mvA))
+        : (mv.kept
+          ? L('Under the Commission\'s decision of {d}, the last day for handing out and collecting those forms in {s} was {u}, and the day for deciding them {x}.', mvA)
+          : L('Under the Commission\'s order of {d}, the last day for handing out and collecting those forms in {s} was {u}, and the day for deciding them {x}.', mvA)))
       : pg.asdd_dates && C[pg.asdd_dates] ? L('Those forms are to be handed out and collected from 18 to 30 November and decided by 10 December.') : '';
     if (kind === 'open') {
       out.push(sec('check-the-draft-roll', L('Check whether your name is on the draft roll'),
