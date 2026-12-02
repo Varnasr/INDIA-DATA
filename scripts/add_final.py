@@ -80,7 +80,7 @@ FIGS = ('exact', 'rounded', 'net', 'no')
 INT_KEYS = ('electors_final', 'men', 'women', 'third', 'service', 'added', 'deleted', 'withheld', 'electors_draft')
 TEXT_KEYS = ('state', 'final_date', 'figures', 'source', 'source_url', 'source_date', 'source_kind', 'label', 'note')
 # Chief Electoral Officers' own accounts on X, as the repository cites them
-CEO_HANDLES = {'ceopuducherry', 'andaman_admin', 'ceoandhra', 'ceochandigarh', 'ceo_goa', 'ceodelhioffice', 'ceo_telangana', 'odishaceo'}
+CEO_HANDLES = {'ceopuducherry', 'andaman_admin', 'ceoandhra', 'ceochandigarh', 'ceo_goa', 'ceodelhioffice', 'ceo_telangana', 'odishaceo', 'ceomeghalaya'}
 MONTHS = 'January February March April May June July August September October November December'.split()
 
 

@@ -460,3 +460,32 @@ aggregate.
   92 lakh cleared are rounded, so no hearings row was added. Its 2,63,96,341
   electors marked for inclusion include electors never sent a notice, so they
   are not a row, and its 32,100 pending cases have no category here.
+
+## Update of 2026-12-02
+
+Five rows were added, each read in full with curl on 2026-12-02. The figures
+are aggregates.
+
+- **Jharkhand**: the data bulletin of the Chief Electoral Officer's office of
+  1 December (The Times of India, Saptarshi Banerjee, 1 December 2026, 7:44 pm
+  IST) gives 14,03,972 no-mapping cases with 28,930 found ineligible, and
+  45,50,022 logical discrepancy cases with 36,131 found ineligible. The two
+  lists are rows, and so are the 65,061 found ineligible in the two, which the
+  paper itself gives. It supersedes the 16,919 of 21 November. The two lists
+  add to 59,53,994, the figure a Prabhat Khabar report gave for all
+  notices, which was left out the day before. That figure is not a row as a total, because the total of 63,24,116
+  of 6 August also counted 3,65,684 demographically similar entries, and a
+  total on the narrower basis would lower the state's figure. The bulletin's
+  third category, called other, with 1,61,47,548 cases and 3,057 found
+  ineligible, is left out as before. No hearings row was added, because the
+  disposed count of 2,17,29,666 marked for inclusion and 68,118 found
+  ineligible covers all three categories.
+- **Telangana**: 92,87,635 hearings completed and 58,440 found ineligible
+  (Telangana Today, Yuvraj Akula, 1 December 2026, 18:33 IST), from sources in
+  the office of the Chief Electoral Officer. They supersede the 92,78,967 of
+  14 November and the 57,819 of 20 November. The report's 92,88,185 notices
+  served is not a row, because the state's total is the count of notices
+  generated, 92,88,187 and later 92,88,188, and a served count would lower it.
+  The report does not say whether the 58,440 covers only electors sent a
+  notice. It is given beside the 92,26,520 electors sent a notice and marked
+  for inclusion, and the two together stay within the hearings completed.

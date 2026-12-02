@@ -36,6 +36,10 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'data', 'india', 'now.json')
 MONTHS = 'January February March April May June July August September October November December'.split()
+# the day the Commission's letter of 17 November 2026 (c_asdd_dates) set for
+# deciding the forms of electors marked absent, shifted, dead or duplicate;
+# build() checks the step says it
+ASDD_DECIDED = '2026-12-10'
 
 # One row per state with a page. "place" is the state's id in places.json;
 # "ceo" holds only official addresses the repository already cites (CLAUDE.md,
@@ -46,8 +50,10 @@ PAGES = [
     {'state': 'Delhi', 'place': 'dl', 'path': 'delhi/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
      'asdd_local': 'c_dl_asdd',
      # the Commission's order of 30 November 2026 moved Delhi's dates for
-     # these forms; "until" and "decided" are the dates the order set
-     'asdd_moved': {'cite': 'c_dl_asdd_moved', 'until': '2026-12-07', 'decided': '2026-12-15'},
+     # these forms; "until" and "decided" are the dates the order set, and
+     # "by" the outlets the step names as reporting it
+     'asdd_moved': {'cite': 'c_dl_asdd_moved', 'until': '2026-12-07', 'decided': '2026-12-15',
+                    'by': 'The Tribune and The Indian Express'},
      'ceo': [['site', 'https://ceodelhi.gov.in/'], ['x', 'https://x.com/CeodelhiOffice']],
      'bench': 'c_bench', 'split': True, 'form7': ['c_dl_form7', 'c_dl_form7_verify']},
     {'state': 'Maharashtra', 'place': 'mh', 'path': 'maharashtra/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
@@ -56,6 +62,10 @@ PAGES = [
     {'state': 'Andhra Pradesh', 'place': 'ap', 'path': 'andhrapradesh/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
      'ceo': [['x', 'https://x.com/CEOAndhra']]},
     {'state': 'Telangana', 'place': 'hyd', 'path': 'hyderabad/telangana/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
+     # the Commission's letter of 1 December 2026 moved the last day for
+     # these forms to 5 December and left 10 December for deciding them
+     'asdd_moved': {'cite': 'c_tg_asdd_moved', 'until': '2026-12-05', 'decided': '2026-12-10',
+                    'by': 'The Times of India and Telangana Today'},
      'ceo': [['x', 'https://x.com/CEO_Telangana']]},
     {'state': 'Haryana', 'place': 'hr', 'path': 'haryana/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
      'ceo': [['site', 'https://ceoharyana.gov.in/']]},
@@ -174,6 +184,11 @@ CITE = {
     # handing out and collecting those forms to 7 December and the day for
     # deciding them to 15 December
     'c_dl_asdd_moved': ('timeline', '2026-11-30', "Delhi's forms for electors marked absent, shifted, dead or duplicate taken until 7 December"),
+    # Telangana: the Commission's letter of 1 December 2026, on the Chief
+    # Electoral Officer's request of 30 November, moving the last day for
+    # handing out and collecting those forms to 5 December and leaving 10
+    # December for deciding them
+    'c_tg_asdd_moved': ('timeline', '2026-12-01', "Telangana's forms for electors marked absent, shifted, dead or duplicate taken until 5 December"),
     # the special summary revision of 15 October 2026 in 17 states and union
     # territories, and the forms of the 1960 Rules used outside the revision
     'c_ssr': ('timeline', '2026-10-15', 'A summary revision where the revision is over'),
@@ -315,6 +330,10 @@ def build():
                 page[k] = row[k]
         if row.get('asdd_moved'):
             m = row['asdd_moved']
+            spec = CITE['c_asdd_dates']
+            if 'decided by 10 December' not in [x['text'] for x in P[spec[0]] if x['date'] == spec[1] and x['title'] == spec[2]][0] \
+                    or ASDD_DECIDED != '2026-12-10':
+                raise SystemExit('FAIL - the step c_asdd_dates cites no longer sets 10 December for deciding the forms')
             if m['cite'] not in CITE:
                 raise SystemExit('FAIL - %s: its asdd_moved source %r is not in CITE' % (name, m['cite']))
             # the dates must be ones the cited step states, in its own words
@@ -324,7 +343,14 @@ def build():
                 y, mo, d = m[k].split('-')
                 if '%d %s' % (int(d), MONTHS[int(mo) - 1]) not in said:
                     raise SystemExit('FAIL - %s: its asdd_moved date %s (%s) is not in the step it cites' % (name, k, m[k]))
-            page['asdd_moved'] = {'cite': m['cite'], 'until': m['until'], 'decided': m['decided']}
+            # the outlets the page names must be the ones the step names
+            if m['by'] + ' reported' not in said:
+                raise SystemExit('FAIL - %s: its asdd_moved outlets %r are not named in the step it cites' % (name, m['by']))
+            # a day for deciding the forms that the order left where the
+            # Commission's letter of 17 November put it is "kept", and the
+            # page says so in place of calling it moved
+            kept = m['decided'] == ASDD_DECIDED
+            page['asdd_moved'] = {'cite': m['cite'], 'until': m['until'], 'decided': m['decided'], 'by': m['by'], 'kept': kept}
         if row.get('bench'):
             if row['bench'] not in CITE:
                 raise SystemExit('FAIL - %s: its bench %r is not a source in CITE' % (name, row['bench']))
