@@ -331,9 +331,9 @@ def build():
         if row.get('asdd_moved'):
             m = row['asdd_moved']
             spec = CITE['c_asdd_dates']
-            if 'decided by 10 December' not in [x['text'] for x in P[spec[0]] if x['date'] == spec[1] and x['title'] == spec[2]][0] \
-                    or ASDD_DECIDED != '2026-12-10':
-                raise SystemExit('FAIL - the step c_asdd_dates cites no longer sets 10 December for deciding the forms')
+            y, mo, d = ASDD_DECIDED.split('-')
+            if 'decided by %d %s' % (int(d), MONTHS[int(mo) - 1]) not in [x['text'] for x in P[spec[0]] if x['date'] == spec[1] and x['title'] == spec[2]][0]:
+                raise SystemExit('FAIL - the step c_asdd_dates cites does not set %s for deciding the forms' % ASDD_DECIDED)
             if m['cite'] not in CITE:
                 raise SystemExit('FAIL - %s: its asdd_moved source %r is not in CITE' % (name, m['cite']))
             # the dates must be ones the cited step states, in its own words
