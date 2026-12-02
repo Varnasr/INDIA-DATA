@@ -84,22 +84,42 @@
     // left off the draft as absent, shifted, dead or duplicate have one more
     // opportunity to submit the enumeration form, as the Commission's letter sets out
     var mv = pg.asdd_moved && C[pg.asdd_moved.cite] ? pg.asdd_moved : null;
+    // the outlets that reported the order, as build_now.py checked them
+    // against the step it cites, each a sentence of its own to translate
+    var BY = {
+      'The Tribune and The Indian Express': L('The Tribune and The Indian Express'),
+      'The Times of India and Telangana Today': L('The Times of India and Telangana Today')
+    };
+    var mvBy = mv ? (BY[mv.by] || E(mv.by)) : '';
     var asdd = pg.asdd && C[pg.asdd] ? sec('marked-absent-shifted-dead-or-duplicate', L('If you were left off the draft as absent, shifted, dead or duplicate'),
       p(L('The Commission\'s letter of {d} to the Chief Electoral Officers of seven states, {s} among them, gives one more opportunity to electors who were issued an enumeration form but were left off the draft roll because they were marked absent, shifted, dead or duplicate. The lists of these electors, booth by booth and with the probable reason each was left off, are to be put up again at the polling stations, panchayat bhawans and urban local body offices and on the Chief Electoral Officer\'s website.', { d: D(C[pg.asdd].date), s: s })) +
       p(L('If you still live at the same address, submit the enumeration form with a statement of why it was not submitted earlier, to the registration officer, the assistant registration officer or the booth level officer, or online on ECINet with an e-sign. If you have moved within the state, you need not file Form 8. Submit the enumeration form with a statement of your new address and Assembly constituency and proof of address to the registration officer or the assistant registration officer of the constituency you have moved to. For a homeless elector with no address document, the booth level officer\'s field verification report serves as proof of residence.')) +
       p(L('The form can be downloaded and filled on the Commission\'s website or the ECINet app with the EPIC number you held before your name was left off. The registration officer examines each form under rule 21(1) of the Registration of Electors Rules, 1960, checking eligibility and ordinary residence, and a form accepted is kept apart for the final roll with your earlier EPIC number. If you have already filed Form 6 during the revision, you need not submit the enumeration form.')) +
       // the Commission's letter of 17 November 2026: the dates for these forms
       (pg.asdd_dates && C[pg.asdd_dates] ? p(L('The Commission\'s letter of {d}, as Hindustan Times reported it, set 18 to 30 November for handing out and collecting these forms and 10 December for deciding them.', { d: D(C[pg.asdd_dates].date) })) : '') +
-      // Delhi: the Commission's order of 30 November 2026 moved those dates
-      (mv ? p(L('The Commission\'s order of {d}, as The Tribune and The Indian Express reported it, moved the last day for handing out and collecting these forms in {s} to {u}, and the day for deciding them to {x}.', { d: D(C[mv.cite].date), s: s, u: D(mv.until), x: D(mv.decided) })) : '') +
+      // a state's own later dates for these forms: Delhi's by the
+      // Commission's order of 30 November 2026, Telangana's by its letter of
+      // 1 December, which left the day for deciding them as it was. The
+      // "kept" sentence says "decision", because no report on Telangana's
+      // calls the under secretary's communication of 1 December an order
+      (mv ? p((mv.kept
+        ? L('The Commission\'s decision of {d}, as {o} reported it, moved the last day for handing out and collecting these forms in {s} to {u}, and kept {x} as the day for deciding them.', { d: D(C[mv.cite].date), o: mvBy, s: s, u: D(mv.until), x: D(mv.decided) })
+        : L('The Commission\'s order of {d}, as {o} reported it, moved the last day for handing out and collecting these forms in {s} to {u}, and the day for deciding them to {x}.', { d: D(C[mv.cite].date), o: mvBy, s: s, u: D(mv.until), x: D(mv.decided) }))) : '') +
       // Delhi: the Chief Electoral Officer's press note of 17 November 2026
       (pg.asdd_local && C[pg.asdd_local] ? p(L('The Chief Electoral Officer\'s press note of {d} says the lists are also on the websites of the Chief Electoral Officer and the District Election Officers and with the booth level officers, and the form can be had from the booth level officer in person or by WhatsApp, SMS or email. An elector at the same address attaches Annexure B, giving the reason the form was not submitted earlier, and an elector who has moved within {s} attaches Annexure C, giving the new address and Assembly constituency.', { d: D(C[pg.asdd_local].date), s: s })) : ''),
       [pg.asdd, pg.asdd_dates, mv ? mv.cite : null, pg.asdd_local]) : '';
     // the dates for these forms in the short list: a state's own later dates
     // where the Commission moved them, else the letter of 17 November
+    // "decision" where the day for deciding them was kept, as in the
+    // paragraph above
+    var mvA = mv ? { d: D(C[mv.cite].date), s: s, u: D(mv.until), x: D(mv.decided) } : null;
     var asddWhen = mv ? (T <= mv.until
-        ? L('Under the Commission\'s order of {d}, those forms can be handed out and collected in {s} until {u} and are to be decided by {x}.', { d: D(C[mv.cite].date), s: s, u: D(mv.until), x: D(mv.decided) })
-        : L('Under the Commission\'s order of {d}, the last day for handing out and collecting those forms in {s} was {u}, and the day for deciding them {x}.', { d: D(C[mv.cite].date), s: s, u: D(mv.until), x: D(mv.decided) }))
+        ? (mv.kept
+          ? L('Under the Commission\'s decision of {d}, those forms can be handed out and collected in {s} until {u} and are to be decided by {x}.', mvA)
+          : L('Under the Commission\'s order of {d}, those forms can be handed out and collected in {s} until {u} and are to be decided by {x}.', mvA))
+        : (mv.kept
+          ? L('Under the Commission\'s decision of {d}, the last day for handing out and collecting those forms in {s} was {u}, and the day for deciding them {x}.', mvA)
+          : L('Under the Commission\'s order of {d}, the last day for handing out and collecting those forms in {s} was {u}, and the day for deciding them {x}.', mvA)))
       : pg.asdd_dates && C[pg.asdd_dates] ? L('Those forms are to be handed out and collected from 18 to 30 November and decided by 10 December.') : '';
     if (kind === 'open') {
       out.push(sec('check-the-draft-roll', L('Check whether your name is on the draft roll'),
