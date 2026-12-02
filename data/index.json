@@ -1,7 +1,7 @@
 {
  "title": "Off the Roll: index of the published data files",
  "url": "https://offtheroll.in/data/index.json",
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "licence": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -13,7 +13,7 @@
  },
  "counts": {
   "files": 470,
-  "bytes": 16579885
+  "bytes": 16672274
  },
  "files": [
   {
@@ -44,7 +44,7 @@
    "path": "data/search.json",
    "description": "Every page, constituency and district the search box finds",
    "format": "JSON",
-   "bytes": 938152,
+   "bytes": 951231,
    "keys": [
     "places",
     "pages",
@@ -56,7 +56,7 @@
    "path": "data/updates.json",
    "description": "What has been added, by date, as on the What's new page",
    "format": "JSON",
-   "bytes": 146619,
+   "bytes": 148743,
    "keys": [
     "note",
     "entries"
@@ -4245,7 +4245,7 @@
    "path": "data/india/court_listings.csv",
    "description": "The hearings and deadlines ahead in the court cases on the revision, each with the report that gives its date",
    "format": "CSV",
-   "bytes": 14680,
+   "bytes": 15927,
    "columns": [
     "date",
     "date_kind",
@@ -4265,7 +4265,7 @@
    "path": "data/india/courts.json",
    "description": "All India: courts",
    "format": "JSON",
-   "bytes": 434101,
+   "bytes": 450436,
    "keys": [
     "matters",
     "other",
@@ -4291,7 +4291,7 @@
    "path": "data/india/disputes.csv",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source",
    "format": "CSV",
-   "bytes": 694223,
+   "bytes": 709796,
    "columns": [
     "section",
     "date",
@@ -4312,7 +4312,7 @@
    "path": "data/india/disputes.json",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source. The same table as data/india/disputes.csv, as JSON",
    "format": "JSON",
-   "bytes": 1070821,
+   "bytes": 1100226,
    "keys": [
     "listings",
     "sections",
@@ -4427,7 +4427,7 @@
    "path": "data/india/flags.json",
    "description": "All India: flags",
    "format": "JSON",
-   "bytes": 53157,
+   "bytes": 54101,
    "keys": [
     "rules",
     "unpublished",
@@ -4444,7 +4444,7 @@
    "path": "data/india/form7_bulk.json",
    "description": "Bulk Form 7 filings reported, state by state, each linked to its reports on the disputes page",
    "format": "JSON",
-   "bytes": 34894,
+   "bytes": 34969,
    "keys": [
     "rows",
     "status",
@@ -4677,7 +4677,7 @@
    "path": "data/india/process_timeline.csv",
    "description": "Every order, letter, court order and judgment that changed how the revision was run",
    "format": "CSV",
-   "bytes": 67397,
+   "bytes": 67467,
    "columns": [
     "date",
     "who",
@@ -4771,7 +4771,7 @@
    "path": "data/india/ssr_draft.json",
    "description": "All India: ssr draft",
    "format": "JSON",
-   "bytes": 35914,
+   "bytes": 37460,
    "keys": [
     "about",
     "states"
@@ -4910,7 +4910,7 @@
    "path": "data/india/women.json",
    "description": "Every count by sex the site holds, state and district. The same table as data/india/women.csv, as JSON",
    "format": "JSON",
-   "bytes": 43177,
+   "bytes": 43224,
    "keys": [
     "summary",
     "states",
@@ -7218,42 +7218,42 @@
    "path": "downloads/all-tables.zip",
    "description": "Every table as CSV in one zip file",
    "format": "ZIP",
-   "bytes": 822589,
+   "bytes": 828336,
    "licence": "CC BY 4.0"
   },
   {
    "path": "downloads/assam.xlsx",
    "description": "Assam, Excel workbook",
    "format": "Excel",
-   "bytes": 41237,
+   "bytes": 41236,
    "licence": "CC BY 4.0"
   },
   {
    "path": "downloads/bihar.xlsx",
    "description": "Bihar 2025, Excel workbook",
    "format": "Excel",
-   "bytes": 443441,
+   "bytes": 443439,
    "licence": "CC BY 4.0"
   },
   {
    "path": "downloads/delhi.xlsx",
    "description": "Delhi, Excel workbook",
    "format": "Excel",
-   "bytes": 28831,
+   "bytes": 28830,
    "licence": "CC BY 4.0"
   },
   {
    "path": "downloads/gujarat.xlsx",
    "description": "Gujarat, Excel workbook",
    "format": "Excel",
-   "bytes": 72142,
+   "bytes": 72141,
    "licence": "CC BY 4.0"
   },
   {
    "path": "downloads/india-all-states.xlsx",
    "description": "All India, Excel workbook",
    "format": "Excel",
-   "bytes": 451696,
+   "bytes": 457900,
    "licence": "CC BY 4.0"
   },
   {
@@ -7274,14 +7274,14 @@
    "path": "downloads/maharashtra.xlsx",
    "description": "Maharashtra, Excel workbook",
    "format": "Excel",
-   "bytes": 85209,
+   "bytes": 85208,
    "licence": "CC BY 4.0"
   },
   {
    "path": "downloads/other-states.xlsx",
    "description": "Every other state and union territory, Excel workbook",
    "format": "Excel",
-   "bytes": 83451,
+   "bytes": 83450,
    "licence": "CC BY 4.0"
   },
   {
@@ -7309,14 +7309,14 @@
    "path": "downloads/uttar-pradesh.xlsx",
    "description": "Uttar Pradesh, Excel workbook",
    "format": "Excel",
-   "bytes": 93111,
+   "bytes": 93112,
    "licence": "CC BY 4.0"
   },
   {
    "path": "downloads/uttarakhand.xlsx",
    "description": "Uttarakhand, Excel workbook",
    "format": "Excel",
-   "bytes": 45754,
+   "bytes": 45753,
    "licence": "CC BY 4.0"
   },
   {
