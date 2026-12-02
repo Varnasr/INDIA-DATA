@@ -99,9 +99,11 @@
       (pg.asdd_dates && C[pg.asdd_dates] ? p(L('The Commission\'s letter of {d}, as Hindustan Times reported it, set 18 to 30 November for handing out and collecting these forms and 10 December for deciding them.', { d: D(C[pg.asdd_dates].date) })) : '') +
       // a state's own later dates for these forms: Delhi's by the
       // Commission's order of 30 November 2026, Telangana's by its letter of
-      // 1 December, which left the day for deciding them as it was
+      // 1 December, which left the day for deciding them as it was. The
+      // "kept" sentence says "decision", because no report on Telangana's
+      // calls the under secretary's communication of 1 December an order
       (mv ? p((mv.kept
-        ? L('The Commission\'s order of {d}, as {o} reported it, moved the last day for handing out and collecting these forms in {s} to {u}, and kept {x} as the day for deciding them.', { d: D(C[mv.cite].date), o: mvBy, s: s, u: D(mv.until), x: D(mv.decided) })
+        ? L('The Commission\'s decision of {d}, as {o} reported it, moved the last day for handing out and collecting these forms in {s} to {u}, and kept {x} as the day for deciding them.', { d: D(C[mv.cite].date), o: mvBy, s: s, u: D(mv.until), x: D(mv.decided) })
         : L('The Commission\'s order of {d}, as {o} reported it, moved the last day for handing out and collecting these forms in {s} to {u}, and the day for deciding them to {x}.', { d: D(C[mv.cite].date), o: mvBy, s: s, u: D(mv.until), x: D(mv.decided) }))) : '') +
       // Delhi: the Chief Electoral Officer's press note of 17 November 2026
       (pg.asdd_local && C[pg.asdd_local] ? p(L('The Chief Electoral Officer\'s press note of {d} says the lists are also on the websites of the Chief Electoral Officer and the District Election Officers and with the booth level officers, and the form can be had from the booth level officer in person or by WhatsApp, SMS or email. An elector at the same address attaches Annexure B, giving the reason the form was not submitted earlier, and an elector who has moved within {s} attaches Annexure C, giving the new address and Assembly constituency.', { d: D(C[pg.asdd_local].date), s: s })) : ''),
