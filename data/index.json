@@ -13,7 +13,7 @@
  },
  "counts": {
   "files": 470,
-  "bytes": 16698862
+  "bytes": 16706193
  },
  "files": [
   {
@@ -44,7 +44,7 @@
    "path": "data/search.json",
    "description": "Every page, constituency and district the search box finds",
    "format": "JSON",
-   "bytes": 956267,
+   "bytes": 957682,
    "keys": [
     "places",
     "pages",
@@ -56,7 +56,7 @@
    "path": "data/updates.json",
    "description": "What has been added, by date, as on the What's new page",
    "format": "JSON",
-   "bytes": 150355,
+   "bytes": 150591,
    "keys": [
     "note",
     "entries"
@@ -4291,7 +4291,7 @@
    "path": "data/india/disputes.csv",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source",
    "format": "CSV",
-   "bytes": 713251,
+   "bytes": 715178,
    "columns": [
     "section",
     "date",
@@ -4312,7 +4312,7 @@
    "path": "data/india/disputes.json",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source. The same table as data/india/disputes.csv, as JSON",
    "format": "JSON",
-   "bytes": 1104337,
+   "bytes": 1106617,
    "keys": [
     "listings",
     "sections",
@@ -7218,7 +7218,7 @@
    "path": "downloads/all-tables.zip",
    "description": "Every table as CSV in one zip file",
    "format": "ZIP",
-   "bytes": 829366,
+   "bytes": 830059,
    "licence": "CC BY 4.0"
   },
   {
@@ -7253,7 +7253,7 @@
    "path": "downloads/india-all-states.xlsx",
    "description": "All India, Excel workbook",
    "format": "Excel",
-   "bytes": 458985,
+   "bytes": 459765,
    "licence": "CC BY 4.0"
   },
   {
