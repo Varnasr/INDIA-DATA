@@ -1,7 +1,7 @@
 {
  "title": "Off the Roll: index of the published data files",
  "url": "https://offtheroll.in/data/index.json",
- "built": "2026-12-02",
+ "built": "2026-12-03",
  "licence": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -13,7 +13,7 @@
  },
  "counts": {
   "files": 470,
-  "bytes": 16672274
+  "bytes": 16698862
  },
  "files": [
   {
@@ -44,7 +44,7 @@
    "path": "data/search.json",
    "description": "Every page, constituency and district the search box finds",
    "format": "JSON",
-   "bytes": 951231,
+   "bytes": 956267,
    "keys": [
     "places",
     "pages",
@@ -56,7 +56,7 @@
    "path": "data/updates.json",
    "description": "What has been added, by date, as on the What's new page",
    "format": "JSON",
-   "bytes": 148743,
+   "bytes": 150355,
    "keys": [
     "note",
     "entries"
@@ -4265,7 +4265,7 @@
    "path": "data/india/courts.json",
    "description": "All India: courts",
    "format": "JSON",
-   "bytes": 450436,
+   "bytes": 451356,
    "keys": [
     "matters",
     "other",
@@ -4291,7 +4291,7 @@
    "path": "data/india/disputes.csv",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source",
    "format": "CSV",
-   "bytes": 709796,
+   "bytes": 713251,
    "columns": [
     "section",
     "date",
@@ -4312,7 +4312,7 @@
    "path": "data/india/disputes.json",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source. The same table as data/india/disputes.csv, as JSON",
    "format": "JSON",
-   "bytes": 1100226,
+   "bytes": 1104337,
    "keys": [
     "listings",
     "sections",
@@ -4352,7 +4352,7 @@
    "path": "data/india/events.json",
    "description": "Jan Sunwais, marches, protests and press conferences about the revision, with dates and sources",
    "format": "JSON",
-   "bytes": 118373,
+   "bytes": 122001,
    "keys": [
     "checked",
     "scope",
@@ -4579,7 +4579,7 @@
    "path": "data/india/notices.json",
    "description": "Electors kept on a draft roll but sent a notice, by state. The same table as data/india/notices.csv, as JSON",
    "format": "JSON",
-   "bytes": 45102,
+   "bytes": 45544,
    "keys": [
     "states",
     "with_total",
@@ -4693,7 +4693,7 @@
    "path": "data/india/reads.json",
    "description": "Further reading and viewing on the revision, with outlets, dates and summaries",
    "format": "JSON",
-   "bytes": 194793,
+   "bytes": 196846,
    "keys": [
     "groups",
     "items",
@@ -4733,7 +4733,7 @@
    "path": "data/india/rti.csv",
    "description": "Every application under the Right to Information Act about the revision whose reply was published or reported, with what was asked and what came back",
    "format": "CSV",
-   "bytes": 16446,
+   "bytes": 16970,
    "columns": [
     "state",
     "authority",
@@ -4756,7 +4756,7 @@
    "path": "data/india/rti.json",
    "description": "Every application under the Right to Information Act about the revision whose reply was published or reported, with what was asked and what came back. The same table as data/india/rti.csv, as JSON",
    "format": "JSON",
-   "bytes": 32488,
+   "bytes": 33364,
    "keys": [
     "items",
     "other",
@@ -7203,7 +7203,7 @@
    "path": "data/westbengal/tribunals.json",
    "description": "West Bengal: tribunals",
    "format": "JSON",
-   "bytes": 39104,
+   "bytes": 40920,
    "keys": [
     "rows",
     "derived",
@@ -7218,7 +7218,7 @@
    "path": "downloads/all-tables.zip",
    "description": "Every table as CSV in one zip file",
    "format": "ZIP",
-   "bytes": 828336,
+   "bytes": 829366,
    "licence": "CC BY 4.0"
   },
   {
@@ -7253,7 +7253,7 @@
    "path": "downloads/india-all-states.xlsx",
    "description": "All India, Excel workbook",
    "format": "Excel",
-   "bytes": 457900,
+   "bytes": 458985,
    "licence": "CC BY 4.0"
   },
   {
