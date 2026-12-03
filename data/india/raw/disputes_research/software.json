@@ -1055,6 +1055,22 @@
    "quote": "My ration has been stopped. As my name was struck off the electoral roll, I am not receiving the ration. My son’s name has been struck off too, and his ration has been discontinued,",
    "response": "The report carries no statement from the food supplies department, the officials of the housing scheme, the body that rejected the loan, the gram panchayat, the police or the Chief Electoral Officer. The reasons for the refusals are as the electors gave them, apart from the paper's own statement that the authorities cited the missing names. The report does not say whether the police visit was connected with the revision.",
    "note": "First reading, 2 December 2026. The Times of India, by Subhajoy Roy, Kolkata, published 2 December 2026 at 3:48 am IST, marked free to read (isAccessibleForFree true) and read in full from the JSON-LD articleBody with curl on 2 December 2026. The paper's Tuesday was 1 December and its Saturday 28 November. The electors are private persons and are named in the report, and they are given here by place and circumstance only. The quote is the woman in Entally's. The paper's opening names three people, for the ration, the grant and the loan, and then quotes a fourth, in Mograhat Purba, on the same grant. The claim keeps them apart as the paper does. The paper gives Mograhat Purba as nearly 50 km from Entally and writes Paschchim Mograhat, and the place follows Paschim Mograhat. The 125 days' work scheme is the paper's name for it, and the paper does not say which scheme it is. Sircar's remark on the Union government and industry is not about the roll and is not carried. The public figures named spoke at a public convention. The convention is in the events list. On 23 November the Supreme Court issued notice on an application asking it to direct the state to withdraw notifications restricting the welfare benefits of electors deleted in the revision (court-96). The denial of a birth certificate in Cooch Behar is form7-102, and the Bharosa scheme's condition on the roll is form7-109. Placed under the same section as those two."
+  },
+  {
+   "id": "soft-72",
+   "section": "software",
+   "state": "",
+   "place": "",
+   "date": "2026-12-03",
+   "kind": "press",
+   "outlet": "S1D Labs, The ECI Project",
+   "case": "",
+   "headline": "ECI refusals: which voter-list files are missing, and how often we tried (3 December 2026)",
+   "url": "https://data.s1d.me/eci-rolls/README-ECI-REFUSALS.md",
+   "claim": "S1D Labs, which downloads the Election Commission's electoral roll PDFs for its ECI Project, said on 3 December that 5,219 roll parts the Commission did not serve are likely real gaps, after at least 31,055 tries to download them since 29 November. It counts 5,161 of them inside a roll and 58 in Meghalaya's draft roll of the summary revision of 2025 for one assembly seat. In its table of refusals by roll, 4,132 of the 5,161 parts inside a roll belong to rolls of 2024, most of them the final rolls of the 2024 general election, and 1,028 to rolls dated 2025 and 2026. It leaves out of the count 22,960 part numbers of Jammu and Kashmir's summary revision of 2025, for which the Commission gave no file, because it does not know whether those rolls were ever published, and 1,94,833 part numbers at the end of the Commission's present lists, which it says are most likely newer than the roll.",
+   "quote": "Counts are our own records, not an ECI statement.",
+   "response": "The figures are S1D Labs' own records of its download attempts, which it says cover its server's download workers only, and it changed its count of the parts left out for Jammu and Kashmir once on 3 December, from 28,179. The Commission has said nothing on them. The table does not say which of the rolls dated 2025 and 2026 are rolls of the intensive revision and which are rolls of the summary revisions.",
+   "note": "Read in full on 3 December 2026 with curl: the README at https://data.s1d.me/eci-rolls/README-ECI-REFUSALS.md and its table https://data.s1d.me/eci-rolls/eci_denials_by_roll.csv (174 lines), whose missing_inside column adds to 5,161, of which 4,132 are in rolls coded 2024 and 1,028 in rolls coded 2025 or 2026, one roll carrying no year. The README calls the 5,219 its headline. The project's downloads are row-level rolls with names replaced by tokens, and the site does not link them, under its rule of aggregates only. The README describes them as a snapshot of about noon on 3 December, with retries still running at 16:30."
   }
  ]
 }
