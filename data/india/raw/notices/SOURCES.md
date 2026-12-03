@@ -489,3 +489,21 @@ again independently the same day. The figures are aggregates.
   The report does not say whether the 58,440 covers only electors sent a
   notice. It is given beside the 92,26,520 electors sent a notice and marked
   for inclusion, and the two together stay within the hearings completed.
+
+## Update of 2026-12-03
+
+Two rows were added from two primary sources, read on 2026-12-03 from the
+images posted with them at full size, and read again independently the same
+day. The figures are aggregates.
+
+- **Delhi**: 33,04,991 of 33,14,032 electors issued notices for no mapping or
+  logical discrepancies parked for inclusion in the final roll as on 30
+  November, and 33,05,466 as on 2 December, from the press notes of the
+  office of the Delhi Chief Electoral Officer of those dates, posted on the
+  office's account on X. Both are exact, and the second leaves 8,566. The same
+  caveat as the earlier Delhi counts applies, and neither note gives a count
+  of notices decided against electors. The 30 November count supersedes the
+  33,00,164 of 26 November and is superseded by the 2 December count.
+  The note of 30 November gives 38,457 Form 7 applications disposed of and
+  the note of 2 December gives 83,581, beside 88,509 received till 25
+  November, a rise the notes do not explain.
