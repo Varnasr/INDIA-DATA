@@ -84,6 +84,11 @@ PAGES = [
      'asdd_moved': {'cite': 'c_hr_asdd_moved', 'until': '2026-12-07', 'decided': '2026-12-15', 'by': None},
      'ceo': [['site', 'https://ceoharyana.gov.in/']]},
     {'state': 'Nagaland', 'place': 'nl', 'path': 'nagaland/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
+     # the Commission's order of 4 December 2026, as Eastern Mirror gives it:
+     # forms until 7 December and decided by 15 December. The order itself
+     # was not found on the Commission's website
+     'asdd_moved': {'cite': 'c_nl_asdd_moved', 'until': '2026-12-07', 'decided': '2026-12-15',
+                    'by': 'Eastern Mirror'},
      'ceo': [['site', 'https://ceo.nagaland.gov.in/']]},
     # The states and union territories whose revision is over, and Tripura,
     # whose draft is still to come. A Chief Electoral Officer's address is
@@ -213,6 +218,9 @@ CITE = {
     # Maharashtra: the Commission's letter of 2 December 2026, as the Chief
     # Electoral Officer's press note of 3 December gives it
     'c_mh_asdd_moved': ('timeline', '2026-12-02', "Maharashtra's forms for electors marked absent, shifted, dead or duplicate taken until 5 December"),
+    # Nagaland: the Commission's order of 4 December 2026, on the Chief
+    # Electoral Officer's request, as Eastern Mirror reported it
+    'c_nl_asdd_moved': ('timeline', '2026-12-04', "Nagaland's forms for electors marked absent, shifted, dead or duplicate taken until 7 December"),
     # the special summary revision of 15 October 2026 in 17 states and union
     # territories, and the forms of the 1960 Rules used outside the revision
     'c_ssr': ('timeline', '2026-10-15', 'A summary revision where the revision is over'),
