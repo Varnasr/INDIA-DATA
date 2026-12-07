@@ -57,9 +57,20 @@ PAGES = [
      'ceo': [['site', 'https://ceodelhi.gov.in/'], ['x', 'https://x.com/CeodelhiOffice']],
      'bench': 'c_bench', 'split': True, 'form7': ['c_dl_form7', 'c_dl_form7_verify']},
     {'state': 'Maharashtra', 'place': 'mh', 'path': 'maharashtra/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
+     # the Commission's letter of 2 December 2026, as the Chief Electoral
+     # Officer's press note of 3 December gives it, moved the last day for
+     # these forms to 5 December and left 10 December for deciding them
+     'asdd_moved': {'cite': 'c_mh_asdd_moved', 'until': '2026-12-05', 'decided': '2026-12-10',
+                    'by': 'the Chief Electoral Officer'},
      'ceo': [['site', 'https://ceoelection.maharashtra.gov.in/']]},
-    {'state': 'Jharkhand', 'place': 'jh', 'path': 'jharkhand/now/', 'ceo': [], 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates'},
+    {'state': 'Jharkhand', 'place': 'jh', 'path': 'jharkhand/now/', 'ceo': [], 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
+     # the Commission's letter of 1 December 2026, read on its website:
+     # forms until 5 December, 10 December for deciding them kept. "by" is
+     # None because the step rests on the letter and names no outlet for it
+     'asdd_moved': {'cite': 'c_jh_asdd_moved', 'until': '2026-12-05', 'decided': '2026-12-10', 'by': None}},
     {'state': 'Andhra Pradesh', 'place': 'ap', 'path': 'andhrapradesh/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
+     # the Commission's letter of 1 December 2026, read on its website
+     'asdd_moved': {'cite': 'c_ap_asdd_moved', 'until': '2026-12-05', 'decided': '2026-12-10', 'by': None},
      'ceo': [['x', 'https://x.com/CEOAndhra']]},
     {'state': 'Telangana', 'place': 'hyd', 'path': 'hyderabad/telangana/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
      # the Commission's letter of 1 December 2026 moved the last day for
@@ -68,8 +79,16 @@ PAGES = [
                     'by': 'The Times of India and Telangana Today'},
      'ceo': [['x', 'https://x.com/CEO_Telangana']]},
     {'state': 'Haryana', 'place': 'hr', 'path': 'haryana/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
+     # the Commission's letter of 1 December 2026, read on its website:
+     # forms until 7 December and decided by 15 December
+     'asdd_moved': {'cite': 'c_hr_asdd_moved', 'until': '2026-12-07', 'decided': '2026-12-15', 'by': None},
      'ceo': [['site', 'https://ceoharyana.gov.in/']]},
     {'state': 'Nagaland', 'place': 'nl', 'path': 'nagaland/now/', 'asdd': 'c_asdd_again', 'asdd_dates': 'c_asdd_dates',
+     # the Commission's order of 4 December 2026, as Eastern Mirror gives it:
+     # forms until 7 December and decided by 15 December. The order itself
+     # was not found on the Commission's website
+     'asdd_moved': {'cite': 'c_nl_asdd_moved', 'until': '2026-12-07', 'decided': '2026-12-15',
+                    'by': 'Eastern Mirror'},
      'ceo': [['site', 'https://ceo.nagaland.gov.in/']]},
     # The states and union territories whose revision is over, and Tripura,
     # whose draft is still to come. A Chief Electoral Officer's address is
@@ -189,6 +208,19 @@ CITE = {
     # handing out and collecting those forms to 5 December and leaving 10
     # December for deciding them
     'c_tg_asdd_moved': ('timeline', '2026-12-01', "Telangana's forms for electors marked absent, shifted, dead or duplicate taken until 5 December"),
+    # Andhra Pradesh, Haryana and Jharkhand: the Commission's letters of 1
+    # December 2026, each on the Chief Electoral Officer's request of 30
+    # November, read on the Commission's website. Haryana's moved the day
+    # for deciding the forms to 15 December, the other two kept 10 December
+    'c_ap_asdd_moved': ('timeline', '2026-12-01', "Andhra Pradesh's forms for electors marked absent, shifted, dead or duplicate taken until 5 December"),
+    'c_hr_asdd_moved': ('timeline', '2026-12-01', "Haryana's forms for electors marked absent, shifted, dead or duplicate taken until 7 December"),
+    'c_jh_asdd_moved': ('timeline', '2026-12-01', "Jharkhand's forms for electors marked absent, shifted, dead or duplicate taken until 5 December"),
+    # Maharashtra: the Commission's letter of 2 December 2026, as the Chief
+    # Electoral Officer's press note of 3 December gives it
+    'c_mh_asdd_moved': ('timeline', '2026-12-02', "Maharashtra's forms for electors marked absent, shifted, dead or duplicate taken until 5 December"),
+    # Nagaland: the Commission's order of 4 December 2026, on the Chief
+    # Electoral Officer's request, as Eastern Mirror reported it
+    'c_nl_asdd_moved': ('timeline', '2026-12-04', "Nagaland's forms for electors marked absent, shifted, dead or duplicate taken until 7 December"),
     # the special summary revision of 15 October 2026 in 17 states and union
     # territories, and the forms of the 1960 Rules used outside the revision
     'c_ssr': ('timeline', '2026-10-15', 'A summary revision where the revision is over'),
@@ -343,8 +375,15 @@ def build():
                 y, mo, d = m[k].split('-')
                 if '%d %s' % (int(d), MONTHS[int(mo) - 1]) not in said:
                     raise SystemExit('FAIL - %s: its asdd_moved date %s (%s) is not in the step it cites' % (name, k, m[k]))
-            # the outlets the page names must be the ones the step names
-            if m['by'] + ' reported' not in said:
+            # the outlets the page names must be the ones the step names.
+            # "by" is None only where the step rests on the Commission's
+            # letter itself, and then the step must cite that letter on the
+            # Commission's website
+            if m['by'] is None:
+                srcs = [x['src'] for x in P[spec[0]] if x['date'] == spec[1] and x['title'] == spec[2]][0]
+                if not any(u['url'].startswith('https://www.eci.gov.in/eci/public/api/document?id=') for u in srcs):
+                    raise SystemExit('FAIL - %s: its asdd_moved names no outlet and the step it cites gives no letter of the Commission' % name)
+            elif m['by'] + ' reported' not in said:
                 raise SystemExit('FAIL - %s: its asdd_moved outlets %r are not named in the step it cites' % (name, m['by']))
             # a day for deciding the forms that the order left where the
             # Commission's letter of 17 November put it is "kept", and the

@@ -88,7 +88,8 @@
     // against the step it cites, each a sentence of its own to translate
     var BY = {
       'The Tribune and The Indian Express': L('The Tribune and The Indian Express'),
-      'The Times of India and Telangana Today': L('The Times of India and Telangana Today')
+      'The Times of India and Telangana Today': L('The Times of India and Telangana Today'),
+      'the Chief Electoral Officer': L('the Chief Electoral Officer')
     };
     var mvBy = mv ? (BY[mv.by] || E(mv.by)) : '';
     var asdd = pg.asdd && C[pg.asdd] ? sec('marked-absent-shifted-dead-or-duplicate', L('If you were left off the draft as absent, shifted, dead or duplicate'),
@@ -102,7 +103,13 @@
       // 1 December, which left the day for deciding them as it was. The
       // "kept" sentence says "decision", because no report on Telangana's
       // calls the under secretary's communication of 1 December an order
-      (mv ? p((mv.kept
+      // a step resting on the Commission's own letter, with no outlet
+      // between it and the reader (build_now.py allows "by" to be empty
+      // only then), says so and names no one
+      (mv && !mv.by ? p((mv.kept
+        ? L('The Commission\'s letter of {d} moved the last day for handing out and collecting these forms in {s} to {u}, and kept {x} as the day for deciding them.', { d: D(C[mv.cite].date), s: s, u: D(mv.until), x: D(mv.decided) })
+        : L('The Commission\'s letter of {d} moved the last day for handing out and collecting these forms in {s} to {u}, and the day for deciding them to {x}.', { d: D(C[mv.cite].date), s: s, u: D(mv.until), x: D(mv.decided) }))) :
+      mv ? p((mv.kept
         ? L('The Commission\'s decision of {d}, as {o} reported it, moved the last day for handing out and collecting these forms in {s} to {u}, and kept {x} as the day for deciding them.', { d: D(C[mv.cite].date), o: mvBy, s: s, u: D(mv.until), x: D(mv.decided) })
         : L('The Commission\'s order of {d}, as {o} reported it, moved the last day for handing out and collecting these forms in {s} to {u}, and the day for deciding them to {x}.', { d: D(C[mv.cite].date), o: mvBy, s: s, u: D(mv.until), x: D(mv.decided) }))) : '') +
       // Delhi: the Chief Electoral Officer's press note of 17 November 2026

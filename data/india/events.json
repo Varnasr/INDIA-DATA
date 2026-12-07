@@ -2,7 +2,7 @@
  "checked": "2026-10-22",
  "scope": "Jan Sunwais, marches, protests, rallies, conventions and press conferences about the revision, organised by civil-society groups, independent commissions, youth groups and political parties of every side. Events organised by a political party are marked. The Election Commission's and the Chief Electoral Officers' own camps are left out, and their dates are on the Rules page.",
  "counts": {
-  "events": 99
+  "events": 98
  },
  "events": [
   {
@@ -1776,24 +1776,6 @@
    "party": true
   },
   {
-   "id": "ev-79",
-   "title": "INDIA bloc rally in Bhopal against the revision",
-   "organiser": "The INDIA bloc of opposition parties (the Madhya Pradesh Congress president Jitu Patwari confirmed it)",
-   "start": "2026-12-12",
-   "end": "",
-   "time": "",
-   "place": "Bhopal",
-   "kind": "rally",
-   "states": [
-    "Madhya Pradesh"
-   ],
-   "url": "https://www.jagran.com/madhya-pradesh/bhopal-indi-alliance-bhopal-rally-rahul-priyanka-akhilesh-to-attend-40442202.html",
-   "source_kind": "report",
-   "quote": "इसमें तय किया गया कि आगामी 12 दिसंबर को भोपाल में इंडी गठबंधन की बड़ी रैली की जाएगी।",
-   "what": "A large rally of the INDIA bloc proposed for Bhopal on 12 December, against what the parties allege are irregularities in the revision, Dainik Jagran reported. The paper reports that a meeting in Delhi on 19 November decided to take the agitation from Delhi to the capitals of the states, beginning with Bhopal, and to hold a 'vote rakshak' march as well. It reports that the Congress president Mallikarjun Kharge, the Leader of the Opposition in the Lok Sabha Rahul Gandhi, the MP Priyanka Gandhi Vadra and the Samajwadi Party president Akhilesh Yadav are to attend with senior leaders of other parties. Jitu Patwari confirmed the rally and said leaders of all the alliance's parties would take part and that more than one lakh people would gather.",
-   "party": true
-  },
-  {
    "id": "ev-98",
    "title": "INDIA bloc rally in Ahmedabad against the revision",
    "organiser": "The INDIA bloc of opposition parties",
@@ -1822,6 +1804,11 @@
    "id": "ev-55",
    "title": "Mumbai BJP 'Lokshahi Bachav, Arajakta Hatav' padyatra",
    "why": "Dropped on 30 October 2026 because no source about this march connects it to the revision. Navarashtra (Vivek, 29 October 2026, 21:26 IST), read in full from the JSON-LD articleBody with curl, gives the date, the route from Shivaji Park to Kamgar Maidan, Amit Satam's press conference and the programmes until 10 November, and is about the Congress and Rahul Gandhi with no mention of the revision, the roll or the Election Commission. NDTV Marathi's video page of 29 October 2026, read through Firecrawl, describes the march as against the INDIA alliance and the Cockroach Janta Party and does not mention the revision either. NDTV's national report of 26 October and ANI of 28 October name Fadnavis for Maharashtra without naming Mumbai or this march."
+  },
+  {
+   "id": "ev-79",
+   "title": "INDIA bloc rally in Bhopal against the revision",
+   "why": "Dropped on 7 December 2026. Jitu Patwari said in a post on X on 3 December 2026 at 10:50 pm IST (x.com/jitupatwari/status/2128539902543602137) that the 'Samvidhan Raksha March' (संविधान रक्षा मार्च) due in Bhopal on 12 December was postponed for now and that a new date would be announced soon. His post of 3:44 pm IST the same day (x.com/jitupatwari/status/2128432572485267565) calls the march of 12 December in Bhopal the INDIA bloc's 'Samvidhan Bachao March' under Rahul Gandhi's leadership, which ties the postponed march to this rally. India Today (Ravish Pal Singh, Bhopal, 4 December 2026, 11:14 am IST) reports three days of talks between the Congress and the police administration over the venue and permission without agreement, and the planned march from Board Office Square to Lal Parade Ground, and places the postponement amid the opposition's dispute over the delimitation bill. The Times of India (Times News Network, Bhopal, 4 December 2026, 5:50 am IST, free to read) reports that the party gave no reason. Both were read in full with curl on 7 December 2026, and a web search that day found no new date. The rally was announced in Dainik Jagran on 19 November 2026. Postponed with no new date, so it is dropped as ev-29 was. The fix keeps the updated description for when a new date is announced."
   }
  ]
 }

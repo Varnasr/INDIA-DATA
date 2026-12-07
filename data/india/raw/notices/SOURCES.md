@@ -507,3 +507,23 @@ day. The figures are aggregates.
   The note of 30 November gives 38,457 Form 7 applications disposed of and
   the note of 2 December gives 83,581, beside 88,509 received till 25
   November, a rise the notes do not explain.
+
+## Update of 2026-12-07
+
+One row was added from a primary source, read on 2026-12-07 from the images
+posted with it at full size. The figure is an aggregate.
+
+- **Delhi**: 33,05,705 of 33,14,032 electors issued notices for no mapping or
+  logical discrepancies parked for inclusion in the final roll, from the press
+  note of the office of the Delhi Chief Electoral Officer dated 4 December,
+  posted on the office's account on X. It is exact and leaves 8,327. The same
+  caveat as the earlier Delhi counts applies, and the note gives no count of
+  notices decided against electors. It supersedes the 33,05,466 of 2 December.
+- **Telangana**: no row was added. The Times of India of 5 December (U Sudhakar
+  Reddy) gives 2,64,27,285 electors cleared for the final roll, 59,650 declared
+  ineligible and 278 pending as of 4 December. The three add exactly to the
+  2,64,87,213 electors on the draft, so the 59,650 counts every elector on the
+  draft found ineligible, the basis of the 58,772 of 20 November that was left
+  out, and the earlier Telangana rows count only electors sent a notice. Its
+  notice figures (92.88 lakh issued, 92.29 lakh cleared, 80.37 lakh after
+  hearings and 11.91 lakh without) are rounded.

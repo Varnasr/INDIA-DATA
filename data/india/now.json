@@ -1,5 +1,14 @@
 {
  "cite": {
+  "c_ap_asdd_moved": {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "name": "ECI letter No. 23/2026-ERS (Vol. I) of 01.12.2026 to the Chief Electoral Officer, Andhra Pradesh",
+     "url": "https://www.eci.gov.in/eci/public/api/document?id=17564"
+    }
+   ]
+  },
   "c_asdd_again": {
    "date": "2026-11-06",
    "items": [
@@ -434,6 +443,32 @@
     }
    ]
   },
+  "c_hr_asdd_moved": {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "name": "ECI letter No. 23/2026-ERS (Vol. II) of 01.12.2026 to the Chief Electoral Officer, Haryana",
+     "url": "https://www.eci.gov.in/eci/public/api/document?id=17566"
+    }
+   ]
+  },
+  "c_jh_asdd_moved": {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "name": "ECI letter No. 23/2026-ERS (Vol. I) of 01.12.2026 to the Chief Electoral Officer, Jharkhand",
+     "url": "https://www.eci.gov.in/eci/public/api/document?id=17567"
+    },
+    {
+     "name": "The Times of India, 03.12.2026",
+     "url": "https://timesofindia.indiatimes.com/city/ranchi/applications-filed-after-dec-7-wont-be-considered-for-inclusion-ceo/articleshow/136425359.cms"
+    },
+    {
+     "name": "The New Indian Express, 04.12.2026",
+     "url": "https://www.newindianexpress.com/india/2026/Dec/04/jharkhand-completes-96-of-sir-hearings-in-logical-discrepancy-no-mapping-cases"
+    }
+   ]
+  },
   "c_listed_daily": {
    "date": "2025-06-24",
    "items": [
@@ -453,6 +488,28 @@
     {
      "name": "ECI press release of 10.12.2025 (PIB)",
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201588&reg=3&lang=1"
+    }
+   ]
+  },
+  "c_mh_asdd_moved": {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "name": "Chief Electoral Officer, Maharashtra, press note of 03.12.2026 (in Marathi), as posted on the office's account on X",
+     "url": "https://x.com/CEO_Maharashtra/status/2128477979164791290"
+    },
+    {
+     "name": "PTI in ThePrint, 03.12.2026",
+     "url": "https://theprint.in/india/maharashtra-sir-enumeration-form-distribution-and-collection-deadline-extended-to-dec-5-by-eci/3116851/"
+    }
+   ]
+  },
+  "c_nl_asdd_moved": {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "name": "Eastern Mirror, 05.12.2026",
+     "url": "https://www.easternmirrornagaland.com/eci-extends-sir-form-collection-deadline-in-nagaland"
     }
    ]
   },
@@ -481,6 +538,10 @@
   "c_tg_asdd_moved": {
    "date": "2026-12-01",
    "items": [
+    {
+     "name": "ECI letter No. 23/2026-ERS (Vol. II) of 01.12.2026 to the Chief Electoral Officer, Telangana",
+     "url": "https://www.eci.gov.in/eci/public/api/document?id=17568"
+    },
     {
      "name": "The Times of India, 02.12.2026",
      "url": "https://timesofindia.indiatimes.com/city/hyderabad/ec-gives-73-lakh-excluded-telangana-voters-5-more-days-to-get-back-on-rolls/articleshow/136345651.cms"
@@ -534,6 +595,13 @@
   "Andhra Pradesh": {
    "asdd": "c_asdd_again",
    "asdd_dates": "c_asdd_dates",
+   "asdd_moved": {
+    "by": null,
+    "cite": "c_ap_asdd_moved",
+    "decided": "2026-12-10",
+    "kept": true,
+    "until": "2026-12-05"
+   },
    "ceo": [
     [
      "x",
@@ -738,11 +806,11 @@
     },
     "discrepancy": 1933134,
     "hearings": {
-     "date": "2026-12-02",
+     "date": "2026-12-04",
      "kind": "primary",
-     "n": 3305466,
+     "n": 3305705,
      "rounded": false,
-     "url": "https://x.com/CeodelhiOffice/status/2128129572235538861"
+     "url": "https://x.com/CeodelhiOffice/status/2128861202579395045"
     },
     "kind": "press",
     "lists_date": "2026-09-21",
@@ -774,7 +842,7 @@
    "courts": [
     [
      "Bombay High Court at Goa",
-     4
+     5
     ]
    ],
    "form8": "c_goa_form8",
@@ -838,6 +906,13 @@
   "Haryana": {
    "asdd": "c_asdd_again",
    "asdd_dates": "c_asdd_dates",
+   "asdd_moved": {
+    "by": null,
+    "cite": "c_hr_asdd_moved",
+    "decided": "2026-12-15",
+    "kept": false,
+    "until": "2026-12-07"
+   },
    "ceo": [
     [
      "site",
@@ -884,6 +959,13 @@
   "Jharkhand": {
    "asdd": "c_asdd_again",
    "asdd_dates": "c_asdd_dates",
+   "asdd_moved": {
+    "by": null,
+    "cite": "c_jh_asdd_moved",
+    "decided": "2026-12-10",
+    "kept": true,
+    "until": "2026-12-05"
+   },
    "ceo": [],
    "courts": [],
    "label": "Jharkhand 2026",
@@ -1040,6 +1122,13 @@
   "Maharashtra": {
    "asdd": "c_asdd_again",
    "asdd_dates": "c_asdd_dates",
+   "asdd_moved": {
+    "by": "the Chief Electoral Officer",
+    "cite": "c_mh_asdd_moved",
+    "decided": "2026-12-10",
+    "kept": true,
+    "until": "2026-12-05"
+   },
    "ceo": [
     [
      "site",
@@ -1169,6 +1258,13 @@
   "Nagaland": {
    "asdd": "c_asdd_again",
    "asdd_dates": "c_asdd_dates",
+   "asdd_moved": {
+    "by": "Eastern Mirror",
+    "cite": "c_nl_asdd_moved",
+    "decided": "2026-12-15",
+    "kept": false,
+    "until": "2026-12-07"
+   },
    "ceo": [
     [
      "site",
@@ -1520,7 +1616,7 @@
    "courts": [
     [
      "Supreme Court",
-     14
+     15
     ],
     [
      "Appellate tribunal (West Bengal)",
@@ -1528,7 +1624,7 @@
     ],
     [
      "Calcutta High Court",
-     9
+     10
     ]
    ],
    "label": "West Bengal 2026",
