@@ -507,3 +507,23 @@ day. The figures are aggregates.
   The note of 30 November gives 38,457 Form 7 applications disposed of and
   the note of 2 December gives 83,581, beside 88,509 received till 25
   November, a rise the notes do not explain.
+
+## Update of 2026-12-07
+
+One row was added from a press report, read on 2026-12-07 and checked
+against a second report and the office's post on X. The figure is an
+aggregate.
+
+- **Jharkhand**: 57,28,171 notices disposed of and digitised as on 3
+  December, from the Chief Electoral Officer, K. Ravi Kumar, at a review
+  meeting (The Times of India, Ranchi, 3 December 2026, 9:02 pm IST, free to
+  read), with the same figures in The New Indian Express (4 December 2026,
+  with PTI). The CEO gives 59,53,994 notices in the no mapping, logical
+  discrepancy and other categories, but the number equals the two notice
+  categories of the bulletin of 1 December exactly (14,03,972 and
+  45,50,022), so the row is read as those two. As on 1 December, the
+  59,53,994 is not a row as a total of notices. The figures do not add up.
+  59,53,994 less 57,28,171 is 2,25,823, and the CEO gives 2,25,623 pending,
+  200 fewer. The office's post on X (@ceojharkhand, 3 December 2026) gives
+  57.27 lakh and 2.25 lakh, which settles neither figure. The row carries the
+  disposed count as both papers print it.
