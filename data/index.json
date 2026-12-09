@@ -1,7 +1,7 @@
 {
  "title": "Off the Roll: index of the published data files",
  "url": "https://offtheroll.in/data/index.json",
- "built": "2026-12-08",
+ "built": "2026-12-09",
  "licence": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -13,7 +13,7 @@
  },
  "counts": {
   "files": 470,
-  "bytes": 16979285
+  "bytes": 17090959
  },
  "files": [
   {
@@ -44,7 +44,7 @@
    "path": "data/search.json",
    "description": "Every page, constituency and district the search box finds",
    "format": "JSON",
-   "bytes": 1007514,
+   "bytes": 1027774,
    "keys": [
     "places",
     "pages",
@@ -56,7 +56,7 @@
    "path": "data/updates.json",
    "description": "What has been added, by date, as on the What's new page",
    "format": "JSON",
-   "bytes": 158003,
+   "bytes": 161106,
    "keys": [
     "note",
     "entries"
@@ -4245,7 +4245,7 @@
    "path": "data/india/court_listings.csv",
    "description": "The hearings and deadlines ahead in the court cases on the revision, each with the report that gives its date",
    "format": "CSV",
-   "bytes": 17473,
+   "bytes": 18640,
    "columns": [
     "date",
     "date_kind",
@@ -4265,7 +4265,7 @@
    "path": "data/india/courts.json",
    "description": "All India: courts",
    "format": "JSON",
-   "bytes": 474496,
+   "bytes": 492831,
    "keys": [
     "matters",
     "other",
@@ -4291,7 +4291,7 @@
    "path": "data/india/disputes.csv",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source",
    "format": "CSV",
-   "bytes": 766990,
+   "bytes": 785576,
    "columns": [
     "section",
     "date",
@@ -4312,7 +4312,7 @@
    "path": "data/india/disputes.json",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source. The same table as data/india/disputes.csv, as JSON",
    "format": "JSON",
-   "bytes": 1184465,
+   "bytes": 1217998,
    "keys": [
     "listings",
     "sections",
@@ -4352,7 +4352,7 @@
    "path": "data/india/events.json",
    "description": "Jan Sunwais, marches, protests and press conferences about the revision, with dates and sources",
    "format": "JSON",
-   "bytes": 121930,
+   "bytes": 122754,
    "keys": [
     "checked",
     "scope",
@@ -4693,7 +4693,7 @@
    "path": "data/india/reads.json",
    "description": "Further reading and viewing on the revision, with outlets, dates and summaries",
    "format": "JSON",
-   "bytes": 204576,
+   "bytes": 209197,
    "keys": [
     "groups",
     "items",
@@ -7218,7 +7218,7 @@
    "path": "downloads/all-tables.zip",
    "description": "Every table as CSV in one zip file",
    "format": "ZIP",
-   "bytes": 844963,
+   "bytes": 850270,
    "licence": "CC BY 4.0"
   },
   {
@@ -7253,7 +7253,7 @@
    "path": "downloads/india-all-states.xlsx",
    "description": "All India, Excel workbook",
    "format": "Excel",
-   "bytes": 476426,
+   "bytes": 482364,
    "licence": "CC BY 4.0"
   },
   {
