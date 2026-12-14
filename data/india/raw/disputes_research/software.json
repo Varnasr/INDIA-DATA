@@ -1121,6 +1121,23 @@
    "response": "The report is for subscribers, and only the headline, the standfirst and the first paragraph that The Hindu shows free are used. They do not say how many electors to a house number the paper counted, whether any of the addresses hold many electors in fact, or whether the Chief Electoral Officer has replied. The counts are The Hindu's own and are not checked.",
    "note": "First reading, 10 December 2026. The Hindu, Bengaluru, by Rishita Khanna, published 10 December 2026 at 6:01 am IST and modified at 11:08 am. Subscription. Its JSON-LD marks it isAccessibleForFree false, so only what The Hindu shows free was used, which is the headline, the standfirst printed under it ('For this analysis, The Hindu examined the draft electoral rolls for all 224 Assembly constituencies available on the Chief Electoral Officer, Karnataka’s website') and the first paragraph, of which the quote is the first sentence. The page's markup carries the rest of the report, with the paper's table, its threshold, its rules for leaving entries out, its other examples and the Chief Electoral Officer's reply, and none of it is used. The headline gives 1.33 lakh and 1,754 without the number of electors to a house number. 690 is 74.5 per cent of 926. The dates of Karnataka's summary revision are not in process.json, which records them as to be announced. Placed with wrong entries on the rolls beside soft-70.",
    "bulk": []
+  },
+  {
+   "id": "soft-76",
+   "section": "instructions",
+   "state": "Telangana",
+   "place": "",
+   "date": "2026-12-12",
+   "kind": "press",
+   "outlet": "Deccan Chronicle",
+   "case": "",
+   "headline": "Nearly 4 Lakh Voter Entries Deleted During SIR",
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/nearly-4-lakh-voter-entries-deleted-during-sir-2013394",
+   "claim": "Telangana's Chief Electoral Officer, C. Sudharsan Reddy, directed election officials in a memo to examine complaints from booth level officers who said they had not received operational instructions after the Commission's directive of 6 November on enumeration forms for electors left off the draft roll, Deccan Chronicle reported on 13 December. The paper reports that the memo follows earlier instructions from the Commission to the Chief Electoral Officer over allegations by the Telangana Voter Rights Forum, which said officials from registration officers to booth level officers were unaware of the directive and were telling these electors to apply on Form 6 for fresh registration instead of following the procedure for being included again through enumeration forms.",
+   "quote": "Meanwhile, Chief Electoral Officer C. Sudharsan Reddy directed election officials through a memo to examine complaints from booth-level officers (BLOs) who said they had not received operational instructions following the Election Commission of India’s (ECI) November 6 directive on Enumeration Forms.",
+   "response": "The memo itself was not found, and its contents are as the paper reports them. The report does not give its date, say how many complaints there were, or say what the Commission's earlier instructions to the Chief Electoral Officer said.",
+   "note": "First reading, 14 December 2026. Deccan Chronicle, by DC Correspondent, published 13 December 2026 at 12:16 am IST, read in full from the JSON-LD articleBody with curl on 14 December 2026. Its JSON-LD carries no isAccessibleForFree marking and the page shows no paywall. The same report's counts of deletions are form7-138, and Siasat's account of it does not carry the memo. The item's date is the paper's day of count, 12 December, since the memo is not dated. The directive of 6 November is in process.json. The forum's survey of booth level officers is soft-73, and this item is placed beside it under instructions, because it concerns instructions to booth level officers under the Commission's written directive. The Chief Electoral Officer acts in office and is named.",
+   "bulk": []
   }
  ]
 }
