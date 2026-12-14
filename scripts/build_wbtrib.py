@@ -242,6 +242,16 @@ def build():
         if x['basis'] == 'official' and x['measure'] in ('filed', 'decided', 'pending') and x['appeals'] == 'all' and x['date_kind'] != 'reported':
             if x['measure'] not in latest or x['date'] > latest[x['measure']]['date']:
                 latest[x['measure']] = x
+    # The page's headline reads decided and pending as "by then", against the
+    # filed count, so they are taken on or before the date of the latest
+    # official filed count. A later decided count is on the chart.
+    if 'filed' in latest:
+        cut = latest['filed']['date']
+        for m in ('decided', 'pending'):
+            ok = [x for x in rows if x['basis'] == 'official' and x['measure'] == m and x['appeals'] == 'all'
+                  and x['date_kind'] != 'reported' and x['date'] <= cut]
+            if ok:
+                latest[m] = max(ok, key=lambda x: x['date'])
     return {'rows': rows, 'derived': derived, 'flags': flags, 'orders': orders,
             'latest_official': {k: v['id'] for k, v in sorted(latest.items())},
             'counts': {'rows': len(rows), 'sources': len({x['source'] for x in rows}), 'flags': len(flags)}}
