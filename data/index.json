@@ -1,7 +1,7 @@
 {
  "title": "Off the Roll: index of the published data files",
  "url": "https://offtheroll.in/data/index.json",
- "built": "2026-12-14",
+ "built": "2026-12-15",
  "licence": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -13,7 +13,7 @@
  },
  "counts": {
   "files": 470,
-  "bytes": 17479023
+  "bytes": 17589476
  },
  "files": [
   {
@@ -44,7 +44,7 @@
    "path": "data/search.json",
    "description": "Every page, constituency and district the search box finds",
    "format": "JSON",
-   "bytes": 1109376,
+   "bytes": 1132914,
    "keys": [
     "places",
     "pages",
@@ -56,7 +56,7 @@
    "path": "data/updates.json",
    "description": "What has been added, by date, as on the What's new page",
    "format": "JSON",
-   "bytes": 167094,
+   "bytes": 170174,
    "keys": [
     "note",
     "entries"
@@ -4265,7 +4265,7 @@
    "path": "data/india/courts.json",
    "description": "All India: courts",
    "format": "JSON",
-   "bytes": 528412,
+   "bytes": 532471,
    "keys": [
     "matters",
     "other",
@@ -4291,7 +4291,7 @@
    "path": "data/india/disputes.csv",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source",
    "format": "CSV",
-   "bytes": 866437,
+   "bytes": 889714,
    "columns": [
     "section",
     "date",
@@ -4312,7 +4312,7 @@
    "path": "data/india/disputes.json",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source. The same table as data/india/disputes.csv, as JSON",
    "format": "JSON",
-   "bytes": 1328104,
+   "bytes": 1357303,
    "keys": [
     "listings",
     "sections",
@@ -4327,7 +4327,7 @@
    "path": "data/india/disputes_counts.json",
    "description": "Counts of the protests and disputes by state and month",
    "format": "JSON",
-   "bytes": 573,
+   "bytes": 588,
    "keys": [
     "counts",
     "by_state"
@@ -4594,7 +4594,7 @@
    "path": "data/india/now.json",
    "description": "All India: now",
    "format": "JSON",
-   "bytes": 53575,
+   "bytes": 53617,
    "keys": [
     "cite",
     "pages"
@@ -4605,7 +4605,7 @@
    "path": "data/india/nrc.json",
    "description": "The National Register of Citizens, as set beside the revision, with sources",
    "format": "JSON",
-   "bytes": 58647,
+   "bytes": 59584,
    "keys": [
     "sections",
     "figures",
@@ -4633,7 +4633,7 @@
    "path": "data/india/process.json",
    "description": "How the revision was run: the rules as they changed, and each state's dates",
    "format": "JSON",
-   "bytes": 215123,
+   "bytes": 218202,
    "keys": [
     "as_of",
     "timeline",
@@ -4677,7 +4677,7 @@
    "path": "data/india/process_timeline.csv",
    "description": "Every order, letter, court order and judgment that changed how the revision was run",
    "format": "CSV",
-   "bytes": 74838,
+   "bytes": 77646,
    "columns": [
     "date",
     "who",
@@ -4693,7 +4693,7 @@
    "path": "data/india/reads.json",
    "description": "Further reading and viewing on the revision, with outlets, dates and summaries",
    "format": "JSON",
-   "bytes": 220511,
+   "bytes": 225314,
    "keys": [
     "groups",
     "items",
@@ -7218,7 +7218,7 @@
    "path": "downloads/all-tables.zip",
    "description": "Every table as CSV in one zip file",
    "format": "ZIP",
-   "bytes": 873045,
+   "bytes": 880448,
    "licence": "CC BY 4.0"
   },
   {
@@ -7253,7 +7253,7 @@
    "path": "downloads/india-all-states.xlsx",
    "description": "All India, Excel workbook",
    "format": "Excel",
-   "bytes": 507884,
+   "bytes": 516097,
    "licence": "CC BY 4.0"
   },
   {
