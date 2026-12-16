@@ -89,6 +89,19 @@ The All India row carries the press figures in lakh: electors before
 gives the roll before exactly as 4,16,27,694. The reasons are still rounded in
 the primary itself.
 
+## The final roll
+
+The final roll was published on 16 December 2026. The Chief Electoral
+Officer's own note was not found: the office's website did not answer and its
+account on X had nothing after 4 December when they were checked on 16
+December. The figures are from The South First of 16 December
+(https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/),
+which NTV Telugu, TV9 Telugu, Andhra Jyothy and Oneindia Telugu repeat. It
+gives 3,77,36,141 general electors (1,84,99,305 men, 1,92,34,018 women and
+2,818 third gender) and 64,296 service electors, for 3,78,00,437 in all. It
+does not give the names added and deleted after the draft, by form, or the
+final roll by district or constituency. Recorded `net` and `press`.
+
 ## What was looked for and not found
 
 - An AC-wise table of the roll before, the draft or the names left off. The
@@ -96,6 +109,6 @@ the primary itself.
   websites; those are lists of named electors and were not opened. The CEO
   site itself could not be reached.
 - Reasons by district or by sex.
-- The final roll (due 16 October 2026) and claims and objections admitted.
+- Claims and objections admitted.
 - A split of the notices between the no-mapping list and the logical
   discrepancy list, by district or for the state.
