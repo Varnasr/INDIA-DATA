@@ -73,7 +73,9 @@ def schedules(process=None):
     A block marked "postponed" (West Bengal's Chief Electoral Officer, 20
     November 2026) carries no dates. It keeps the dates and the order of the
     block before it, so a draft already recorded still matches, and adds
-    postponed=<the step's date>. The next block with dates replaces it."""
+    postponed=<the step's date>. The next block with dates replaces it, and
+    when it keeps the same draft date it keeps the earlier order too and adds
+    changed=<the step's date>."""
     D = process or json.load(open(PROCESS, encoding='utf-8'))
     out = {}
     for t in sorted(D['timeline'], key=lambda t: t['date']):
@@ -85,6 +87,11 @@ def schedules(process=None):
                 if st not in out:
                     raise SystemExit('%s: a postponed summary revision in %s with no schedule before it' % (t['date'], st))
                 out[st] = dict(out[st], postponed=t['date'], postponed_title=t['title'])
+            elif st in out and out[st].get('draft') == s.get('draft'):
+                # a later block that keeps the draft date (an extension of
+                # claims, as in Manipur on 15 December 2026) changes the later
+                # dates and keeps the order the draft was published under
+                out[st] = dict(s, order_date=out[st]['order_date'], title=out[st]['title'], changed=t['date'])
             else:
                 out[st] = dict(s, order_date=t['date'], title=t['title'])
     return out
