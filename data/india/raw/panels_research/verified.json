@@ -964,5 +964,276 @@
   "claim_index": 1,
   "status": "confirmed",
   "note": "Second reading, 25 November 2026, by an independent second reader in a separate session, every source fetched again into a scratch directory. The report's PDF (hrw.org/sites/default/files/media_2026/11/india1126web.pdf) and its page (datePublished 2026-11-23T20:30:00-0500, which calls it a 95-page report) fetched again with curl and the PDF read with pdftotext. The release, 'India: Modi Rule Has Weakened Democratic Institutions', fetched again and read in full. The quotation is verbatim. It is a judgement and stands with no figures beside it, as the panel shows it."
+ },
+ {
+  "person": "Amit Shah",
+  "claim_index": 5,
+  "status": "confirmed",
+  "note": "Firecrawl youtube-com video_details: Aaj Tak, published 2026-12-01T08:30:11Z, 630 s (10:30), title as given. Hindi auto-captions read in full with timings. Caption at 6:49.8 '13 करोड़ का जो आंकड़ा है' then 6:52 'इसमें 2 करोड़ 80 लाख लोग ऐसे हैं जिनकी मृत्यु हो गई।' Verbatim, his own words in his reply. states.json total.dead 2,79,69,558 of total.removed 13,39,03,307 across 31 states, shares.dead 20.91: as stated."
+ },
+ {
+  "person": "Amit Shah",
+  "claim_index": 6,
+  "status": "confirmed",
+  "note": "Firecrawl youtube-com video_details: Aaj Tak, published 2026-12-01T08:30:11Z, 630 s (10:30), title as given. Hindi auto-captions read in full with timings. Caption from 7:10.8 to 7:31.6; the two elisions drop 'कोई बेंगलुरु से कलकत्ता गए' and 'बेटियों की शादी हो गई। तो उसका मतदाता का एड्रेस नहीं बदलेगा?'. Verbatim and his own words. total.shifted_absent_other 9,56,35,923; 6.30+3.01 = 9.31 crore, about 25 lakh short: right. final.made_up_pct 13.7 across 25 states: right. Kind 'framing' fits."
+ },
+ {
+  "person": "Amit Shah",
+  "claim_index": 7,
+  "status": "corrected",
+  "note": "Firecrawl youtube-com video_details: Aaj Tak, published 2026-12-01T08:30:11Z, 630 s (10:30), title as given. Hindi auto-captions read in full with timings. Caption 7:38.4 '3 करोड़ 1 लाख लोग ऐसे थे', 7:41.3 'जो अपना दावा लेकर आए ही नहीं, पाए ही नहीं गए।', 7:57.9 'और 1 करोड़ 1 करोड़ 2 लाख लोग' 8:01.6 'डुप्लीकेट रजिस्ट्रेशन।'. The quote's 'और 1 करोड़ 2 लाख लोग' is not in the captions (he restarts the number), so the fix quotes the contiguous words after the restart. total.duplicate 1,01,48,459: matches. Sum 2.80+6.30+3.01+1.02 = 13.13 crore against 13.39: right.",
+  "fix": {
+   "quote": "3 करोड़ 1 लाख लोग ऐसे थे जो अपना दावा लेकर आए ही नहीं, पाए ही नहीं गए। ... 1 करोड़ 2 लाख लोग डुप्लीकेट रजिस्ट्रेशन।"
+  }
+ },
+ {
+  "person": "Ravish Kumar",
+  "claim_index": 7,
+  "status": "confirmed",
+  "note": "video_details: Ravish Kumar Official, published 2026-12-12T11:54:16Z, 1536 s (25:36), title as given. Hindi auto-captions read with timings. Caption 11:40.4 to 11:55: 'यूपी में पहले एसआई हुआ, 10 अप्रैल 2026 को फाइनल वोटर लिस्ट आ गई, एसआई समाप्त हो गया, बंद हो गया। तब इसमें ढाई करोड़ वोटर बाहर आ गए।' Verbatim, his narration (the preceding clip of the BJP speaker ends at 11:26). UP final_date 2026-04-10, removed 2,88,74,067, net_fall 2,04,45,300, electors_final 13,39,84,792, adults_2026 16,16,85,000 (gap 2.77 crore): all as stated."
+ },
+ {
+  "person": "Ravish Kumar",
+  "claim_index": 8,
+  "status": "confirmed",
+  "note": "video_details: Ravish Kumar Official, published 2026-12-12T11:54:16Z, 1536 s (25:36), title as given. Hindi auto-captions read with timings. Caption 15:02.5 to 15:24.7, verbatim, his narration. ssr_draft.json UP draft.base 13,39,84,792, electors 13,58,68,905, change 18,84,113, added and deleted null: as stated. The point that a net change is not a count of Form 6s is sound."
+ },
+ {
+  "person": "Ravish Kumar",
+  "claim_index": 9,
+  "status": "confirmed",
+  "note": "video_details: Ravish Kumar Official, published 2026-12-12T11:54:16Z, 1536 s (25:36), title as given. Hindi auto-captions read with timings. Caption 24:12.3 to 24:29.5, verbatim, his narration resuming at 24:05 after a clip of the CEO. adults_2026 16,16,85,000 and draft 13,58,68,905, gap 2,58,16,095, 84.0 per cent: arithmetic right. Kind fits."
+ },
+ {
+  "person": "Ravish Kumar",
+  "claim_index": 10,
+  "status": "confirmed",
+  "note": "video_details: Ravish Kumar Official, published 2026-12-12T11:54:16Z, 1536 s (25:36), title as given. Hindi auto-captions read with timings. Caption 19:51.8 to 20:09.6, verbatim; '23 लाख' is at 19:44, as the check says. tribunals.json rows dated 2026-12-10: filed (by_deleted) 22,29,996, decided 1,27,533 'in 136 working days', tribunals 19; the cited Wire URL's slug reads 'eci-says-it-can-clear-bengals-excluded-voter-appeals-by-december-31-2028'. All as stated."
+ },
+ {
+  "person": "Yogendra Yadav",
+  "claim_index": 7,
+  "status": "confirmed",
+  "note": "video_details: Yogendra Yadav channel, published 2026-12-11T12:14:15Z, 1144 s (19:04), title as given. Hindi auto-captions read with timings. Caption 6:32.0 to 6:52.3, verbatim, his own words. The worker is named on camera at 6:29 and called a Congress party man at 17:58; the quote names no one and should stay that way. form7_bulk dl-mustafabad: count 787 (from form7-60), 16 of 20 agents denied filing, 36 of 37 false (6 Nov), 859 of 869 false (9 Dec): all as stated. Kind 'count from official data' is loose (the 70 is the worker's own count from the official lists) but acceptable. Privacy: the video names residents and the objectors in the CEO list; do not carry any of those names."
+ },
+ {
+  "person": "Yogendra Yadav",
+  "claim_index": 8,
+  "status": "confirmed",
+  "note": "video_details: Yogendra Yadav channel, published 2026-12-11T12:14:15Z, 1144 s (19:04), title as given. Hindi auto-captions read with timings. Caption 13:31.3 'चिंता एकदम' to 13:42.9 'खिलाफ शिकायत की है।', verbatim, his words to residents. states.json final.waiting includes Delhi; form7-58 (31 Oct) says officers would visit every elector named before deleting. Kind 'concession' fits."
+ },
+ {
+  "person": "Yogendra Yadav",
+  "claim_index": 9,
+  "status": "corrected",
+  "note": "video_details: Yogendra Yadav channel, published 2026-12-11T12:14:15Z, 1144 s (19:04), title as given. Hindi auto-captions read with timings. Caption 14:45.1 to 15:08.8, verbatim, his words. The check's '2 per cent ... more than five cases' rule is in process.json's timeline entries for the special summary revision orders, not the SIR in Delhi, so it does not describe the procedure he was talking about. process.json forms 'How objections were to be handled' (ECI order of 24.06.2025) does: no entry deleted from the draft without an inquiry and a hearing. Neither the written notice nor the booth officer's home visit appears in that wording.",
+  "fix": {
+   "check": "The site's record of the SIR order says no entry could be deleted from the draft without an inquiry and a fair and reasonable chance for the person to be heard (process.json forms, 'How objections were to be handled', ECI order of 24.06.2025). It does not name a written notice or a home visit by the booth officer. The Commission's letter of 9 October 2026 limited the Form 7 one person may file. The 2 per cent and five-objection checks the site records come from the summary-revision orders, which are a later process. The missing notices and visits are what residents told him, and the site has not seen those files.",
+   "site_counts": "process.json forms ('How objections were to be handled'), and the timeline entries on the letter of 9 October 2026. form7_bulk.json dl-mustafabad."
+  }
+ },
+ {
+  "person": "The Wire",
+  "claim_index": 0,
+  "status": "confirmed",
+  "note": "video_details: The Wire, published 2026-11-25T13:30:04Z, 486 s (8:06), title as given. English auto-captions read in full with timings; narrator unnamed, report credited to Aparna Bhattacharya at the end. Caption 2:15.3 to 2:27.6, verbatim. notices.json West Bengal discrepancy 91,46,000 (lists_date 2026-01-03); 94,49,132 less 91,46,000 = 3,03,132: right."
+ },
+ {
+  "person": "The Wire",
+  "claim_index": 1,
+  "status": "confirmed",
+  "note": "video_details: The Wire, published 2026-11-25T13:30:04Z, 486 s (8:06), title as given. English auto-captions read in full with timings; narrator unnamed, report credited to Aparna Bhattacharya at the end. Caption 3:16.1 to 3:40.3, verbatim with one elision. notices.json West Bengal notices 1,40,00,000 rounded, date 2026-01-19, per_100 19.8: as stated."
+ },
+ {
+  "person": "The Wire",
+  "claim_index": 2,
+  "status": "confirmed",
+  "note": "video_details: The Wire, published 2026-11-25T13:30:04Z, 486 s (8:06), title as given. English auto-captions read in full with timings; narrator unnamed, report credited to Aparna Bhattacharya at the end. Caption 4:05.5 to 4:20.9, verbatim. states.json West Bengal withheld 60,06,675, final_date 2026-02-28: as stated."
+ },
+ {
+  "person": "Navdeep Rinwa",
+  "claim_index": 0,
+  "status": "confirmed",
+  "note": "video_details: Indian Express Hindi, published 2026-11-25T11:51:20Z, 4467 s (1:14:27), title as given; the description names the guest as CEO Navdeep Rinwa. Hindi auto-captions read with timings. Caption 11:55.8 to 12:14.0: 'उस गणना में लगभग 2 करोड़ 89 लाख नाम या एंट्रीज हमारी वोटर लिस्ट से कटी थी।' ... 'तब इसका यह अर्थ नहीं कि हमने वह नाम काट दिए।' Verbatim, Rinwa's answer. UP removed 2,88,74,067, draft_date 2026-01-06, per_100 18.70: as stated. He concedes at 12:28 that some eligible residents will be among them, as the site_stops says."
+ },
+ {
+  "person": "Navdeep Rinwa",
+  "claim_index": 1,
+  "status": "confirmed",
+  "note": "video_details: Indian Express Hindi, published 2026-11-25T11:51:20Z, 4467 s (1:14:27), title as given; the description names the guest as CEO Navdeep Rinwa. Hindi auto-captions read with timings. Caption 13:05.2 to 13:11.7, verbatim, Rinwa. UP adults_2026 16,16,85,000; electors_final 13,39,84,792 (gap 2.77 crore); SSR draft 13,58,68,905 (gap 2.58 crore): right. 'We have no such data' on religion is at 0:55 in the opening highlights. Kind 'concession' fits."
+ },
+ {
+  "person": "Navdeep Rinwa",
+  "claim_index": 2,
+  "status": "corrected",
+  "note": "video_details: Indian Express Hindi, published 2026-11-25T11:51:20Z, 4467 s (1:14:27), title as given; the description names the guest as CEO Navdeep Rinwa. Hindi auto-captions read with timings. Caption 15:27.0 'आंकड़े कि 4540', 15:30.5 to 15:52.3 the rest, verbatim, Rinwa. form7_bulk.json holds 12 Uttar Pradesh rows, not 13 (11 from the press and courts plus up-officers); Louharipur 544, Karnalganj 6,000 (the Samajwadi Party's figure) and up-officers 87,127 are right. panels.json's ceo-feb gives 4,336 deletions, and the existing panel also quotes him on 9 October saying about 4,700 names drew multiple Form 7s, which the check should set beside 4,540.",
+  "fix": {
+   "check": "Not matched by the site's records. form7_bulk.json holds 12 Uttar Pradesh rows from the press, the courts and the Reporters' Collective, among them 544 forms at Louharipur in Shamli, 6,000 the Samajwadi Party gave for Karnalganj, and 87,127 forms generated in officers' names (up-officers). In February his office gave 4,336 deletions from third-party Form 7s, and on 9 October he gave about 4,700 names that drew multiple Form 7s (panels.json reporters-collective-up-ceo). His 4,540 counts forms, so the three figures count different things."
+  }
+ },
+ {
+  "person": "Navdeep Rinwa",
+  "claim_index": 3,
+  "status": "confirmed",
+  "note": "video_details: Indian Express Hindi, published 2026-11-25T11:51:20Z, 4467 s (1:14:27), title as given; the description names the guest as CEO Navdeep Rinwa. Hindi auto-captions read with timings. Caption 21:17.0 to 21:24.5 and 22:15.8 to 22:18.0, verbatim with one elision, Rinwa. SSR draft 13,58,68,905 is 84.03 per cent of 16,16,85,000; final roll 82.87; roll_adult_pct 95.5, draft_adult_pct 77.7: right. He puts the UK at 14 to 17 per cent unregistered (22:06), which the site does not check."
+ },
+ {
+  "person": "Yogi Adityanath",
+  "claim_index": 5,
+  "status": "confirmed",
+  "note": "Scroll article read myself: title, author Ayush Tiwari, datePublished 2026-12-16T06:30+05:30, not paywalled. Quote is in quotation marks as his words from an ABP News interview on 25 November (linked youtu.be/-SCISSYyol4?t=156; I did not watch it). Scroll's 80.8 per cent non-Muslim on the November list and 80.7 per cent in the 2011 census are as stated. Site figures right: electors_final 13,39,84,792, net_fall 2,04,45,300, ssr draft.electors 13,58,68,905, draft.change 18,84,113."
+ },
+ {
+  "person": "The Samajwadi Party and Akhilesh Yadav",
+  "claim_index": 2,
+  "status": "corrected",
+  "fix": {
+   "quote": "Only 18 lakh voters were added in seven months, but 60 lakh voters were added in just 19 days. This is the state of the Election Commission"
+  },
+  "note": "India Today article read myself (Ashish Srivastava, 7 Dec 2026 18:29 IST, title as given). Quote verbatim in quotation marks, said in Kunda, Pratapgarh; only the trailing comma (from 'Commission,\" Yadav said') is dropped. The same report quotes him: 'Over 60 lakh Form 6 applications have been received until now.' NIE gives 52,89,357 Form-6 applications from 17 November to 3 December, as the check says. ssr_draft draft.change 18,84,113 and draft.date 2026-11-17 right."
+ },
+ {
+  "person": "The Samajwadi Party and Akhilesh Yadav",
+  "claim_index": 3,
+  "status": "confirmed",
+  "note": "ANI article read myself (10 Dec 2026 19:49 IST, title as given). '\"More than two crore votes will be added,\" Yadav alleged' is verbatim, at a press conference. Site figures right: adults_2026 16,16,85,000, draft.electors 13,58,68,905, gap 2,58,16,095; ssr final_due 2027-01-04, which ANI also gives (January 4). ANI names a private voter (in Azamgarh); correctly not recorded."
+ },
+ {
+  "person": "Rahul Gandhi",
+  "claim_index": 6,
+  "status": "corrected",
+  "fix": {
+   "check": "The revision now under way is the special summary revision for 1 January 2027, not the SIR. The site holds no daily figures. Its draft summary-revision rolls show net rises in every state where a change from the last final roll is recorded (ssr_draft.json), for example +18,84,113 in Uttar Pradesh and +13,97,008 in Bihar; Punjab's draft has no official count and Assam's has no base for a change. The only states that published deletions are Assam (1,93,573) and Gujarat (3,54,621), each over the whole period to the draft, not per day. The UP CEO's single-day figure of about 9.87 lakh Form 6 applications on 29 November (NIE, 5 December) supports lakhs of applications on a campaign day, not lakhs of deletions daily. 'Arbitrarily' is an assertion the figures cannot test."
+  },
+  "note": "ANI read myself; the Hindi sentence is verbatim as the opening line of the embedded X post (x.com/RahulGandhi/status/2131020154134032634, 1:36 PM, 10 Dec 2026). The translation is fair; ANI's own English is 'Millions of votes are being added every day in SIR's name, and millions are being removed—arbitrarily, too.' Fix to the check only: 'net rises in every state with a draft' overstated, because Punjab's draft change is recorded as 0 with no official count (figures 'total') and Assam's change is null (base null). Deletion figures (Assam 193573, Gujarat 354621) and the only-these-two statement are right."
+ },
+ {
+  "person": "Mahua Moitra",
+  "claim_index": 0,
+  "status": "corrected",
+  "fix": {
+   "check": "The number fits a different count from the one she names. The final roll of 28 February 2026 left out 60,06,675 names under adjudication (summary.json adj.under_adjudication; states.json final.withheld). Of these, 32,68,119 were found eligible and 27,16,393 found not eligible (adj.found_eligible, adj.found_not_eligible). So 27 lakh is the number found not eligible at the first adjudication; their appeals to the tribunals were then still pending, which may be what she means. Only 1,607 names were restored by the tribunals in time to vote (adj.restored_before_poll, as press reports gave it). By the Commission's affidavit of 16 September 2026, 1,26,194 of 38,31,429 appeals had been decided (adj.appeals_decided, adj.appeals_total)."
+  },
+  "note": "The Hindu (PTI) read myself; the paywall did not block the text. Published 2026-12-07 09:18 IST, updated 10:01 am, Kolkata. Quote verbatim in quotation marks as her post on X of 6 December. Fix to the check: the 1,26,194 decided is as of the Commission's affidavit of 16 September 2026 (tribunals.csv), months after the poll, so it should not read as a before-the-poll figure; and 'pending adjudication' can fairly describe people whose appeals were pending, so the check is softened. All site figures are quoted right."
+ },
+ {
+  "person": "The Wire",
+  "claim_index": 3,
+  "status": "corrected",
+  "note": "Scraped the article myself (Firecrawl); NewsArticle JSON-LD gives Aparna Bhattacharya, 2026-11-24T11:40:41+05:30; title and url match. Quotation is verbatim. 'That count was published in February' and 'The code cannot say why' are in the piece. Site figures re-read: notices.json West Bengal discrepancy 9,146,000; summary.json adj.not_accounted 22,163. One fix: notices.json has no all_notices field; the 1.4 crore figure is the field 'notices' (14,000,000), carried in its series as category all_notices.",
+  "fix": {
+   "site_counts": "notices.json states[West Bengal].discrepancy, .notices (series category all_notices); westbengal/summary.json adj.not_accounted; disputes.json soft-67"
+  }
+ },
+ {
+  "person": "The Wire",
+  "claim_index": 4,
+  "status": "confirmed",
+  "note": "Scraped the article; JSON-LD Aparna Bhattacharya, 2026-12-03. Quotation verbatim. 3,057,000 / 76,637,529 = 3.989%, so 3.99% reproduces; notices.json no_mapping 3,000,000 (rounded)."
+ },
+ {
+  "person": "The Wire",
+  "claim_index": 5,
+  "status": "confirmed",
+  "note": "Quotation verbatim in the same article, which names I.A. No. 171298 of 2026 in W.P.(C) No. 737 of 2025 and the 16 September reply. summary.json adj appeals_total 3,831,429, appeals_by_excluded 2,221,118, appeals_against_inclusion 1,610,311, appeals_decided 126,194; tribunals.json t13 113,943 (as of 10 Sept), t14 126,194, t16 3,831,429. 113,943/122,592 = 92.9%. 79.3% Muslim share is in the piece, by names."
+ },
+ {
+  "person": "The Wire",
+  "claim_index": 6,
+  "status": "confirmed",
+  "note": "Scraped the article; JSON-LD Aparna Bhattacharya, 2026-12-16. Quotation verbatim; the piece gives 340 of 3,941 and 1,277 of 1,393 behind the two rates and credits The ECI Project (S1D Labs). The project lead named in the piece is a public project lead, not a private person; the claim names no one. form7_bulk.json up-tarabganj 188 forms and up-officers 87,127 (both Reporters' Collective, 2026-10-09) and uttarpradesh/summary.json form7 268,682, removed_after 815,996 re-read and correct. Note the Wire's 1,78,794 officer objections are July-August 2026, a later period than the Reporters' Collective count."
+ },
+ {
+  "person": "Scroll (Ayush Tiwari)",
+  "claim_index": 0,
+  "status": "confirmed",
+  "note": "Scraped the article; JSON-LD Ayush Tiwari, 2026-11-27T06:30; title and url match. Quotation verbatim. Recomputed from uttarpradesh/raw/s1d_ac.csv (ge2024_entries vs final_entries) with party from analysis.json margins.seats: top 25 falls are 21 BJP, 4 SP (2022 winners). Scroll's own table, on 2024 leads, has 20 BJP, 4 INC, 1 SP."
+ },
+ {
+  "person": "Scroll (Ayush Tiwari)",
+  "claim_index": 1,
+  "status": "confirmed",
+  "note": "Quotation verbatim. Recomputed: Allahabad North 393,220 -> draft 248,748 (36.7%) -> final 283,053 (28.0%); Lucknow Cantt. 321,361 -> 222,598 (30.7%) -> 240,880 (25.0%); largest 2024-to-final fall Agra Cantt. 30.1% (480,779 -> 335,979). All as stated."
+ },
+ {
+  "person": "Scroll (Ayush Tiwari)",
+  "claim_index": 2,
+  "status": "confirmed",
+  "note": "Quotation verbatim. uttarpradesh/summary.json roll_before 154,430,092, final 133,984,792: net fall 20,445,300 = 13.24%; left_off 28,874,067 (18.70 per 100), net_rise 8,428,767."
+ },
+ {
+  "person": "Scroll (Ayush Tiwari)",
+  "claim_index": 3,
+  "status": "confirmed",
+  "note": "Scraped the article; JSON-LD Ayush Tiwari, 2026-12-09T06:30. Quotation verbatim. ssr_draft.json Uttar Pradesh draft.base 133,984,792 (2026-04-10), electors 135,868,905 (2026-11-17), change 1,884,113. The 12 lakh and 72% come from CEO monthly pooling reports, as the check says."
+ },
+ {
+  "person": "Indian American Muslim Council",
+  "claim_index": 0,
+  "status": "corrected",
+  "note": "Fetched the PDF myself with curl: HTTP 200, 16 pages, SHA-256 ba65886d9108e99d07815945ada9728015fa391bd76801ffce21ba47e3a3b693, identical to the first reader's. Quotation verbatim (note 4, Outlook). states.json total.removed 133,903,307, per_100 14.08; electors_before of the state rows add to 950,883,615; UP, Maharashtra, Karnataka, Tamil Nadu, Gujarat, Telangana, Delhi rows match. Correction: the West Bengal row (9.1 million, 11.9%) does match the site's own parts. IAMC's note 12 is Scroll's piece of 15 July 2026, which gives about 91 lakh removals by 6 April, 11.9%; pn05 gives 5,820,899 left off the draft + 546,053 deleted on Form 7 after the draft + 2,716,393 found not eligible in adjudication (adj.found_not_eligible) = 9,083,345, 11.85% of 76,637,529. So the row is names removed by all routes in West Bengal, not names left off the draft like the other rows.",
+  "fix": {
+   "check": "The 133.9 million matches states.json total.removed 133,903,307 (31 states). The rolls before the revision in the site's rows add to 950,883,615, a little below IAMC's 954 million; per_100 is 14.08, about one in seven as the report says. The report's state table matches the site for Uttar Pradesh (28,874,067, 18.7%), Maharashtra (20,688,487, 21.1%), Karnataka, Tamil Nadu, Gujarat, Telangana and Delhi (4,756,722, 32.8%). Its West Bengal row, 9.1 million and 11.9%, counts a different thing from the other rows: it is names removed by every route, taken from Scroll (15 July 2026). The site's parts add to the same: 5,820,899 left off the draft, 546,053 deleted on Form 7 after the draft and 2,716,393 found not eligible in adjudication, 9,083,345 in all, 11.9% of 76,637,529. Names left off West Bengal's draft alone were 5,820,899 (7.6 per 100).",
+   "site_counts": "states.json total.removed, total.per_100, states[].removed, states[].per_100, states[].electors_before; westbengal/summary.json pn05.removed, pn05.form7, pn05.before, adj.found_not_eligible"
+  }
+ },
+ {
+  "person": "Indian American Muslim Council",
+  "claim_index": 1,
+  "status": "confirmed",
+  "note": "Quotation verbatim (note 8). Recomputed from states.json: removed 28,874,067 + 20,688,487 + 10,796,339 + 4,756,722 = 65,115,615; dead 4,623,796 + 3,482,231 + 1,639,864 + 282,412 = 10,028,303; not dead 55,087,312. Death shares 16.0, 16.8, 15.2, 5.9%, as the report gives (16, 17, 15, 6)."
+ },
+ {
+  "person": "Indian American Muslim Council",
+  "claim_index": 2,
+  "status": "corrected",
+  "note": "Quotation verbatim; the table gives UP 359/403, Maharashtra 190/288, Bihar 174/243, WB 150/294, Karnataka 145/224, Delhi 68/70, Uttarakhand 45/70, Hyderabad 15/15 (note 46: IAMC's sum of eight studies). margins.json Bihar 174 and West Bengal 139 correct. Correction on Uttar Pradesh: analysis.json margins.measured.fall_over 371 is the fall from the 2024 roll to the SIR draft (measured.fall 28,070,793 = ge2024 153,626,796 - draft 125,556,003; seats[].fall = ge2024 - draft_s1d), not to the final roll. Recomputed per seat: 371 with the fall to the draft, 377 with the estimated names left off (margins.over), 383 with 2024 names not found on the draft (nf_over); with the fall from 2024 to the final roll it is 329. All against 2022 margins.",
+  "fix": {
+   "check": "Partly matches. Bihar 174 of 243 equals margins.json assembly[Bihar].over_margin. For West Bengal IAMC has 150 of 294; the site counts 139 (fall from 2024 to the 2026 election roll against 2026 margins). For Uttar Pradesh IAMC has 359 of 403; against 2022 margins the site's measures give 371 (fall from the 2024 roll to the SIR draft), 377 (estimated names left off the draft) and 383 (names on the 2024 roll not found on the draft), and 329 with the fall from the 2024 roll to the final roll (uttarpradesh/analysis.json margins.over, margins.measured fall_over and nf_over; raw/s1d_ac.csv). The site has no such counts for Maharashtra, Karnataka, Delhi, Uttarakhand or Hyderabad.",
+   "site_counts": "margins.json assembly[].over_margin; uttarpradesh/analysis.json margins.over, margins.measured.fall_over, margins.measured.nf_over, margins.seats; uttarpradesh/raw/s1d_ac.csv"
+  }
+ },
+ {
+  "person": "Indian American Muslim Council",
+  "claim_index": 3,
+  "status": "confirmed",
+  "note": "Quotation verbatim (note 33, Outlook). reads.json Hindustan Times entry (Himanshi Dahiya, 2026-10-29) gives six states with counts, about 1,600 among some 9.86 crore electors (716 Karnataka, about 500 Kerala, 419 Goa, 3 Jharkhand, 2 Meghalaya, 0 Mizoram)."
+ },
+ {
+  "person": "Prashant Bhushan",
+  "claim_index": 0,
+  "status": "corrected",
+  "note": "The release carries this in quotation marks as Bhushan's words; the frame 'Bhushan said the SIR had' is the release's, so the quote should be the quoted words only. Site figures re-read: margins.json Bihar 174 of 243, West Bengal 139 of 294; summary.json seats_2026 BJP 208, over_margin 139. Kind is right.",
+  "fix": {
+   "quote": "helped BJP to steal two elections, Bihar and West Bengal"
+  }
+ },
+ {
+  "person": "S.Y. Quraishi",
+  "claim_index": 9,
+  "status": "confirmed",
+  "note": "Scraped the op-ed myself; JSON-LD S.Y. Quraishi, 2026-12-01T08:06:52; title and url match. Quotation verbatim. summary.json adj.found_not_eligible 2,716,393, appeals_by_excluded 2,221,118, appeals_against_inclusion 1,610,311, restored_before_poll 1,607."
+ },
+ {
+  "person": "S.Y. Quraishi",
+  "claim_index": 10,
+  "status": "corrected",
+  "note": "Quotation verbatim; the preceding sentence says 'the submission before the Supreme Court that about 93% of the decided restoration appeals have succeeded'. 93% of 2,221,118 = 2,065,640. Correction: tribunals.json t41 is the submission of petitioners' counsel, Prashant Bhushan, reported by the Hindustan Times (basis 'counsel'), not a Commission figure; the check should say so. relies_on tightened accordingly.",
+  "fix": {
+   "relies_on": "The 93% of decided restoration appeals said in the Supreme Court on 23 November to have succeeded, a submission by the petitioners' counsel as the Hindustan Times reported it.",
+   "check": "The arithmetic holds: 93% of 2,221,118 is 2,065,640. The 93% is the submission of petitioners' counsel, Prashant Bhushan, on 23 November (tribunals.json t41, Hindustan Times); the Commission's own breakdown, t13, gives 113,943 of 122,592 decisions 'Included in E-Roll' (92.9%) as of 10 September. The decided appeals are a small share (about 1.26 lakh of 38.31 lakh, adj.appeals_decided, adj.appeals_total) and, by the RTI footnote, include appeals against inclusion, so the rate may not carry over."
+  }
+ },
+ {
+  "person": "S.Y. Quraishi",
+  "claim_index": 11,
+  "status": "confirmed",
+  "note": "Quotation verbatim. states.json total.removed 133,903,307 in 31 states."
+ },
+ {
+  "person": "S.Y. Quraishi",
+  "claim_index": 12,
+  "status": "confirmed",
+  "note": "Quotation verbatim (last-but-one paragraph). states.json rows carry added_after_draft (e.g. Tamil Nadu 2,753,796, Karnataka 1,008,000) for some states, null for others; no separate restoration count. Kind right."
  }
 ]

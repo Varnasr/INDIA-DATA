@@ -40,6 +40,16 @@
      "url": "https://www.youtube.com/watch?v=nHRIMAM0DDs",
      "length": "30:08",
      "how_read": "As above."
+    },
+    {
+     "id": "rk-up-ssr",
+     "title": "यूपी में राहुल और अखिलेश, क्यों नहीं हैं वोटर लिस्ट में धांधली के मुद्दे पर एक",
+     "title_en": "Rahul and Akhilesh in UP: why are they not together on the voter-list rigging issue",
+     "outlet": "Ravish Kumar Official (YouTube)",
+     "date": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=09ocvQVIUd4",
+     "length": "25:36",
+     "how_read": "video_details (Firecrawl youtube-com) for title, channel, exact publish time and length; the full YouTube Hindi auto-caption track with timings through Firecrawl's youtube-com video_transcript. Read as text only; on-screen graphics not seen. Auto-captions can mishear a word; quotations are copied as captioned. Clips of other speakers were separated from his narration by context."
     }
    ],
    "claims": [
@@ -126,6 +136,54 @@
      "check": "Form 6 is the application for new enrolment; the declaration could delay or block an application, but no source found shows it removing existing names. The Express says applicants could not submit without answering it.",
      "site_counts": "The process page's Form 6 section sets out the declaration and the Commissioners' objections from documents and the Express.",
      "site_stops": "No count exists of Form 6 applications refused because of the declaration."
+    },
+    {
+     "piece": "rk-up-ssr",
+     "quote": "यूपी में पहले एसआई हुआ, 10 अप्रैल 2026 को फाइनल वोटर लिस्ट आ गई, एसआई समाप्त हो गया, बंद हो गया। तब इसमें ढाई करोड़ वोटर बाहर आ गए।",
+     "translation": "In UP the SIR happened first; the final voter list came on 10 April 2026 and the SIR was over. Then 2.5 crore voters were out of it.",
+     "timestamp": "~11:40",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "The Uttar Pradesh final roll of 10 April 2026 (no figure source named for the 2.5 crore).",
+     "kind": "count from official data",
+     "check": "The date matches states.json (Uttar Pradesh final_date 2026-04-10). 2.5 crore is not a figure the rolls give: 2,88,74,067 were left off the draft (removed), and the roll fell by 2,04,45,300 from before the revision to the final roll (net_fall). 2.5 crore is close to the gap between the final roll (13,39,84,792) and the projected adult population (16,16,85,000), which is 2.77 crore, and that is a different measure.",
+     "site_counts": "states.json Uttar Pradesh: removed, electors_final, net_fall, adults_2026, final_date.",
+     "site_stops": "The adult population is a projection, so a gap against it is an estimate of people not enrolled, not a count of names removed."
+    },
+    {
+     "piece": "rk-up-ssr",
+     "quote": "अप्रैल महीने में जब यूपी की एसआईआर वाली लिस्ट आई तो उसमें मतदाता की संख्या करीब 13 करोड़ 40 लाख बताई गई। नवंबर में जो एसएसआर की ड्राफ्ट लिस्ट आई, उसमें मतदाता की संख्या बढ़कर 13 करोड़ 58 लाख हो गई यानी अप्रैल से लेकर नवंबर के बीच 18 लाख नए वोटर जोड़े गए। इसका मतलब 18 लाख फॉर्म सिक्स भरे गए।",
+     "translation": "When UP's SIR list came out in April it gave about 13 crore 40 lakh electors. The SSR draft list in November rose to 13 crore 58 lakh, so 18 lakh new voters were added between April and November. That means 18 lakh Form 6s were filled.",
+     "timestamp": "~15:02",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "The CEO's figures for the final roll of 10 April and the summary-revision draft of 17 November 2026.",
+     "kind": "count from official data",
+     "check": "The rolls match: the final roll was 13,39,84,792 and the draft of 17 November 13,58,68,905, a net rise of 18,84,113 (ssr_draft.json Uttar Pradesh draft.change). The last step does not follow: 18 lakh is the net change, additions less deletions, and the Commission did not report the names added and deleted separately (draft.added and draft.deleted are null), so the number of Form 6s accepted is not known from it.",
+     "site_counts": "ssr_draft.json Uttar Pradesh: draft.base, draft.electors, draft.change, draft.added, draft.deleted; states.json Uttar Pradesh electors_final.",
+     "site_stops": "The site holds no count of Form 6 applications for Uttar Pradesh."
+    },
+    {
+     "piece": "rk-up-ssr",
+     "quote": "एसएसआर शुरू होने के समय उत्तर प्रदेश की अनुमानित वयस्क आबादी 16 करोड़ 17 लाख बताई जा रही थी ड्राफ्ट मतदाता सूची में 13 करोड़ 59 लाख वोटर के नाम थे यानी शुरुआत ही करीब ढाई करोड़ के घटने से होती है।",
+     "translation": "When the SSR began, Uttar Pradesh's estimated adult population was put at 16 crore 17 lakh; the draft roll had 13 crore 59 lakh names, so it starts with a shortfall of about 2.5 crore.",
+     "timestamp": "~24:12",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "A projection of Uttar Pradesh's adult population and the SSR draft roll of 17 November 2026.",
+     "kind": "projection or survey",
+     "check": "Matches. states.json gives Uttar Pradesh adults_2026 as 16,16,85,000 and ssr_draft.json the draft as 13,58,68,905; the gap is 2,58,16,095, and the draft holds 84.0 per cent of projected adults.",
+     "site_counts": "states.json Uttar Pradesh adults_2026; ssr_draft.json Uttar Pradesh draft.electors.",
+     "site_stops": "The adult figure is a projection with its own error, and some adults are not eligible (non-citizens) or are enrolled elsewhere."
+    },
+    {
+     "piece": "rk-up-ssr",
+     "quote": "पश्चिम बंगाल में लाखों लोगों के नाम पर ट्रिब्यूनल में फैसला नहीं आ पाया है। अब आयोग कह रहा है कि 2028 तक यानी 2 साल बाद जाकर इनकी अपील पर फैसला होगा। 22 लाख वोटर के बारे में फैसला करने में 2 साल से ज्यादा समय लग रहा है",
+     "translation": "In West Bengal the tribunals have not decided the cases of lakhs of people. Now the Commission says their appeals will be decided by 2028, two years later. Deciding on 22 lakh voters is taking more than two years.",
+     "timestamp": "~19:51",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "The Commission's compliance note in the Supreme Court and press reports of it (he names no document).",
+     "kind": "fact about process (documentary)",
+     "check": "Consistent with westbengal/tribunals.json: the Commission's compliance note counted 22,29,996 appeals against exclusion (10 December 2026, measure 'filed', appeals by excluded voters), and its chart gave 1,27,533 appeals decided in 136 working days; the site cites The Wire's report that the Commission said it could clear the excluded voters' appeals by 31 December 2028. Elsewhere in the episode he says 23 lakh; the Commission's figure is 22.3 lakh.",
+     "site_counts": "westbengal/tribunals.json rows for 2026-12-10 (filed 22,29,996; decided 1,27,533; tribunals 19).",
+     "site_stops": "The 2028 date is the Commission's own estimate at the present rate; the site does not project it."
     }
    ],
    "strongest_points": [
@@ -179,6 +237,16 @@
      "date": "2025-11-23",
      "url": "https://www.etvbharat.com/en/state/bjp-using-sir-to-cut-electorate-in-opposition-ruled-states-claims-yogendra-yadav-enn25112304925",
      "how_read": "Fetched."
+    },
+    {
+     "id": "yy-mustafabad",
+     "title": "ज़िंदा लोगों को DEAD घोषित कर दिया | SIR की जमीनी हकीकत | #mustafabad #votechori | Yogendra Yadav",
+     "title_en": "Living people declared DEAD | The ground reality of SIR",
+     "outlet": "Yogendra Yadav (YouTube)",
+     "date": "2026-12-11",
+     "url": "https://www.youtube.com/watch?v=3QHsptWizvA",
+     "length": "19:04",
+     "how_read": "video_details (Firecrawl youtube-com) for title, channel, exact publish time and length; the full YouTube Hindi auto-caption track with timings through Firecrawl's youtube-com video_transcript. Read as text only; on-screen graphics not seen. Auto-captions can mishear a word; quotations are copied as captioned. Residents' answers were separated from his words by context and are not quoted."
     }
    ],
    "claims": [
@@ -253,6 +321,42 @@
      "check": "An assertion of purpose made at a public meeting.",
      "site_counts": "None.",
      "site_stops": "The site makes no claim about purpose."
+    },
+    {
+     "piece": "yy-mustafabad",
+     "quote": "उन्होंने चेक करना शुरू किया, उन्होंने जांच की और उनको पता पहले एक केस मिला, फिर कुछ केस मिले फिर पता लगा कि 70 ऐसे लोग हैं जिनको डेड डिक्लेयर कर दिया गया है। सारे एतराज़ किए गए हैं किसी नाम से जिन्हें कोई नहीं जानता लेकिन इलेक्शन कमीशन की वेबसाइट पे देखें तो ये सब बीजेपी के बूथ लेवल एजेंट हैं।",
+     "translation": "He began checking, found one case, then some more, then found that 70 such people have been declared dead. All the objections were filed in names nobody knows, but if you look at the Election Commission's website these are all BJP booth level agents.",
+     "timestamp": "~6:32",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "A local Congress worker's check of the Form 7 list, and the Delhi CEO's published list of objectors.",
+     "kind": "count from official data",
+     "check": "Consistent with form7_bulk.json row dl-mustafabad: 787 forms in Mustafabad (The Hindu), filed in the names of BJP booth level agents on the Delhi CEO's list, 16 of 20 of whom told the paper they did not file them; the registration officer complained to the police after 36 of 37 forms in one agent's name were found false (6 November), and an official inquiry found 859 of 869 Form 7s filed by the BJP's agents false (The Hindu, 9 December). The site has no count of 70 objections on grounds of death.",
+     "site_counts": "form7_bulk.json: row dl-mustafabad, its count, filer and outcomes (form7-60, form7-62, form7-133).",
+     "site_stops": "The site counts bulk Form 7 filings from the press and officials; it cannot verify individual cases or the activist's 70."
+    },
+    {
+     "piece": "yy-mustafabad",
+     "quote": "चिंता एकदम मत कीजिए क्योंकि अभी सरकार ने वोट नहीं काटा है, सिर्फ बीजेपी पार्टी ने आप के खिलाफ शिकायत की है।",
+     "translation": "Don't worry at all, because the government has not yet cut your vote; only the BJP has complained against you.",
+     "timestamp": "~13:31",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "His own reading of the status of the objections.",
+     "kind": "concession",
+     "check": "Consistent with the site: Delhi's final roll is not yet published (states.json final.waiting includes Delhi, electors_final null), and form7_bulk.json records the district officer's statement that every elector named in a Form 7 in Mustafabad would be visited before any name was deleted.",
+     "site_counts": "states.json final.waiting and Delhi electors_final; form7_bulk.json dl-mustafabad outcome form7-58.",
+     "site_stops": "Whether any of these names is deleted will show only on Delhi's final roll."
+    },
+    {
+     "piece": "yy-mustafabad",
+     "quote": "तो तीन तरह की गैरकानूनी काम हुए। नंबर एक जिसने शिकायत की है उसने झूठी शिकायत की। ये कानूनन जुर्म है झूठी शिकायत करना। नंबर दो आपको लिखित नोटिस आना चाहिए था, नोटिस नहीं मिला। नंबर तीन बीएलओ को घर आके तहकीकात करनी चाहिए थी, वो नहीं की।",
+     "translation": "So three kinds of illegal things happened. One, whoever complained made a false complaint, which is an offence in law. Two, you should have received a written notice and did not. Three, the BLO should have come home to inquire, and did not.",
+     "timestamp": "~14:45",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "The objection procedure under the Registration of Electors Rules, 1960 and section 31 of the Representation of the People Act, 1950, and what residents told him.",
+     "kind": "fact about process (documentary)",
+     "check": "The procedure he describes is the one the site records: process.json says the registration officer must check deletions in person where they pass 2 per cent of a polling station's roll or one person has objected in more than five cases, and the Commission capped Form 7 per objector on 9 October 2026. The lack of notice and visits is what residents told him; the site has not seen those files.",
+     "site_counts": "process.json (Form 7 checks and limits); form7_bulk.json dl-mustafabad.",
+     "site_stops": "The site cannot confirm whether notices were sent to these households."
     }
    ],
    "strongest_points": [
@@ -674,6 +778,14 @@
      "date": "2026-10-13",
      "url": "https://indianexpress.com/article/india/rahul-gandhi-india-bloc-supreme-court-election-commission-sir-petition-10918732/",
      "how_read": "Fetched with Firecrawl (direct-quote extraction of the article text). The petition itself was not opened. It is a joint writ petition by Rahul Gandhi, Mallikarjun Kharge and other INDIA bloc leaders, so its words are the petitioners' jointly. NDTV's report of his separate representation to the Chief Justice (13 Oct 2026, https://www.ndtv.com/india-news/exclusive-punjab-evms-and-more-in-rahul-gandhis-letter-to-chief-justice-of-india-surya-kant-12178393) was also read; it paraphrases the same Punjab figure ('some 20 lakh names') without quoting him."
+    },
+    {
+     "id": "rg-ani-2026-12-10",
+     "title": "\"This isn't an investigation; it's preparation to destroy evidence of theft\": Rahul Gandhi questions ECINET probe",
+     "outlet": "ANI, quoting his post on X",
+     "date": "2026-12-10",
+     "url": "https://www.aninews.in/news/national/politics/this-isnt-an-investigation-its-preparation-to-destroy-evidence-of-theft-rahul-gandhi-questions-ecinet-probe20261210194930/",
+     "how_read": "Full article read with a Firecrawl scrape. The Hindi text is the X post as ANI embeds it (x.com/RahulGandhi/status/2131020154134032634, 1:36 PM, 10 Dec 2026); ANI's English rendering differs slightly from the translation given here."
     }
    ],
    "claims": [
@@ -740,6 +852,17 @@
      "check": "Matches the site's figure for names left off Punjab's draft. The roll then grew after the draft, so the net loss at the final roll is smaller.",
      "site_counts": "Punjab: roll before 2,14,61,043, names left off the draft 20,66,635, or 9.6 per 100 (data/india/states.json, Punjab row, electors_before, removed, per_100). Final roll of 12 Oct 2026: 2,01,00,727, with 7,97,263 added and 86,038 removed after the draft, so a net fall of 13,60,343, 6.3 per 100 (electors_final, added_after_draft, removed_after_draft, net_fall, net_fall_per_100). Of those left off, 5,74,568 were entered as dead, 13,56,846 as shifted, absent or other, 1,19,145 as duplicate.",
      "site_stops": "Punjab's figures came through the press (source_url and final_source in the same row); the CEO's own note was not found. The rise after the draft counts new voters too, so it is not names put back."
+    },
+    {
+     "piece": "rg-ani-2026-12-10",
+     "quote": "SIR के नाम पर रोज़ लाखों वोट जुड़ रहे हैं, लाखों कट रहे हैं, और वो भी मनमाने तरीके से।",
+     "translation": "In the name of SIR, lakhs of votes are being added every day and lakhs cut, and that too arbitrarily.",
+     "relies_on": "No source given; the post is about the ECINET software and the committee investigating it.",
+     "kind": "framing",
+     "check": "The revision now under way is the special summary revision for 1 January 2027, not the SIR. The site holds no daily figures. Its draft summary-revision rolls show net rises in every state with a draft (ssr_draft.json), for example +18,84,113 in Uttar Pradesh and +13,97,008 in Bihar; the only states that published deletions are Assam (1,93,573) and Gujarat (3,54,621), each over the whole period to the draft, not per day. The UP CEO's single-day figure of about 9.87 lakh Form 6 applications on 29 November (NIE, 5 December) supports lakhs of applications on a campaign day, not lakhs of deletions daily. 'Arbitrarily' is an assertion the figures cannot test.",
+     "site_counts": "ssr_draft.json states[*].draft.change, .draft.deleted, .draft.added",
+     "site_stops": "No daily additions or deletions; no data on ECINET.",
+     "timestamp": null
     }
    ],
    "not_verified": [
@@ -895,6 +1018,16 @@
      "date": "2026-04-16",
      "url": "https://indianexpress.com/article/cities/kolkata/ec-removed-infiltrators-from-roll-well-remove-them-from-bengals-soil-amit-shah-10638994/",
      "how_read": "Fetched with Firecrawl (direct-quote extraction). Rally at Cooch Behar on Wednesday 15 April 2026. The Telegraph (https://www.telegraphindia.com/elections/west-bengal-assembly-election-2026/amit-shah-says-election-commission-removes-infiltrators-task-is-to-push-them-beyond-borders-calls-mamata-banerjee-step-motherly/cid/2156256) gives a different English rendering of the same sentence, so both are translations of a Hindi original not seen."
+    },
+    {
+     "id": "as-delim",
+     "title": "Amit Shah Speech On Delimitation Bill: अमित शाह ने 13 करोड़ कटे वोटों का पूरा हिसाब दिया, यहां सुनिए",
+     "title_en": "Amit Shah's speech on the Delimitation Bill: Amit Shah gave the full account of the 13 crore deleted votes, listen here",
+     "outlet": "Aaj Tak (YouTube), recording of the Lok Sabha",
+     "date": "2026-12-01",
+     "url": "https://www.youtube.com/watch?v=EqXMRYqhUyM",
+     "length": "10:30",
+     "how_read": "video_details (Firecrawl youtube-com) for title, channel, exact publish time and length; the full YouTube Hindi auto-caption track with timings through Firecrawl's youtube-com video_transcript. Read as text only; on-screen graphics not seen. Auto-captions can mishear a word; quotations are copied as captioned. Only his own words are quoted; interjections by other members are left out."
     }
    ],
    "claims": [
@@ -952,6 +1085,42 @@
      "check": "The West Bengal records do not support reading the removals as infiltrators. The largest single reason entered at the draft is death; the adjudication found 27,16,393 not eligible without a published reason, and more than 22 lakh of them and others appealed.",
      "site_counts": "West Bengal: 58,20,899 left off the draft, 24,16,852 entered as dead, 32,65,719 shifted, absent or other, 1,38,328 duplicate (data/india/states.json, West Bengal row). Under adjudication 60,06,675: 32,68,119 found eligible, 27,16,393 not eligible; 22,21,118 appeals by the excluded and 16,10,311 against inclusion, 37,05,235 pending (data/westbengal/summary.json, adj).",
      "site_stops": "No published figure counts removals by citizenship. 'Not eligible' in adjudication is not a finding that a person is a foreigner, and the site says nothing about whether anyone is a citizen."
+    },
+    {
+     "piece": "as-delim",
+     "quote": "13 करोड़ का जो आंकड़ा है इसमें 2 करोड़ 80 लाख लोग ऐसे हैं जिनकी मृत्यु हो गई।",
+     "translation": "Of the figure of 13 crore, 2 crore 80 lakh are people who have died.",
+     "timestamp": "~6:49",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "The Commission's draft-roll figures by reason, summed across the states (he gives no source).",
+     "kind": "count from official data",
+     "check": "Matches. states.json total.dead is 2,79,69,558 (2.80 crore) across 31 states, out of total.removed 13,39,03,307. The 13 crore he answers is the site's total.removed: the names left off the draft rolls.",
+     "site_counts": "states.json: total.removed, total.dead, total.shares.dead (20.9 per cent).",
+     "site_stops": "The reason is the one the booth officer recorded at enumeration; the site cannot say how many recorded as dead were dead."
+    },
+    {
+     "piece": "as-delim",
+     "quote": "6 करोड़ 23 लाख लोग ऐसे हैं जो कोई दिल्ली से अहमदाबाद गया, कोई मुंबई से बेंगलुरु गया ... स्थाई शिफ्टिंग है मान्यवर। ... तो ये 6.30 6 करोड़ 30 लाख कटे नहीं है। इनका बूथ बदला है।",
+     "translation": "6 crore 23 lakh are people who went from Delhi to Ahmedabad, or Mumbai to Bengaluru ... it is permanent shifting, Sir. ... So these 6.30, 6 crore 30 lakh, have not been cut. Their booth has changed.",
+     "timestamp": "~7:10",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "Commission figures for 'permanently shifted' (he gives both 6.23 and 6.30 crore in the same passage).",
+     "kind": "framing",
+     "check": "The site does not split 'permanently shifted' from 'absent' nationally: states.json total.shifted_absent_other is 9,56,35,923, which his 6.30 crore plus 3.01 crore (9.31 crore) falls about 25 lakh short of. 'Not cut, booth changed' is not what the rolls show: these names were taken off the roll of the place they left, and they reach a new roll only if the person applies there on Form 6 or Form 8. states.json final shows that across the 25 states with a final roll, net additions after the draft made up 13.7 per cent of the names left off (made_up_pct).",
+     "site_counts": "states.json: total.shifted_absent_other, final.removed, final.made_up_pct, final.net_after_draft.",
+     "site_stops": "The site cannot tell how many shifted electors enrolled at their new address; the Commission publishes no such match."
+    },
+    {
+     "piece": "as-delim",
+     "quote": "3 करोड़ 1 लाख लोग ऐसे थे जो अपना दावा लेकर आए ही नहीं, पाए ही नहीं गए। ... और 1 करोड़ 2 लाख लोग डुप्लीकेट रजिस्ट्रेशन।",
+     "translation": "3 crore 1 lakh people never came with their claim and were not found. ... And 1 crore 2 lakh were duplicate registrations.",
+     "timestamp": "~7:35",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "Commission figures for 'absent' and 'duplicate' (no source given).",
+     "kind": "count from official data",
+     "check": "Duplicates match: states.json total.duplicate is 1,01,48,459 (1.01 crore). The 3.01 crore absent cannot be checked on its own, because the site keeps absent, shifted and other together (total.shifted_absent_other, 9.56 crore). His four parts add to about 13.13 crore against the site's 13.39 crore.",
+     "site_counts": "states.json: total.duplicate, total.shifted_absent_other, total.removed.",
+     "site_stops": "'Absent' means the enumeration form did not come back; the site cannot say who those people were, and he gives no basis for implying they are not entitled to vote."
     }
    ],
    "not_verified": [
@@ -1042,6 +1211,14 @@
      "date": "2026-11-25",
      "url": "https://www.newindianexpress.com/states/uttar-pradesh/2026/Nov/25/yogi-says-used-ai-to-gauge-alleged-deletion-of-127-cr-hindu-voters-in-up-during-sir",
      "how_read": "Fetched with curl on 26 November 2026 and read in full from the JSON-LD articleBody (datePublished 2026-11-25T17:49:17Z). No isAccessibleForFree marking and empty access fields. The paper reports his explanation in its own words and quotes none of it, so no quotation is taken from it."
+    },
+    {
+     "id": "yogi-scroll-2026-12-16",
+     "title": "Adityanath claims UP SIR shrunk Hindu votes. Data does not bear this out",
+     "outlet": "Scroll (Ayush Tiwari)",
+     "date": "2026-12-16",
+     "url": "https://scroll.in/article/1097774/adityanath-claims-up-sir-shrunk-hindu-votes-data-does-not-bear-this-out",
+     "how_read": "Full article read with a Firecrawl scrape; dated 2026-12-16 06:30 IST in the page metadata. Not paywalled. The Adityanath quotations are Scroll's, from an Aaj Tak event on 9 November (already on the page from The Indian Express) and an ABP News interview on 25 November, which Scroll links (youtu.be/-SCISSYyol4?t=156); the video itself was not watched. The piece is a fact-check: Scroll ran the November draft roll through its own name classifier."
     }
    ],
    "claims": [
@@ -1099,6 +1276,17 @@
      "site_counts": "Roll before 15,44,30,092 and final 13,39,84,792 (summary.json roll_before, final); net fall 2,04,45,300 (states.csv net_fall); Form 6 after the draft 70,69,810, press (summary.json form6). Panchayat and local body rolls against the Assembly roll, 12.58 against 10.20 crore rural, 2.38 crore apart, as the CEO gave them, and 3.45 crore in all by the paper's totals (disputes.json up-33, The Times of India, 5 November 2026).",
      "site_stops": "The site holds no count of electors by religion and none of the panchayat rolls themselves. The two rolls are kept by different bodies on different dates, and nothing published says how many people on the panchayat rolls and off the Assembly roll are eligible for it or on a roll elsewhere.",
      "timestamp": "35:42 to 36:51"
+    },
+    {
+     "piece": "yogi-scroll-2026-12-16",
+     "quote": "If you put the whole electoral roll into an AI tool, you'll know everything",
+     "relies_on": "An unnamed AI tool run over the roll, as the basis for his figure of 1.27 crore Hindu voters missing; Scroll notes the rolls do not record religion.",
+     "kind": "projection or survey",
+     "check": "The site's files record no religion for any elector, so they cannot test the 1.27 crore figure directly. What they do show: the final roll of 10 April 2026 was 13,39,84,792 (electors_final), 2,04,45,300 fewer than the roll before the SIR (net_fall), and the summary-revision draft of 17 November was 13,58,68,905, a net 18,84,113 more than April (ssr_draft.json, Uttar Pradesh). Scroll, using the same November draft, puts non-Muslims at 80.8 per cent of the roll against 80.7 per cent of the 2011 population. Scroll's figure is its own estimate from names, not an official count.",
+     "site_counts": "states.json states[Uttar Pradesh].electors_final, .net_fall; ssr_draft.json states[Uttar Pradesh].draft.electors, .draft.change",
+     "site_stops": "The site never classifies electors by religion or by name.",
+     "timestamp": null,
+     "translation": null
     }
    ]
   },
@@ -1642,6 +1830,16 @@
      "url": "https://www.youtube.com/watch?v=foEYL-ElhTc",
      "length": "1:17:01",
      "how_read": "YouTube refuses the sandbox. Title, channel (Dhruv Rathee, @dhruvrathee, UC-CSyyi47VX1lD9zyeABW3w), publication time (2026-10-22T17:44:17Z, 11:14 pm IST), length (4,621 seconds) and caption tracks (Hindi, auto-generated, the only one) from Firecrawl's youtube-com videos/video_details capability on 25 October 2026. The interview is in Hindi. Its timed Hindi auto-captions were read through Firecrawl's videos/video_transcript capability the same day (request 4b2403e8-08da-45c1-b8d9-300032b429b5, 2,062 segments), from 5:36 to 15:07, 15:01 to 18:30 and 43:44 to 53:46 in full. Read as text only; on-screen graphics and the speakers' faces not seen, so a line is given to Quraishi only where the exchange makes the speaker plain. The opening trailer repeats the West Bengal line at 0:00."
+    },
+    {
+     "id": "syq-telegraph-work-left",
+     "title": "There’s work left",
+     "title_en": null,
+     "outlet": "The Telegraph",
+     "date": "2026-12-01",
+     "url": "https://www.telegraphindia.com/opinion/theres-work-left-a-vote-lost-cannot-be-restored-prnt/cid/2192131",
+     "length": "op-ed",
+     "how_read": "Firecrawl scrape of the full op-ed; byline and date from the page's NewsArticle JSON-LD (S.Y. Quraishi, 2026-12-01)."
     }
    ],
    "claims": [
@@ -1764,6 +1962,50 @@
      "site_counts": "",
      "site_stops": "No form for deleted or left-off electors has been notified.",
      "site_files": "data/india/process.json, data/india/disputes.json"
+    },
+    {
+     "piece": "syq-telegraph-work-left",
+     "quote": "According to the figures submitted by the Election Commission of India (ECI), 27.16 lakh voters were excluded during adjudication. As many as 22.21 lakh appeals were filed seeking restoration, while another 16.10 lakh sought deletion of voters whose inclusion was challenged. Only 1,607 voters were restored in time to participate in the elections.",
+     "translation": null,
+     "relies_on": "The Commission's submissions to the Supreme Court.",
+     "kind": "count from official data",
+     "check": "All four figures match westbengal/summary.json: adj.found_not_eligible 2,716,393; adj.appeals_by_excluded 2,221,118; adj.appeals_against_inclusion 1,610,311; adj.restored_before_poll 1,607.",
+     "site_counts": "westbengal/summary.json adj.found_not_eligible, adj.appeals_by_excluded, adj.appeals_against_inclusion, adj.restored_before_poll",
+     "site_stops": "",
+     "timestamp": null
+    },
+    {
+     "piece": "syq-telegraph-work-left",
+     "quote": "If this success rate holds across all 22.21 lakh restoration appeals, the number of wrongful exclusions could exceed 20 lakh.",
+     "translation": null,
+     "relies_on": "The 93% of decided appeals reported as successful in the Supreme Court on 23 November.",
+     "kind": "projection or survey",
+     "check": "The arithmetic holds: 93% of 2,221,118 is 2,065,640. The 93% is tribunals.json t41 (Hindustan Times, 23 November); t13 gives 92.9% as of 10 September. The decided appeals are a small share (about 1.26 lakh of 38.31 lakh, adj.appeals_decided, adj.appeals_total) and, by the RTI footnote, include appeals against inclusion, so the rate may not carry over.",
+     "site_counts": "westbengal/tribunals.json t13, t41; westbengal/summary.json adj.appeals_decided, adj.appeals_total",
+     "site_stops": "The site does not project outcomes of undecided appeals.",
+     "timestamp": null
+    },
+    {
+     "piece": "syq-telegraph-work-left",
+     "quote": "Over 13 crore names were reportedly missing from draft electoral rolls across the country following the SIR.",
+     "translation": null,
+     "relies_on": "Reported national total.",
+     "kind": "count from official data",
+     "check": "Matches: states.json total.removed 133,903,307 in 31 states.",
+     "site_counts": "states.json total.removed",
+     "site_stops": "",
+     "timestamp": null
+    },
+    {
+     "piece": "syq-telegraph-work-left",
+     "quote": "Even today, we do not have comprehensive, state-wise figures of restorations.",
+     "translation": null,
+     "relies_on": "His own reading of what the Commission has published.",
+     "kind": "fact about process (documentary)",
+     "check": "Consistent with what the site can find. states.json rows give added_after_draft (claims admitted between draft and final) for states with a final roll, but these are new enrolments and restorations together; no state publishes restorations of deleted voters as a separate count.",
+     "site_counts": "states.json states[].added_after_draft, final.states",
+     "site_stops": "The site cannot separate restored voters from new ones.",
+     "timestamp": null
     }
    ],
    "strongest_points": [
@@ -2487,6 +2729,22 @@
      "date": "2026-11-23",
      "url": "https://theprint.in/india/samajwadi-party-claims-to-have-identified-1-lakh-duplicate-voters-in-up-demands-cash-reward/3106829/",
      "how_read": "ThePrint answered 403 to curl on 25 November 2026 and was read in full through Firecrawl the same day (datePublished 2026-11-23T19:50:45+05:30, PTI, Lucknow, no subscriber marker). The quote is PTI's sentence, verbatim. Hindustan Times (HT Correspondent, datePublished 2026-11-23T20:48:19+05:30, isAccessibleForFree True) was read in full from the JSON-LD articleBody with curl the same day and agrees on the memorandum, 1,73,730 polling booths, 403 constituencies, about 13.58 crore electors and the announcement of 11 November. Its examples name electors and are not carried. Disputes item up-50 carries the same quote and was read twice."
+    },
+    {
+     "id": "sp-indiatoday-2026-12-07",
+     "title": "60 lakh voters added in 19 days? UP poll body chief reacts to Akhilesh's claim",
+     "outlet": "India Today (Ashish Srivastava)",
+     "date": "2026-12-07",
+     "url": "https://www.indiatoday.in/elections/assembly/story/up-voter-revision-ceo-rejects-akhilesh-yadav-duplicate-voter-claim-3056070-2026-12-07",
+     "how_read": "Full article read with a Firecrawl scrape; dated 7 Dec 2026 18:29 IST. Akhilesh Yadav's words are quoted from his remarks in Kunda, Pratapgarh."
+    },
+    {
+     "id": "sp-ani-2026-12-10",
+     "title": "\"This isn't an investigation; it's preparation to destroy evidence of theft\": Rahul Gandhi questions ECINET probe",
+     "outlet": "ANI",
+     "date": "2026-12-10",
+     "url": "https://www.aninews.in/news/national/politics/this-isnt-an-investigation-its-preparation-to-destroy-evidence-of-theft-rahul-gandhi-questions-ecinet-probe20261210194930/",
+     "how_read": "Full article read with a Firecrawl scrape; the second half reports Akhilesh Yadav's press conference of 10 December. The report names a private voter as an example; not recorded here."
     }
    ],
    "claims": [
@@ -2509,6 +2767,28 @@
      "site_counts": "Draft of 17 November 13,58,68,905; final roll of 10 April 13,39,84,792 (ssr_draft.json). Enrolled more than once among the names left off the intensive revision's draft, 25,47,207 (summary.json).",
      "site_stops": "The Commission has published no count of duplicates on the draft of 17 November.",
      "timestamp": null
+    },
+    {
+     "piece": "sp-indiatoday-2026-12-07",
+     "quote": "Only 18 lakh voters were added in seven months, but 60 lakh voters were added in just 19 days. This is the state of the Election Commission,",
+     "relies_on": "The summary-revision draft of 17 November, and Form 6 application counts released by the CEO.",
+     "kind": "count from official data",
+     "check": "The first half matches the net change, not additions: the draft of 17 November was 18,84,113 above the final SIR roll of 10 April (ssr_draft.json draft.change); the names added and deleted were not reported. The second half counts applications, not voters added: later in the same report he says 'over 60 lakh Form 6 applications have been received', and The New Indian Express of 5 December gives the Commission's figure of 52,89,357 Form 6 applications from 17 November to 3 December. An application is not an addition until it is checked. The site holds no Form 6 count for this revision.",
+     "site_counts": "ssr_draft.json states[Uttar Pradesh].draft.change, .draft.date",
+     "site_stops": "No count of Form 6 applications or of additions in the summary revision.",
+     "timestamp": null,
+     "translation": null
+    },
+    {
+     "piece": "sp-ani-2026-12-10",
+     "quote": "More than two crore votes will be added",
+     "relies_on": "No source given; he links it to fake registrations with forged Aadhaar details.",
+     "kind": "projection or survey",
+     "check": "A forecast; the final roll is due on 4 January 2027. For scale, the UP CEO's own estimate is that 2.58 crore eligible adults are not on the roll (16.16 crore adults against 13.59 crore on the draft, NIE 5 December); the site's adult estimate gives the same gap: adults_2026 16,16,85,000 against the draft's 13,58,68,905. Two crore additions would still leave the roll below the adult population. Whether additions are genuine is what the site cannot test.",
+     "site_counts": "states.json states[Uttar Pradesh].adults_2026; ssr_draft.json states[Uttar Pradesh].draft.electors",
+     "site_stops": "The final summary-revision roll is not yet published; the site has no count of additions or of their checks.",
+     "timestamp": null,
+     "translation": null
     }
    ]
   },
@@ -2604,6 +2884,434 @@
      "check": "A judgement on the Commission, which no figure can test.",
      "site_counts": "",
      "site_stops": "",
+     "timestamp": null
+    }
+   ]
+  },
+  {
+   "id": "the-wire",
+   "name": "The Wire",
+   "role": "Digital news publication; this is its video version of a report by Aparna Bhattacharya.",
+   "role_note": "New entry. The narrator is not named in the video; the report credits Aparna Bhattacharya. The analysis is of public JavaScript files on the Commission's ECINET portal, examined by experts who asked not to be named.",
+   "site_files": [
+    "data/india/notices.json",
+    "data/india/states.json"
+   ],
+   "pieces": [
+    {
+     "id": "wire-ecinet",
+     "title": "ECI’s Bengal SIR Dashboard Used Hard-Coded Numbers Instead of Live Data, Code Analysis Finds",
+     "title_en": "",
+     "outlet": "The Wire (YouTube)",
+     "date": "2026-11-25",
+     "url": "https://www.youtube.com/watch?v=fOBez9D96t0",
+     "length": "8:06",
+     "how_read": "video_details (Firecrawl youtube-com) for title, channel, exact publish time and length; the full YouTube English auto-caption track with timings through Firecrawl's youtube-com video_transcript. Read as text only; on-screen graphics not seen. Auto-captions can mishear a word; quotations are copied as captioned. The written report at thewire.in/politics/eci-west-bengal-sir-dashboard-data was not read."
+    },
+    {
+     "id": "wire-wb-dashboard",
+     "title": "ECI’s Bengal SIR Dashboard Used Hard-Coded Numbers Instead of Live Data, Code Analysis Finds",
+     "title_en": null,
+     "outlet": "The Wire",
+     "date": "2026-11-24",
+     "url": "https://thewire.in/politics/eci-west-bengal-sir-dashboard-data",
+     "length": "article",
+     "how_read": "Firecrawl scrape of the full article (m.thewire.in page, canonical thewire.in); author and date from the page's NewsArticle JSON-LD (Aparna Bhattacharya, 2026-11-24). Code screenshots not examined."
+    },
+    {
+     "id": "wire-wb-shah",
+     "title": "‘Everyone Knows’: Bengal’s Electoral Data Contradicts Amit Shah’s SIR Dog-Whistle",
+     "title_en": null,
+     "outlet": "The Wire",
+     "date": "2026-12-03",
+     "url": "https://thewire.in/communalism/everyone-knows-bengals-electoral-data-contradicts-amit-shahs-sir-dog-whistle",
+     "length": "article",
+     "how_read": "Firecrawl scrape of the full article; author and date from JSON-LD (Aparna Bhattacharya, 2026-12-03). Charts seen only as image captions."
+    },
+    {
+     "id": "wire-up-bulk",
+     "title": "Targeted in Bulk, Rejected in Bulk: Inside Uttar Pradesh’s Voter-Deletion Drives",
+     "title_en": null,
+     "outlet": "The Wire",
+     "date": "2026-12-16",
+     "url": "https://thewire.in/government/targeted-in-bulk-rejected-in-bulk-inside-uttar-pradeshs-voter-deletion-drives",
+     "length": "article",
+     "how_read": "Firecrawl scrape of the full article (first part of a series); author and date from JSON-LD (Aparna Bhattacharya, 2026-12-16). Charts seen only as captions."
+    }
+   ],
+   "claims": [
+    {
+     "piece": "wire-ecinet",
+     "quote": "But when West Bengal is selected, the website displays a fixed figure, 94 lakh 49,132. The analysis found the number written directly into the JavaScript file used by the portal.",
+     "translation": "",
+     "timestamp": "~2:15",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "An analysis of the ECINET dashboard's public code by two computer scientists and a cybersecurity expert, unnamed.",
+     "kind": "fact about process (documentary)",
+     "check": "The site cannot see the portal's code. Its own West Bengal figure for logical discrepancies is 91.46 lakh (notices.json West Bengal discrepancy 91,46,000, the Commission's breakdown as reported on 3 January 2026), so the hard-coded 94,49,132 is about 3 lakh higher than the earlier published count.",
+     "site_counts": "notices.json West Bengal: discrepancy, no_mapping, notices.",
+     "site_stops": "The site holds no ECINET data and cannot say what the database figure was."
+    },
+    {
+     "piece": "wire-ecinet",
+     "quote": "For West Bengal, the number of notices generated is set at 1 crore 51 lakh 92,735. ... the Election Commission's own ERO net status report from February 21st recorded 1 crore 51 lakh 92,634 hearing cases. That is a difference of 101 cases.",
+     "translation": "",
+     "timestamp": "~3:16",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "The same code analysis, and an ERONET status report of 21 February 2026.",
+     "kind": "count from official data",
+     "check": "The site's West Bengal notice count is the Supreme Court's rounded 1.4 crore of 19 January 2026 (notices.json notices 1,40,00,000, rounded), equal to 19.8 per 100 on the draft. 1.52 crore by 21 February is later and larger; the site has not seen the ERONET report.",
+     "site_counts": "notices.json West Bengal: notices, per_100, date, rounded.",
+     "site_stops": "The site cannot check either 1.52 crore figure."
+    },
+    {
+     "piece": "wire-ecinet",
+     "quote": "the commission's records showed that electoral registration officers had decided 94% of hearing cases by the February 21 deadline. Yet, around a week later, 60 lakh voters were still sent to judicial officers for adjudication.",
+     "translation": "",
+     "timestamp": "~4:03",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "The Wire's earlier reporting on the Commission's hearing records.",
+     "kind": "count from official data",
+     "check": "The 60 lakh matches: states.json West Bengal withheld is 60,06,675, the electors under adjudication and not on the final roll of 28 February 2026. The 94 per cent decided is not in the site's files.",
+     "site_counts": "states.json West Bengal: withheld, final_date; final.withheld.",
+     "site_stops": "The site has no record of the share of hearings decided by 21 February."
+    },
+    {
+     "piece": "wire-wb-dashboard",
+     "quote": "For every state, the dashboard shows the figure from the Commission’s database. Except one. When West Bengal is chosen, the code shows 94,49,132, whatever the database says.",
+     "translation": null,
+     "relies_on": "ECINet's public JavaScript as fetched on 18 November 2026, examined by The Wire with three computer scientists and a cybersecurity expert who are not named.",
+     "kind": "fact about process (documentary)",
+     "check": "The site already records this report as disputes.json entry soft-67 (The Wire, 2026-11-24). The site's own count of West Bengal discrepancy cases is notices.json, West Bengal: discrepancy 9,146,000 (91.46 lakh, from the Commission's breakdown as reported on 3 January 2026), not 94,49,132; the Wire says 94,49,132 was published in February. The notices figure the Wire says the code fixes, 1,51,92,735, compares with the site's all_notices 14,000,000 (rounded, Supreme Court order of 19 January 2026). The same piece says 22,163 cases described as awaiting e-signature were recorded by the Commission as not decided; westbengal/summary.json adj.not_accounted is 22,163.",
+     "site_counts": "notices.json states[West Bengal].discrepancy, .all_notices; westbengal/summary.json adj.not_accounted; disputes.json soft-67",
+     "site_stops": "The site has not read ECINet's code or the Commission's database and cannot say what the dashboard showed or why the value is fixed; the Wire itself says the code cannot say why.",
+     "timestamp": null
+    },
+    {
+     "piece": "wire-wb-shah",
+     "quote": "In West Bengal, 30.57 lakh voters, 3.99% of the electorate, were unmapped.",
+     "translation": null,
+     "relies_on": "The Election Commission's West Bengal SIR records, as compiled by The Wire.",
+     "kind": "count from official data",
+     "check": "Consistent. notices.json, West Bengal: no_mapping 3,000,000 (rounded, from the Supreme Court order of 19 January 2026). 30.57 lakh against the roll before the revision in westbengal/summary.json pn05.before, 76,637,529, is 3.99 per cent.",
+     "site_counts": "notices.json states[West Bengal].no_mapping; westbengal/summary.json pn05.before",
+     "site_stops": "The site holds only the rounded state figure; it has no constituency counts of unmapped voters and no data on minority share by seat, so it cannot check the Wire's pattern by seat.",
+     "timestamp": null
+    },
+    {
+     "piece": "wire-wb-shah",
+     "quote": "it told the court that 38,31,429 appeals had been filed, 22,21,118 of them by voters whose names were deleted and 16,10,311 against inclusion. Only 1,26,194 had been decided.",
+     "translation": null,
+     "relies_on": "The Commission's affidavit of 16 September 2026 to the Supreme Court (I.A. No. 171298 of 2026 in W.P.(C) No. 737 of 2025) and its annexed report.",
+     "kind": "count from official data",
+     "check": "Matches exactly. westbengal/summary.json adj.appeals_total 3,831,429, adj.appeals_by_excluded 2,221,118, adj.appeals_against_inclusion 1,610,311, adj.appeals_decided 126,194; tribunals.json rows t14 and t16. The piece's next figure, 1,13,943 of 1,22,592 decisions 'Included in E-Roll' (92.9%), matches tribunals.json t13 (113,943, as of 10 September). Those decisions cover both kinds of appeal.",
+     "site_counts": "westbengal/summary.json adj.*; westbengal/tribunals.json t13, t14, t16",
+     "site_stops": "The Wire's further statement that 79.3% of appellants are Muslim rests on its reading of names; the site holds no data by religion.",
+     "timestamp": null
+    },
+    {
+     "piece": "wire-up-bulk",
+     "quote": "Of the 2,452 objections that can be traced to a name on the roll, 13 (0.5%) ended in deletion. The pattern holds across the state: bulk objections aimed mostly at Muslim names were upheld 8.6% of the time, while other bulk objections were upheld 91.7% of the time.",
+     "translation": null,
+     "relies_on": "Form 10 statutory lists of claims and objections for Tarabganj (AC 299) and the rest of Uttar Pradesh, digitised by The ECI Project (S1D Labs), joined to the SIR final roll's deletion codes; religion inferred from names.",
+     "kind": "count from official data",
+     "check": "Not checkable from the site's files. The site's Uttar Pradesh bulk-objection record has one Tarabganj row, form7_bulk.json up-tarabganj: 188 forms in one name against one booth (The Reporters' Collective, 2026-10-09). uttarpradesh/summary.json gives 268,682 Form 7s statewide during the SIR and 815,996 names removed after the draft. The same piece reports 1,78,794 officer objections in July and August 2026; form7_bulk.json up-officers holds a different figure, 87,127 forms generated in officers' names (Reporters' Collective).",
+     "site_counts": "form7_bulk.json rows up-tarabganj, up-officers; uttarpradesh/summary.json form7, removed_after",
+     "site_stops": "The site does not hold the Form 9 and Form 10 lists or any data by religion, so it cannot test the upheld rates or the Muslim shares.",
+     "timestamp": null
+    }
+   ]
+  },
+  {
+   "id": "navdeep-rinwa",
+   "name": "Navdeep Rinwa",
+   "role": "Chief Electoral Officer of Uttar Pradesh.",
+   "role_note": "Existing combined entry; this adds the CEO's own words from a full-length interview. The captions do not mark speakers; only passages that are plainly his answers are quoted.",
+   "site_files": [
+    "data/india/states.json",
+    "data/india/ssr_draft.json",
+    "data/india/form7_bulk.json"
+   ],
+   "pieces": [
+    {
+     "id": "ceoup-jawabdehi",
+     "title": "Yogi Adityanath vs ECI, UP में Hindu Vote कटने का सच क्या है? | Saurabh Dwivedi | Jawabdehi",
+     "title_en": "Yogi Adityanath vs ECI: what is the truth of Hindu votes being cut in UP?",
+     "outlet": "Indian Express Hindi (YouTube)",
+     "date": "2026-11-25",
+     "url": "https://www.youtube.com/watch?v=hQn9A4zYybI",
+     "length": "1:14:27",
+     "how_read": "video_details (Firecrawl youtube-com) for title, channel, exact publish time and length; the full YouTube Hindi auto-caption track with timings through Firecrawl's youtube-com video_transcript. Read as text only; on-screen graphics not seen. Auto-captions can mishear a word; quotations are copied as captioned. The video description's chapter list was used to find the passages; the host's questions are not quoted."
+    }
+   ],
+   "claims": [
+    {
+     "piece": "ceoup-jawabdehi",
+     "quote": "उस गणना में लगभग 2 करोड़ 89 लाख नाम या एंट्रीज हमारी वोटर लिस्ट से कटी थी। ... तब इसका यह अर्थ नहीं कि हमने वह नाम काट दिए।",
+     "translation": "In that enumeration about 2 crore 89 lakh names or entries were cut from our voter list. ... That does not mean we struck those names off.",
+     "timestamp": "~11:55",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "His office's draft roll of 6 January 2026.",
+     "kind": "count from official data",
+     "check": "Matches. states.json Uttar Pradesh removed is 2,88,74,067, draft_date 2026-01-06: 18.7 per 100 on the roll before the revision.",
+     "site_counts": "states.json Uttar Pradesh: removed, draft_date, per_100.",
+     "site_stops": "The site cannot say how many of these were eligible and still resident, which he concedes some were."
+    },
+    {
+     "piece": "ceoup-jawabdehi",
+     "quote": "मैं तो कह रहा हूं 2 करोड़ 50 लाख के आसपास नाम नहीं है और हिंदू मुस्लिम का अंदाजा आप अपने आप लगा सकते हैं।",
+     "translation": "I am saying that around 2 crore 50 lakh names are not there, and you can guess the Hindu-Muslim split for yourself.",
+     "timestamp": "~13:05",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "The gap between the projected adult population and the roll.",
+     "kind": "concession",
+     "check": "Matches the site's figures: adults_2026 for Uttar Pradesh is 16,16,85,000; the final roll of 10 April held 13,39,84,792 (gap 2.77 crore) and the summary-revision draft of 17 November 13,58,68,905 (gap 2.58 crore). Earlier in the interview he says his office has no data by religion.",
+     "site_counts": "states.json Uttar Pradesh adults_2026, electors_final; ssr_draft.json Uttar Pradesh draft.electors.",
+     "site_stops": "The site has no data on electors by religion."
+    },
+    {
+     "piece": "ceoup-jawabdehi",
+     "quote": "केवल मल्टीपल सबमिशन ऑफ फॉर्म सेवन मास अटेमप्ट फॉर मास डिलीशन केवल 4540 फॉर्म आए थे ... और उनमें से भी जो स्वीकार हुए वो 300 के आसपास हुए उनमें से भी जो गलत स्वीकार हुए जिनके नाम नहीं कटने थे वो 114 या 15 ही थे वो नाम भी जुड़ गए",
+     "translation": "Only 4,540 forms came in as multiple Form 7 submissions, attempts at mass deletion ... of those about 300 were accepted, and of those the wrongly accepted ones, names that should not have been cut, were only 114 or 115, and those names have been added back.",
+     "timestamp": "~15:27",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "His office's list of Form 7s, analysed by a news portal on 6 October (he does not name it).",
+     "kind": "count from official data",
+     "check": "Not matched by the site's records. form7_bulk.json holds 13 Uttar Pradesh rows from the press and courts, among them 544 forms at Louharipur in Shamli and 6,000 claimed in Karnalganj, and the Reporters' Collective's 87,127 forms generated in officers' names (up-officers). In February his office gave 4,336 deletions from third-party Form 7s (panels.json), which counts deletions where his 4,540 counts forms.",
+     "site_counts": "form7_bulk.json rows with state Uttar Pradesh; panels.json reporters-collective-up-ceo.",
+     "site_stops": "The site does not have the CEO's Form 7 list and cannot recount 4,540, 300 or 114."
+    },
+    {
+     "piece": "ceoup-jawabdehi",
+     "quote": "आज अगर हम देखें तो लगभग 84% ऑफ द एलिजिबल पीपल आर द नेम्स आर ऑन द इलेक्टोरल रोल ऑफ यूपी ... आज की हम स्थिति देखें उत्तर प्रदेश की तो हम यूके के आसपास हैं।",
+     "translation": "Today about 84 per cent of eligible people's names are on Uttar Pradesh's electoral roll ... Looking at Uttar Pradesh today, we are around the UK's level.",
+     "timestamp": "~21:19",
+     "timestamp_note": "from YouTube's timed auto-captions (start of the caption line), read through Firecrawl's youtube-com video_transcript; accurate to a few seconds",
+     "relies_on": "The roll against a projection of adults; international registration rates (no source named).",
+     "kind": "projection or survey",
+     "check": "Matches: the summary-revision draft of 17 November (13,58,68,905) is 84.0 per cent of the projected adults (16,16,85,000); the final roll of 10 April was 82.9 per cent. Before the revision the roll held 95.5 per cent of adults (roll_adult_pct), so the 84 per cent is a fall of about 11 points.",
+     "site_counts": "states.json Uttar Pradesh adults_2026, roll_adult_pct, draft_adult_pct (77.7), electors_final; ssr_draft.json draft.electors.",
+     "site_stops": "The site holds no figures for the US, UK or Canada and does not check the comparison."
+    }
+   ]
+  },
+  {
+   "id": "mahua-moitra",
+   "name": "Mahua Moitra",
+   "role": "Trinamool Congress MP, Krishnanagar",
+   "role_note": "",
+   "site_files": [
+    "data/westbengal/summary.json",
+    "data/india/states.json"
+   ],
+   "pieces": [
+    {
+     "id": "moitra-hindu-2026-12-07",
+     "title": "Mahua Moitra questions voting on Delimitation by MPs facing disqualification, contrasts it with SIR",
+     "outlet": "The Hindu (PTI)",
+     "date": "2026-12-07",
+     "url": "https://www.thehindu.com/news/national/mahua-moitra-questions-voting-on-delimitation-by-mps-facing-disqualification-contrasts-it-with-sir/article71785702.ece",
+     "how_read": "Full article text read with a Firecrawl scrape; the paywall did not block it. The quotation is from her post on X of 6 December as PTI gives it; the post itself was not opened."
+    }
+   ],
+   "claims": [
+    {
+     "piece": "moitra-hindu-2026-12-07",
+     "quote": "27 lakh voters pending adjudication couldn't vote in West Bengal Assembly elections, but 20 MPs pending disqualification could vote on a constitutional amendment?",
+     "relies_on": "Not stated.",
+     "kind": "count from official data",
+     "check": "The number fits a different count from the one she names. The final roll of 28 February 2026 left out 60,06,675 names under adjudication (summary.json adj.under_adjudication; states.json final.withheld). Of these, 32,68,119 were found eligible and 27,16,393 found not eligible (adj.found_eligible, adj.found_not_eligible). So 27 lakh is the number found not eligible after adjudication, not the number pending it. Their appeals then waited: of 38,31,429 appeals, 1,26,194 were decided, and only 1,607 names were restored before the poll (adj.appeals_total, adj.appeals_decided, adj.restored_before_poll).",
+     "site_counts": "westbengal/summary.json adj.under_adjudication, adj.found_eligible, adj.found_not_eligible, adj.appeals_total, adj.appeals_decided, adj.restored_before_poll; states.json final.withheld",
+     "site_stops": "The site's appeal counts are as of the dates its sources give; it does not track each appeal.",
+     "timestamp": null,
+     "translation": null
+    }
+   ]
+  },
+  {
+   "id": "scroll",
+   "name": "Scroll (Ayush Tiwari)",
+   "role": "Journalist; constituency-level analysis of Uttar Pradesh's rolls",
+   "role_note": "Bylined data analyses by Ayush Tiwari. They compare the 2024 Lok Sabha electors by assembly segment, the SIR final roll of 10 April 2026 and the special summary revision draft of 17 November 2026 (digitised by S1d Labs), and party leads in 2024.",
+   "site_files": [
+    "data/uttarpradesh/summary.json",
+    "data/uttarpradesh/analysis.json",
+    "data/uttarpradesh/raw/s1d_ac.csv",
+    "data/india/ssr_draft.json"
+   ],
+   "pieces": [
+    {
+     "id": "scroll-up-strongholds",
+     "title": "Highest deletions in BJP’s UP strongholds, new draft voter roll shows",
+     "title_en": null,
+     "outlet": "Scroll",
+     "date": "2026-11-27",
+     "url": "https://scroll.in/article/1097349/highest-deletions-in-bjps-up-strongholds-new-draft-voter-roll-shows",
+     "length": "article with three tables",
+     "how_read": "Firecrawl scrape of the full article including the two 25-seat tables; author and date from the page's JSON-LD. The map was not seen."
+    },
+    {
+     "id": "scroll-up-genz",
+     "title": "Uttar Pradesh added 12 lakh voters in six weeks. Most were Gen Z, shows EC data",
+     "title_en": null,
+     "outlet": "Scroll",
+     "date": "2026-12-09",
+     "url": "https://scroll.in/article/1097623/uttar-pradesh-added-12-lakh-voters-in-six-weeks-most-were-gen-z-shows-ec-data",
+     "length": "article",
+     "how_read": "Firecrawl scrape of the full article; author and date from JSON-LD. Two inline charts seen only as image links."
+    }
+   ],
+   "claims": [
+    {
+     "piece": "scroll-up-strongholds",
+     "quote": "Our analysis shows that of the 25 assembly constituencies that saw the largest deletions of voters, the BJP finished first in 20 during the Lok Sabha polls.",
+     "translation": null,
+     "relies_on": "2024 Lok Sabha electors by assembly segment (ECI statistical reports) against the SSR draft roll of 17 November 2026 as digitised by S1d Labs; 2024 assembly-segment leads.",
+     "kind": "count from official data",
+     "check": "Similar on the site's own measure. Comparing the 2024 roll with the SIR final roll (uttarpradesh/raw/s1d_ac.csv ge2024_entries and final_entries), 21 of the 25 seats with the largest falls were won by the BJP in 2022 and 4 by the SP (party in uttarpradesh/analysis.json margins.seats is the 2022 winner, not the 2024 lead). The site does not hold the SSR draft by seat.",
+     "site_counts": "uttarpradesh/raw/s1d_ac.csv ge2024_entries, final_entries; uttarpradesh/analysis.json margins.seats[].party",
+     "site_stops": "Scroll's net figure mixes deletions with additions after April; a net fall does not say who was removed or why, and the site does not hold 2024 segment leads.",
+     "timestamp": null
+    },
+    {
+     "piece": "scroll-up-strongholds",
+     "quote": "The electorate in Allahabad North assembly constituency saw the highest net deletion in UP in percentage terms – 34.4%. It was followed by Lucknow Cantt, the seat of deputy chief minister Brijesh Pathak, at 34.3%.",
+     "translation": null,
+     "relies_on": "As above.",
+     "kind": "count from official data",
+     "check": "Depends on which roll is compared. Against the 2024 roll the site has Allahabad North at 36.7% below on the SIR draft (393,220 to 248,748) and 28.0% below on the SIR final (283,053); Lucknow Cantt. 30.7% on the draft and 25.0% on the final. On the site's 2024-to-final measure the largest fall is Agra Cantt. at 30.1%. Scroll's 34.4% and 34.3% use the November SSR draft, which the site does not hold by seat.",
+     "site_counts": "uttarpradesh/raw/s1d_ac.csv; uttarpradesh/analysis.json margins.seats ge2024, draft_s1d",
+     "site_stops": "The site cannot reproduce the SSR-draft figures.",
+     "timestamp": null
+    },
+    {
+     "piece": "scroll-up-strongholds",
+     "quote": "The exercise, carried out by the Election Commission between November 2025 and April 2026 ended with more than 2 crore voters, or about 13.4% of the electorate, being removed from the lists.",
+     "translation": null,
+     "relies_on": "Election Commission and Uttar Pradesh CEO figures.",
+     "kind": "count from official data",
+     "check": "Close. uttarpradesh/summary.json: roll_before 154,430,092, final 133,984,792, a net fall of 20,445,300 or 13.2%. Names left off the draft were 28,874,067 (18.7 per 100, left_off and per_100), and 8,428,767 were added back before the final (net_rise).",
+     "site_counts": "uttarpradesh/summary.json roll_before, final, left_off, net_rise",
+     "site_stops": "'Removed' here is a net fall; the gross count of names left off is larger.",
+     "timestamp": null
+    },
+    {
+     "piece": "scroll-up-genz",
+     "quote": "They show that Uttar Pradesh’s voter lists grew by 18.8 lakh voters between April and November.",
+     "translation": null,
+     "relies_on": "The SIR final roll of 10 April 2026 and the SSR draft roll of 17 November 2026.",
+     "kind": "count from official data",
+     "check": "Matches. india/ssr_draft.json, Uttar Pradesh: draft.base 133,984,792 (10 April 2026), draft.electors 135,868,905 (17 November 2026), draft.change 1,884,113. Scroll's '12 lakh in six weeks' and the 72% aged 18 to 29 come from the CEO's monthly pooling reports, which the site does not hold.",
+     "site_counts": "ssr_draft.json states[Uttar Pradesh].draft.base, .electors, .change",
+     "site_stops": "The site does not hold additions by month or by age, or the Form 9 lists Scroll counted.",
+     "timestamp": null
+    }
+   ]
+  },
+  {
+   "id": "iamc",
+   "name": "Indian American Muslim Council",
+   "role": "US-based advocacy organisation; report released at a congressional briefing",
+   "role_note": "IAMC describes itself as a Washington, D.C.-based 501(c)(3) advocacy organisation representing the Indian Muslim diaspora. The report compiles figures from press reports and studies and gives a source note for each.",
+   "site_files": [
+    "data/india/states.json",
+    "data/india/margins.json",
+    "data/india/reads.json",
+    "data/uttarpradesh/analysis.json",
+    "data/westbengal/summary.json"
+   ],
+   "pieces": [
+    {
+     "id": "iamc-vanishing-voters",
+     "title": "India’s Vanishing Voters: Mass Disenfranchisement in the World’s Largest Democracy",
+     "title_en": null,
+     "outlet": "Indian American Muslim Council (report)",
+     "date": "2026-12-09",
+     "url": "https://iamc.com/wp-content/uploads/2026/12/Indias-Vanishing-Voters-IAMC-Report.pdf",
+     "length": "16-page PDF",
+     "how_read": "Downloaded the PDF with curl from IAMC's report page and read the full text with pdftotext (SHA-256 ba65886d9108e99d07815945ada9728015fa391bd76801ffce21ba47e3a3b693). Charts read as text only. Released at IAMC's congressional briefing of 8 December; page dated 9 December."
+    }
+   ],
+   "claims": [
+    {
+     "piece": "iamc-vanishing-voters",
+     "quote": "By the Election Commission’s own count, 133.9 million of the 954 million voters it examined were left off its draft lists.",
+     "translation": null,
+     "relies_on": "The Commission's national figure as reported by Outlook.",
+     "kind": "count from official data",
+     "check": "The 133.9 million matches states.json total.removed 133,903,307 (31 states). The rolls before the revision in the site's rows add to 950,883,615, a little below IAMC's 954 million; per_100 is 14.08, about one in seven as the report says. The report's state table matches the site for Uttar Pradesh (28,874,067, 18.7%), Maharashtra (20,688,487, 21.1%), Karnataka, Tamil Nadu, Gujarat, Telangana and Delhi (4,756,722, 32.8%), but its West Bengal row, 9.1 million and 11.9%, matches no single site figure: the site has 5,820,899 left off the draft (7.6 per 100) and a fall of 7,758,998 from 2024 to the election roll (westbengal/summary.json fall).",
+     "site_counts": "states.json total.removed, total.per_100, states[].removed, states[].per_100, states[].electors_before; westbengal/summary.json pn05.removed, fall",
+     "site_stops": "",
+     "timestamp": null
+    },
+    {
+     "piece": "iamc-vanishing-voters",
+     "quote": "In those four jurisdictions alone, 55 million of the 65 million people deleted were not recorded as dead.",
+     "translation": null,
+     "relies_on": "IAMC's own sum of deletions less recorded deaths for Uttar Pradesh, Maharashtra, Karnataka and Delhi.",
+     "kind": "count from official data",
+     "check": "Matches the site's arithmetic. From states.json: removed 28,874,067 + 20,688,487 + 10,796,339 + 4,756,722 = 65,115,615; dead 4,623,796 + 3,482,231 + 1,639,864 + 282,412 = 10,028,303; not dead 55,087,312. Death shares 16.0%, 16.8%, 15.2% and 5.9%, as the report gives.",
+     "site_counts": "states.json states[].removed, states[].dead",
+     "site_stops": "'Not recorded as dead' covers shifted, absent and duplicate entries; it is not a count of eligible voters wrongly removed.",
+     "timestamp": null
+    },
+    {
+     "piece": "iamc-vanishing-voters",
+     "quote": "In 1,146 of the 1,607 seats they examined, the Commission deleted more voters than the number of votes that decided the seat.",
+     "translation": null,
+     "relies_on": "IAMC's sum of eight studies that differ in method (Uttar Pradesh, Maharashtra, Bihar, West Bengal, Karnataka, Delhi, Uttarakhand, Hyderabad).",
+     "kind": "inference about effect on results",
+     "check": "Partly matches. Bihar 174 of 243 equals margins.json assembly[Bihar].over_margin. For West Bengal IAMC has 150 of 294; the site counts 139 (fall from 2024 to the 2026 election roll against 2026 margins). For Uttar Pradesh IAMC has 359 of 403; the site's measures give 371 (fall from 2024 to the final roll), 377 and 383 against 2022 margins (uttarpradesh/analysis.json margins.measured fall_over, over, nf_over). The site has no such counts for Maharashtra, Karnataka, Delhi, Uttarakhand or Hyderabad.",
+     "site_counts": "margins.json assembly[].over_margin; uttarpradesh/analysis.json margins.over, margins.measured",
+     "site_stops": "A deletion count above a margin cannot show that a result changed; IAMC's own note says so.",
+     "timestamp": null
+    },
+    {
+     "piece": "iamc-vanishing-voters",
+     "quote": "The six states that reported a count found about 1,600 suspected foreign nationals among 98.6 million voters, or roughly one in 60,000.",
+     "translation": null,
+     "relies_on": "Counts from six state election offices, as reported by Outlook (and the Hindustan Times).",
+     "kind": "count from official data",
+     "check": "Consistent with the site's reading list: reads.json carries the Hindustan Times report that six of 11 states answering gave counts, about 1,600 in all among some 9.86 crore electors (716 in Karnataka, about 500 in Kerala, 419 in Goa, and a few in others).",
+     "site_counts": "reads.json (Hindustan Times entry on suspected foreign nationals)",
+     "site_stops": "The site holds no official national count of foreigners found; the Commission has not published one.",
+     "timestamp": null
+    }
+   ]
+  },
+  {
+   "id": "prashant-bhushan",
+   "name": "Prashant Bhushan",
+   "role": "Senior Advocate, Supreme Court of India; counsel in the SIR litigation",
+   "role_note": "Spoke at IAMC's congressional briefing in Washington on 8 December 2026. His words are known only as reported by IAMC's press release and by Maktoob, which give the same account.",
+   "site_files": [
+    "data/westbengal/tribunals.json",
+    "data/westbengal/summary.json",
+    "data/india/margins.json",
+    "data/india/states.json"
+   ],
+   "pieces": [
+    {
+     "id": "iamc-briefing",
+     "title": "U.S. Congressman, USCIRF Chair Raise Alarm Over India’s SIR at Major Capitol Hill Briefing",
+     "title_en": null,
+     "outlet": "Indian American Muslim Council (press release)",
+     "date": "2026-12-09",
+     "url": "https://iamc.com/u-s-congressman-uscirf-chair-raise-alarm-over-indias-sir-at-major-capitol-hill-briefing/",
+     "length": "press release",
+     "how_read": "Firecrawl scrape of the full release. Reported speech, not a transcript; cross-read against Maktoob's report of 11 December (maktoobmedia.com post 117136), which has the same wording. The briefing itself was not watched."
+    }
+   ],
+   "claims": [
+    {
+     "piece": "iamc-briefing",
+     "quote": "Bhushan said the SIR had “helped BJP to steal two elections, Bihar and West Bengal,”",
+     "translation": null,
+     "relies_on": "No source given in the account.",
+     "kind": "inference about effect on results",
+     "check": "The site counts seats where names removed exceeded the margin: margins.json Bihar 174 of 243 (names left off or deleted, both phases) and West Bengal 139 of 294 (fall in the roll to the 2026 election). westbengal/summary.json seats_2026 gives the BJP 208 seats.",
+     "site_counts": "margins.json assembly[Bihar], assembly[West Bengal]; westbengal/summary.json over_margin, seats_2026",
+     "site_stops": "A deletion count above a margin does not show how the deleted would have voted; the site does not say any result changed.",
      "timestamp": null
     }
    ]
