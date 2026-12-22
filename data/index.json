@@ -1,7 +1,7 @@
 {
  "title": "Off the Roll: index of the published data files",
  "url": "https://offtheroll.in/data/index.json",
- "built": "2026-12-21",
+ "built": "2026-12-22",
  "licence": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -13,7 +13,7 @@
  },
  "counts": {
   "files": 470,
-  "bytes": 18028790
+  "bytes": 18054103
  },
  "files": [
   {
@@ -31,7 +31,7 @@
    "path": "data/downloads.json",
    "description": "The downloads manifest: every workbook, sheet and column, with what each holds",
    "format": "JSON",
-   "bytes": 205777,
+   "bytes": 205707,
    "keys": [
     "workbooks",
     "zip",
@@ -44,7 +44,7 @@
    "path": "data/search.json",
    "description": "Every page, constituency and district the search box finds",
    "format": "JSON",
-   "bytes": 1191700,
+   "bytes": 1196004,
    "keys": [
     "places",
     "pages",
@@ -56,7 +56,7 @@
    "path": "data/updates.json",
    "description": "What has been added, by date, as on the What's new page",
    "format": "JSON",
-   "bytes": 179800,
+   "bytes": 181167,
    "keys": [
     "note",
     "entries"
@@ -133,7 +133,7 @@
    "path": "data/andhrapradesh/summary.json",
    "description": "Andhra Pradesh: the figures its pages draw",
    "format": "JSON",
-   "bytes": 13680,
+   "bytes": 14050,
    "keys": [
     "state",
     "slug",
@@ -155,7 +155,7 @@
    "path": "data/andhrapradesh/tables.csv",
    "description": "Every Andhra Pradesh figure with its source.",
    "format": "CSV",
-   "bytes": 16290,
+   "bytes": 16498,
    "columns": [
     "table",
     "level",
@@ -4265,7 +4265,7 @@
    "path": "data/india/courts.json",
    "description": "All India: courts",
    "format": "JSON",
-   "bytes": 572545,
+   "bytes": 575206,
    "keys": [
     "matters",
     "other",
@@ -4291,7 +4291,7 @@
    "path": "data/india/disputes.csv",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source",
    "format": "CSV",
-   "bytes": 956174,
+   "bytes": 959796,
    "columns": [
     "section",
     "date",
@@ -4312,7 +4312,7 @@
    "path": "data/india/disputes.json",
    "description": "Every court case, resolution, protest, Form 7 dispute and software change on the disputes page, with its source. The same table as data/india/disputes.csv, as JSON",
    "format": "JSON",
-   "bytes": 1455594,
+   "bytes": 1460346,
    "keys": [
     "listings",
     "sections",
@@ -4352,7 +4352,7 @@
    "path": "data/india/events.json",
    "description": "Jan Sunwais, marches, protests and press conferences about the revision, with dates and sources",
    "format": "JSON",
-   "bytes": 125568,
+   "bytes": 129123,
    "keys": [
     "checked",
     "scope",
@@ -4404,7 +4404,7 @@
    "path": "data/india/final_rolls.csv",
    "description": "Each final roll set against the draft, with names added and deleted after it",
    "format": "CSV",
-   "bytes": 5077,
+   "bytes": 5103,
    "columns": [
     "state",
     "phase",
@@ -4633,7 +4633,7 @@
    "path": "data/india/process.json",
    "description": "How the revision was run: the rules as they changed, and each state's dates",
    "format": "JSON",
-   "bytes": 239029,
+   "bytes": 239046,
    "keys": [
     "as_of",
     "timeline",
@@ -4655,7 +4655,7 @@
    "path": "data/india/process_schedules.csv",
    "description": "Each state's schedule as set and as moved",
    "format": "CSV",
-   "bytes": 19635,
+   "bytes": 19652,
    "columns": [
     "state",
     "phase",
@@ -4693,7 +4693,7 @@
    "path": "data/india/reads.json",
    "description": "Further reading and viewing on the revision, with outlets, dates and summaries",
    "format": "JSON",
-   "bytes": 230646,
+   "bytes": 232596,
    "keys": [
     "groups",
     "items",
@@ -4782,7 +4782,7 @@
    "path": "data/india/states.csv",
    "description": "The names left off each state's draft roll, with the reasons each Chief Electoral Officer gave",
    "format": "CSV",
-   "bytes": 17687,
+   "bytes": 17699,
    "columns": [
     "state",
     "phase",
@@ -4834,7 +4834,7 @@
    "path": "data/india/states.json",
    "description": "The names left off each state's draft roll, with the reasons each Chief Electoral Officer gave. The same table as data/india/states.csv, as JSON",
    "format": "JSON",
-   "bytes": 94740,
+   "bytes": 94861,
    "keys": [
     "as_of",
     "adults",
@@ -7218,7 +7218,7 @@
    "path": "downloads/all-tables.zip",
    "description": "Every table as CSV in one zip file",
    "format": "ZIP",
-   "bytes": 903457,
+   "bytes": 904556,
    "licence": "CC BY 4.0"
   },
   {
@@ -7253,7 +7253,7 @@
    "path": "downloads/india-all-states.xlsx",
    "description": "All India, Excel workbook",
    "format": "Excel",
-   "bytes": 541539,
+   "bytes": 542799,
    "licence": "CC BY 4.0"
   },
   {
@@ -7281,7 +7281,7 @@
    "path": "downloads/other-states.xlsx",
    "description": "Every other state and union territory, Excel workbook",
    "format": "Excel",
-   "bytes": 83696,
+   "bytes": 83738,
    "licence": "CC BY 4.0"
   },
   {
