@@ -91,16 +91,26 @@ the primary itself.
 
 ## The final roll
 
-The final roll was published on 16 December 2026. The Chief Electoral
+The final roll was published on 22 December 2026. The Chief Electoral
 Officer's own note was not found: the office's website did not answer and its
-account on X had nothing after 4 December when they were checked on 16
-December. The figures are from The South First of 16 December
+account on X had nothing new when they were checked on 22 December. The
+figures are from The South First of 22 December
+(https://thesouthfirst.com/andhrapradesh/andhra-final-electoral-rolls-after-sir-electorate-trimmed-by-38-17-lakh-voters-9-71-lakh-votes-added/),
+which gives 3,77,45,760 general electors (1,85,03,840 men, 1,92,39,100 women
+and 2,820 third gender) and 64,299 service electors, for 3,78,10,059 in all.
+It gives 9,71,745 names added after the draft (9,62,126 through Forms 6 and 6A
+and 9,619 restored) and 3,64,167 deleted. The draft of 3,71,38,182 plus the
+names added less the names deleted equals the final roll exactly. Hindustan
+Times of 22 December
+(https://www.hindustantimes.com/india-news/eci-publishes-final-electoral-roll-in-andhra-pradesh-post-sir-with-37-81-million-voters-101797925711316.html)
+gives the same counts after the draft. Recorded `exact` and `press`.
+
+Before this the site gave 3,77,36,141 general electors from The South First of
+16 December
 (https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/),
-which NTV Telugu, TV9 Telugu, Andhra Jyothy and Oneindia Telugu repeat. It
-gives 3,77,36,141 general electors (1,84,99,305 men, 1,92,34,018 women and
-2,818 third gender) and 64,296 service electors, for 3,78,00,437 in all. It
-does not give the names added and deleted after the draft, by form, or the
-final roll by district or constituency. Recorded `net` and `press`.
+reported before the formal publication. The difference of 9,619 equals the
+number of names restored, and no report says whether the earlier figure left
+them out. See the corrections page.
 
 ## What was looked for and not found
 
