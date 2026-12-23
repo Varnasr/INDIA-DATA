@@ -5,7 +5,8 @@
  "revision": "sir",
  "dates": {
   "draft": "2026-07-31",
-  "notices": "2026-10-01"
+  "notices": "2026-10-01",
+  "final": "2026-12-22"
  },
  "figures": {
   "roll_before": {
@@ -31,6 +32,41 @@
   "duplicate": {
    "v": 204916,
    "src": "s1",
+   "press": true
+  },
+  "added_after": {
+   "v": 468631,
+   "src": "s6",
+   "press": true
+  },
+  "removed_after": {
+   "v": 298993,
+   "src": "s6",
+   "press": true
+  },
+  "net_after": {
+   "v": 169638,
+   "src": "s6",
+   "press": true
+  },
+  "final": {
+   "v": 17442265,
+   "src": "s6",
+   "press": true
+  },
+  "men_final": {
+   "v": 9259736,
+   "src": "s6",
+   "press": true
+  },
+  "women_final": {
+   "v": 8182198,
+   "src": "s6",
+   "press": true
+  },
+  "third_final": {
+   "v": 331,
+   "src": "s6",
    "press": true
   },
   "notices": {
@@ -110,6 +146,13 @@
    "url": "https://www.jagran.com/haryana/panchkula-haryana-sir-names-of-over-33-lakh-voters-will-be-deleted-political-landscape-will-change-submit-forms-by-july-24-40307718.html",
    "date": "2026-07-16",
    "primary": false
+  },
+  {
+   "id": "s6",
+   "title": "The New Indian Express, report of the Chief Electoral Officer's statement of 22 December 2026 on the final roll",
+   "url": "https://www.newindianexpress.com/india/2026/Dec/22/haryana-loses-over-32-lakh-voters-after-sir-final-electoral-roll-has-174-crore-names",
+   "date": "2026-12-22",
+   "primary": false
   }
  ],
  "notes": [
@@ -118,13 +161,14 @@
   "Absent, shifted and other reasons are counted together as shifted, absent or other. The five reasons the Chief Electoral Officer gave add exactly to the names left off.",
   "By 1 October 2026 notices had gone to 44,91,691 electors kept on the draft, and hearings were complete for 40,56,716 of them.",
   "Claims and objections closed on 30 September 2026. Under the Election Commission's revised schedule, notices were to be decided by 28 October and the final roll was due on 6 November 2026. The state government's release of 30 October 2026 says notices are now to be decided by 20 November and the final roll is due on 30 November 2026.",
-  "The state government's press releases are issued by its public relations department and are counted here as secondary, although they quote the Chief Electoral Officer's office."
+  "The state government's press releases are issued by its public relations department and are counted here as secondary, although they quote the Chief Electoral Officer's office.",
+  "The final roll was published on 22 December 2026 with 1,74,42,265 electors, 92,59,736 men, 81,82,198 women and 331 third gender. That is 1,69,638 more than the draft and 32,13,664 fewer than the roll before the revision."
  ],
  "cannot_show": [
-  "The exact number of electors on the draft roll was not found, so the draft is left out.",
+  "The draft is left out. The Chief Electoral Officer's statement on the final roll gives it as 1,72,72,627, 1,266 more than the 1,72,71,361 enumeration forms digitised that the site holds, and no source read explains the gap.",
   "No table by district or constituency of the roll before, the draft or the names left off has been published. The district figures shown are provisional counts from the middle of enumeration.",
   "The state government's release of 1 October names only the districts with the most and fewest claims, so claims by district are not shown.",
   "No split by sex of the roll before, the draft or the names left off has been published.",
-  "The final roll has not been published yet."
+  "The final roll was published as a state total with a split by sex. No figures by district or constituency were published with it."
  ]
 }
