@@ -71,3 +71,27 @@ read.
   2026, with notices decided by 20 November, per the Haryana Public Relations release of
   30 October 2026 from the Jhajjar District Election Officer
   (https://prms.prharyana.gov.in/press-release/10167).
+
+## Final roll (22 December 2026)
+
+- The New Indian Express, 22 December 2026, quoting the statement of the Chief
+  Electoral Officer, A. Sreenivas
+  (https://www.newindianexpress.com/india/2026/Dec/22/haryana-loses-over-32-lakh-voters-after-sir-final-electoral-roll-has-174-crore-names).
+  Read in full with curl, no paywall applied. Hindustan Times prints the same
+  exact figures and The Tribune gives them in lakh.
+- Final roll 1,74,42,265: men 92,59,736, women 81,82,198, third gender 331.
+  **Passes**, the sexes add exactly. The statement does not say whether
+  service electors are included.
+- The statement gives the draft as 1,72,72,627 (men 91,71,058, women
+  81,01,237, third gender 332, adds exactly) and 33,83,302 forms not
+  received, which is the roll before less that draft. This is the draft-day
+  count the section above could not find. It is 1,266 above the 1,72,71,361
+  enumeration forms digitised (Hindustan Times, 25 July), and no source read
+  explains the gap.
+- After the draft 4,68,631 added and 2,98,993 deleted. 1,72,72,627 +
+  4,68,631 − 2,98,993 = 1,74,42,265. **Passes exactly** against the
+  statement's draft.
+- Fall in the roll: 2,06,55,929 − 1,74,42,265 = 32,13,664.
+- Claims and objections ran from 31 July to 30 September (The New Indian
+  Express, Hindustan Times).
+- Not given: the final roll by district or constituency.

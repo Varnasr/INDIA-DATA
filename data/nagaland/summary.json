@@ -4,7 +4,8 @@
  "ut": false,
  "revision": "sir",
  "dates": {
-  "draft": "2026-09-20"
+  "draft": "2026-09-20",
+  "final": "2026-12-22"
  },
  "figures": {
   "roll_before": {
@@ -30,6 +31,31 @@
   "duplicate": {
    "v": 5059,
    "src": "s1"
+  },
+  "net_after": {
+   "v": 17413,
+   "src": "s3",
+   "press": true
+  },
+  "final": {
+   "v": 1216869,
+   "src": "s3",
+   "press": true
+  },
+  "men_final": {
+   "v": 602940,
+   "src": "s3",
+   "press": true
+  },
+  "women_final": {
+   "v": 613927,
+   "src": "s3",
+   "press": true
+  },
+  "third_final": {
+   "v": 2,
+   "src": "s3",
+   "press": true
   }
  },
  "reasons_complete": true,
@@ -48,6 +74,13 @@
    "url": "https://morungexpress.com/sir-in-nagaland-157-lakh-efs-uncollectable-with-house-visits-ending-sept-14",
    "date": "2026-09-13",
    "primary": false
+  },
+  {
+   "id": "s3",
+   "title": "The Morung Express, the Chief Electoral Officer, Nagaland's press note of 22 December 2026 on the final roll",
+   "url": "https://www.morungexpress.com/nagaland-sir-2026-15564-electors-deleted-29937-added",
+   "date": "2026-12-22",
+   "primary": false
   }
  ],
  "notes": [
@@ -56,12 +89,14 @@
   "The draft here is general electors. The note also counts 7,001 service electors, which brings the draft to 12,06,457.",
   "The note prints the draft by sex, but the men and women it gives add up to the roll before the revision. Those figures are left out.",
   "A district table of the Chief Electoral Officer is known only through the press. It is a status count of enumeration forms as on 13 September 2026, a day before house visits ended. It counted 1,57,451 forms that could not be collected, against 1,57,752 names left off at the draft. Its rows count forms and carry no reasons, so this page does not draw it.",
-  "The final roll was due on 22 November 2026. The press reported on 30 October 2026 that the Election Commission had moved it on 29 October to 30 November 2026, with notices to be decided by 25 November."
+  "The final roll was due on 22 November 2026. The press reported on 30 October 2026 that the Election Commission had moved it on 29 October to 30 November 2026, with notices to be decided by 25 November.",
+  "The final roll was published on 22 December 2026 with 12,16,869 electors, 6,02,940 men, 6,13,927 women and 2 third gender. That is 17,413 more than the draft and 1,40,339 fewer than the roll before the revision."
  ],
  "cannot_show": [
   "How many names were left off the draft in each district or constituency. The Chief Electoral Officer has not released district figures for the draft.",
   "Women's share of the names left off. The figures by sex in the press note do not add up.",
-  "How many electors were sent a notice. No count from the Chief Electoral Officer was found."
+  "How many electors were sent a notice by district. The press note on the final roll gives only the state count, 4,98,389 notices.",
+  "The final roll by district or constituency. The press note on the final roll gives the state total, and its additions and deletions after the draft leave 1,509 names unaccounted for."
  ],
  "id": "nl",
  "rates": {
@@ -70,6 +105,9 @@
    "dead": 18.3,
    "shifted_absent_other": 78.4,
    "duplicate": 3.2
-  }
+  },
+  "made_up_pct": 11.0,
+  "final_vs_before": -140339,
+  "women_final_pct": 50.4514
  }
 }

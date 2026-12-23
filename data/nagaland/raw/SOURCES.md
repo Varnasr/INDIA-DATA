@@ -57,3 +57,23 @@ repeats them as the draft by sex.
 - PASS: state: general + service = total, by column (men 6,73,864 + 6,883 = 6,80,747; women 6,83,344 + 118 = 6,83,462; total 11,99,456 + 7,001 = 12,06,457)
 - PASS: state: service men + women = service total
 - PASS: state: printed percentages 88.38 / 2.13 / 9.12 / 0.37 of 13,57,208 ([88.38, 2.13, 9.12, 0.37])
+
+## Final roll (22 December 2026)
+
+- The Morung Express, 22 December 2026, printing the press note of the Chief
+  Electoral Officer, Bhagyshree Banayat, with its table
+  (https://www.morungexpress.com/nagaland-sir-2026-15564-electors-deleted-29937-added).
+  Eastern Mirror reports the same figures. The note was not on
+  ceo.nagaland.gov.in on 23 December.
+- General electors 12,16,869: men 6,02,940, women 6,13,927, third gender 2.
+  Service electors 7,009 (men 6,887, women 122). Total 12,23,878. **Passes**,
+  every row and column adds.
+- Draft 11,99,456, as the site holds.
+- After the draft 31,468 added (29,937 on Form 6 and 1,531 restored of the
+  1,57,752 re-verified) and 15,564 deleted. 11,99,456 + 31,468 − 15,564 =
+  12,15,360, which is 1,509 short of the final roll. **Does not reconcile**,
+  and the press note does not account for the gap. It also records 4,639
+  corrections on Form 8 without saying whether any added a name.
+- Notices: 4,98,389 generated, and 4,84,569 of those electors kept after the
+  decisions on them.
+- Not given: the final roll by district or constituency.
