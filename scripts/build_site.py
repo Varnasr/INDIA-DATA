@@ -548,8 +548,9 @@ def shell(out, meta, content, scripts):
     # link previews: a shared page shows its title, description and its
     # place's card (assets/og, written by scripts/og_cards.mjs). Previews
     # need absolute addresses, so this is the one place the head carries
-    # the site's own; no visible text does.
-    og = CFG['url'] + 'assets/og/%s.png' % place['id']
+    # the site's own; no visible text does. A page with a card of its own
+    # names it in its "og" field (india/2026/).
+    og = CFG['url'] + 'assets/og/%s.png' % meta.get('og', place['id'])
     t, d = html.escape(meta['title']), html.escape(meta['description'])
     head_extra = ('\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="%s">\n'
                   '<meta property="og:title" content="%s">\n<meta property="og:description" content="%s">\n'

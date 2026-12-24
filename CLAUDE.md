@@ -279,3 +279,15 @@ the language links in the top bar point at the same page in each language.
 English sidebar alias must not match a language folder. Change an English
 page and change its five copies in the same commit, or the translations say
 something the English no longer does.
+
+## The revision in 2026
+
+`india/2026/` sets the year out month by month from `states.json` (drafts and
+final rolls dated in 2026), `ssr_draft.json`, the court documents in
+`courts.json` (kind `primary`) and the timeline in `process.json`, and ends on
+where each state stands, read from the latest schedule. Nothing in it is typed:
+a final roll added to `states.json` moves into its month and out of the list
+still to come. It adds no figure across states and counts no entry the site
+keeps. It has its own link-preview card, `assets/og/india-2026.png`, named by
+the `"og"` field of its page source (`build_site.py` reads it) and drawn by
+`og_cards.mjs`. The year is the `Y` constant in the page script.
