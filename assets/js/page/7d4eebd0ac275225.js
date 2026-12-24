@@ -61,7 +61,7 @@ Promise.all([SIR.json('data/india/states.json'), SIR.json('data/india/process.js
       : L('{s}. The draft roll was published on {a}, and the final roll is due on {d}.', { s: link(s), a: day(st.draft_date), d: day(m.final) })) + '</li>';
   }).join('');
   var got = G.filter(function (g) { return g.draft; });
-  document.getElementById('sSsr').innerHTML = L('Where the revision had ended, the Commission ordered a special summary revision of the roll, in {k} states and union territories. A count of its draft roll is on record for {g} of them.', { k: n(G.length), g: n(got.length) }) +
+  document.getElementById('sSsr').innerHTML = L('The Commission then ordered a special summary revision of the roll in {k} states and union territories, Assam among them. A count of its draft roll is on record for {g} of them.', { k: n(G.length), g: n(got.length) }) +
     ' <a href="../summary-revision/">' + L('The summary revision, state by state') + '</a>';
 
   // month by month
@@ -71,13 +71,19 @@ Promise.all([SIR.json('data/india/states.json'), SIR.json('data/india/process.js
   finals.forEach(function (s) { add(s.final_date, 'final', s); });
   got.forEach(function (g) { add(g.draft.date, 'ssr', g); });
   var mat = {}; C.matters.forEach(function (m) { m.items.forEach(function (i) { mat[i] = m; }); });
-  Object.keys(C.items).forEach(function (id) { var it = C.items[id]; if (it.kind === 'primary') add(it.date, 'court', { id: id, it: it }); });
+  // a court order is a primary entry whose source is the court itself; a
+  // letter between the parties and the Commission is primary and is not one
+  var isOrder = function (it) { return it.kind === 'primary' && /Court/.test(it.outlet); };
+  // court-06 is the petition entry dated 27 May 2026, the day of the Bihar
+  // judgment, which court-22 and court-23 already list, so it is left out here
+  var notOrder = { 'court-06': 1 };
+  Object.keys(C.items).forEach(function (id) { var it = C.items[id]; if (isOrder(it) && !notOrder[id]) add(it.date, 'court', { id: id, it: it }); });
   // each timeline entry has its own address on the process page, #t-<date>
   var seen = {};
   P.timeline.forEach(function (t) { var k = 't-' + t.date; seen[k] = (seen[k] || 0) + 1; add(t.date, 'order', { t: t, id: k + (seen[k] > 1 ? '-' + seen[k] : '') }); });
   var tally = function (d, f) { if (inYear(d) && months[d.slice(0, 7)]) months[d.slice(0, 7)][f]++; };
   EV.forEach(function (e) { tally(e.start, 'ev'); });
-  Object.keys(C.items).forEach(function (id) { if (C.items[id].kind !== 'primary') tally(C.items[id].date, 'rep'); });
+  Object.keys(C.items).forEach(function (id) { if (!isOrder(C.items[id])) tally(C.items[id].date, 'rep'); });
   var byDate = function (a, b) { return a < b ? -1 : a > b ? 1 : 0; };
   var keys = Object.keys(months).sort();
 
@@ -91,15 +97,17 @@ Promise.all([SIR.json('data/india/states.json'), SIR.json('data/india/process.js
       var t = L('{s} on {d}, with {e} electors.', { s: link(s.state), d: day(s.final_date), e: n(s.electors_final) });
       if (s.net_fall > 0) t += ' ' + L('The roll fell by {x} from the roll before the revision, {p} of every 100 electors on it.', { x: n(s.net_fall), p: SIR.d(s.net_fall_per_100, 1) });
       else if (s.net_fall < 0) t += ' ' + L('The roll was {x} larger than the roll before the revision.', { x: n(-s.net_fall) });
-      if (s.withheld) t += ' ' + L('{w} names were under adjudication and are not on this final roll.', { w: n(s.withheld) });
+      // the names under adjudication are inside the roll's fall, so where it fell the sentence says so
+      if (s.withheld) t += ' ' + (s.net_fall > 0 ? L('Of that fall, {w} names were under adjudication and are not on this final roll.', { w: n(s.withheld) })
+        : L('{w} names were under adjudication and are not on this final roll.', { w: n(s.withheld) }));
       return '<li>' + t + '</li>';
     })));
     if (M.ssr.length) items.push(sub(L('Draft rolls of the summary revision'), M.ssr.sort(function (a, b) { return byDate(a.draft.date, b.draft.date); }).map(function (g) {
-      return '<li>' + L('{s} on {d}, with {e} electors on the draft.', { s: E(g.state), d: day(g.draft.date), e: n(g.draft.electors) }) + (g.draft.press ? ' ' + L('The count is from a press report.') : '') + '</li>';
+      return '<li>' + L('{s} on {d}, with {e} electors on the draft.', { s: (NW[g.state] || sched[g.state]) ? link(g.state) : E(g.state), d: day(g.draft.date), e: n(g.draft.electors) }) + (g.draft.press ? ' ' + L('The count is from a press report.') : '') + '</li>';
     })));
     if (M.court.length) items.push(sub(L('Orders and judgments of the courts'), M.court.sort(function (a, b) { return byDate(a.it.date, b.it.date); }).map(function (c) {
-      var m = mat[c.id], lang = window.L && L.lang || 'en', title = m ? (lang !== 'en' && m.t && m.t[lang] ? E(m.t[lang]) : E(m.title)) : '';
-      return '<li>' + L('{court}, {d}.', { court: en(c.it.court), d: day(c.it.date) }) + ' <a href="../disputes/#d-' + E(c.id) + '">' + en(c.it.headline) + '</a>' +
+      var m = mat[c.id], lang = window.L && L.lang || 'en', title = m ? (lang !== 'en' && m.t && m.t[lang] ? E(m.t[lang]) : E(m.title.replace(/^The /, 'the '))) : '';
+      return '<li>' + L('{court}, {d}.', { court: en(c.it.court), d: day(c.it.date) }) + ' <a href="../disputes/#d-' + E(c.id) + '">' + en(c.it.headline) + '</a>.' +
         (title ? ' <span class="muted">' + L('In the matter of {t}.', { t: '<a href="../courts/#m-' + E(m.id) + '">' + title + '</a>' }) + '</span>' : '') + '</li>';
     })));
     if (M.order.length) items.push('<li><details><summary>' + L('Orders, letters and changes of dates ({k})', { k: n(M.order.length) }) + '</summary><ul>' +
@@ -108,8 +116,24 @@ Promise.all([SIR.json('data/india/states.json'), SIR.json('data/india/process.js
     if (M.rep) more.push(L('Reports of other hearings and petitions in the month are on <a href="../courts/">the court cases page</a>.'));
     if (M.ev) more.push(L('Protests, public hearings and other events on the revision in the month are on <a href="../events/">the events page</a>.'));
     var p = k.split('-');
-    return '<h3 id="m-' + k + '">' + L('{m} {y}', { m: MON[+p[1] - 1], y: p[0] }) + '</h3><ol class="nfacts">' + items.join('') + '</ol>' + (more.length ? '<p class="note">' + more.join(' ') + '</p>' : '');
+    // counts of states and of court orders in the month, shown while the month is folded
+    var cnt = L('Draft rolls {d}, final rolls {f}, orders of the courts {c}', { d: n(M.draft.length + M.ssr.length), f: n(M.final.length), c: n(M.court.length) });
+    return '<details class="month"><summary><h3 id="m-' + k + '">' + L('{m} {y}', { m: MON[+p[1] - 1], y: p[0] }) + '</h3><span class="mcount">' + cnt + '</span></summary><ol class="nfacts">' +
+      items.join('') + '</ol>' + (more.length ? '<p class="note">' + more.join(' ') + '</p>' : '') + '</details>';
   }).join('');
+  // On a wide screen every month is open. On a phone they are folded, except
+  // a month the address points at, and they follow the width when it changes.
+  var wide = matchMedia('(min-width: 720px)'), folds = [].slice.call(document.querySelectorAll('#months details.month'));
+  var fold = function () {
+    var h = SIR.hashId();
+    folds.forEach(function (d) { d.open = wide.matches || (!!h && !!d.querySelector('[id="' + h.replace(/"/g, '') + '"]')); });
+  };
+  fold();
+  if (wide.addEventListener) wide.addEventListener('change', fold); else if (wide.addListener) wide.addListener(fold);
+  addEventListener('hashchange', function () {
+    var h = SIR.hashId(), t = h && document.getElementById(h), d = t && t.closest('details.month');
+    if (d) { d.open = true; t.scrollIntoView({ block: 'start' }); }
+  });
 
   SIR.anchors && SIR.anchors();
   SIR.toc && SIR.toc();

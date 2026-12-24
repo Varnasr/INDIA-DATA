@@ -900,6 +900,19 @@ details.upigate[open]>summary{margin-bottom:.6rem}
 .nfacts details{font-size:.85rem;margin-top:.2rem}
 .nfacts blockquote{margin:.4rem 0 0;padding-left:.8rem;border-left:2px solid var(--line)}
 .nfacts>li:target{outline:2px solid var(--fill-red);outline-offset:.35rem;border-radius:2px}
+/* the year in review: one fold a month, open on a wide screen and folded on a phone */
+.months details.month{border-top:1px solid var(--line)}
+.months details.month>summary{list-style:none;cursor:pointer;padding:.55rem 0;display:block}
+.months details.month>summary::-webkit-details-marker{display:none}
+.months details.month>summary h3{display:flex;align-items:center;gap:.5rem;margin:0}
+.months details.month>summary h3::before{content:"";flex:none;width:0;height:0;border-style:solid;border-width:.35em 0 .35em .55em;border-color:transparent transparent transparent currentColor;transition:transform .2s}
+.months details.month[open]>summary h3::before{transform:rotate(90deg)}
+[dir="rtl"] .months details.month>summary h3::before{transform:scaleX(-1)}
+[dir="rtl"] .months details.month[open]>summary h3::before{transform:rotate(90deg)}
+.months details.month>summary .mcount{display:block;font-size:.85rem;color:var(--muted);margin-inline-start:1.05rem}
+.months details.month>summary:focus-visible{outline:2px solid var(--navy);outline-offset:2px;border-radius:4px}
+.months details.month>.nfacts{margin-top:.4rem}
+@media (prefers-reduced-motion:reduce){.months details.month>summary h3::before{transition:none}}
 .nref{font-size:.8em;white-space:nowrap}
 
 /* The constituencies page: the controls in the reading column, and a table
