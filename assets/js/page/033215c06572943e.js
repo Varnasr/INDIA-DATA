@@ -117,7 +117,7 @@ Promise.all([SIR.json('data/india/states.json'), SIR.json('data/india/process.js
     if (M.ev) more.push(L('Protests, public hearings and other events on the revision in the month are on <a href="../events/">the events page</a>.'));
     var p = k.split('-');
     // counts of states and of court orders in the month, shown while the month is folded
-    var cnt = L('Draft rolls {d}, final rolls {f}, orders of the courts {c}', { d: n(M.draft.length + M.ssr.length), f: n(M.final.length), c: n(M.court.length) });
+    var cnt = L('Draft rolls {d}, final rolls {f}, orders of the courts {c}', { d: n(M.draft.length), f: n(M.final.length), c: n(M.court.length) });
     return '<details class="month"><summary><h3 id="m-' + k + '">' + L('{m} {y}', { m: MON[+p[1] - 1], y: p[0] }) + '</h3><span class="mcount">' + cnt + '</span></summary><ol class="nfacts">' +
       items.join('') + '</ol>' + (more.length ? '<p class="note">' + more.join(' ') + '</p>' : '') + '</details>';
   }).join('');
