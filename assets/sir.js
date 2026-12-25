@@ -942,6 +942,14 @@
     } catch (e) { /* a count must never break the page */ }
   }
   SIR.count = count;
+  // Thumpboard, a second count kept by the owner. It is loaded only past the
+  // Do Not Track and Global Privacy Control check above, with its session
+  // storage switched off, so it keeps nothing in the browser.
+  var tb = document.createElement('script');
+  tb.async = true; tb.src = 'https://c.thumpboard.com/p.js';
+  tb.setAttribute('data-key', 'pk_673a0629cff6d67f68cbe09c8d');
+  tb.setAttribute('data-storage', 'none');
+  document.head.appendChild(tb);
   count('view', here());
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a,button');
