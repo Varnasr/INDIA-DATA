@@ -49,6 +49,10 @@ python3 -m http.server 8000
 - **Content-Security-Policy:** `script-src` has no `'unsafe-inline'`. Write page
   scripts inline in `site/pages` as before (the build moves them out) and bind
   events with `addEventListener`, never an inline handler.
+- **Thumpboard** keeps a second count. `assets/sir.js` loads `c.thumpboard.com/p.js`
+  after the Do Not Track and Global Privacy Control check, with `data-storage="none"`.
+  The Terms page's privacy section and `netlify.toml`'s `script-src` and
+  `connect-src` name it. Change all three together.
 - **Colours** live in `assets/sir.css` tokens with the dark block written twice.
   `scripts/check_contrast.py` measures them; run it when you touch colour.
 - **Every merge to `main` is a production deploy**, and a deploy costs money.

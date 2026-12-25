@@ -18,11 +18,11 @@ The site has four forms, for sharing a list or table, for supporting the work, f
 
 ## Visits
 
-The site counts visits without knowing who makes them. A page view, a chart shared or downloaded, an install or a search adds one to a tally for that day, that kind of action and that page. The tally carries no device identifier, no search words and nothing that could tie it to a person, and nothing is counted when the browser sends a Do Not Track or Global Privacy Control signal. The tables behind the tally are defined in `supabase/migrations/`.
+The site counts visits without knowing who makes them. A page view, a chart shared or downloaded, an install or a search adds one to a tally for that day, that kind of action and that page. The tally carries no device identifier, no search words and nothing that could tie it to a person, and nothing is counted when the browser sends a Do Not Track or Global Privacy Control signal. The tables behind the tally are defined in `supabase/migrations/`. A second count is kept by Thumpboard. `assets/sir.js` loads its script from c.thumpboard.com only after the Do Not Track and Global Privacy Control check, with `data-storage="none"`, so it keeps nothing in the browser. It receives the page's address and title, the browser's time zone and the ordinary request.
 
 ## Other services
 
-The Content-Security-Policy in `netlify.toml` allows only the site's own files, Chart.js from cdnjs, the fonts for Indian languages from Google Fonts and the visit tally. If a page starts loading anything from another service, add it to the policy and to the privacy section of the terms page in the same commit.
+The Content-Security-Policy in `netlify.toml` allows only the site's own files, Chart.js from cdnjs, the fonts for Indian languages from Google Fonts and the visit tally. If a page starts loading anything from another service, add it to the policy and to the privacy section of the terms page in the same commit. The policy also allows c.thumpboard.com, for Thumpboard's script and the counts it sends.
 
 ## Secrets
 
