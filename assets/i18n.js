@@ -126,7 +126,11 @@
   }
   L.apply = function (root) {
     root = root || document.body;
-    var t = tr(norm(document.title)); if (t) document.title = t;
+    // "Page | Off the Roll": the page's name is translated and the site's is
+    // kept. Older strings are keyed with ": Off the Roll" on the end.
+    var own = norm(document.title).replace(/ \| Off the Roll$/, ''), t = tr(own);
+    if (!t) { t = tr(own + ': Off the Roll'); if (t) t = t.replace(/\s*[:：|]\s*Off the Roll$/, ''); }
+    if (t) document.title = t + ' | Off the Roll';
     var md = document.querySelector('meta[name="description"]');
     if (md) { var tm = tr(norm(md.content)); if (tm) md.content = tm; }
     walk(root);

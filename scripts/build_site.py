@@ -352,10 +352,24 @@ def embed_block(out, place, root):
             '<a href="%sembed/%s/">See the chart on its own</a></p></details>' % (what, html.escape(code), root, folder))
 
 
+def bare_title(meta):
+    """The page's own name. Page sources written before December 2026 end it
+    with ': Off the Roll', which the translations are keyed on."""
+    return re.sub(r':\s*%s$' % re.escape(CFG['title']), '', meta['title'])
+
+
+def doc_title(out, meta):
+    """The title a tab, a bookmark or a search result shows: the site's name
+    and tagline on the front page, the page's name and the site's elsewhere."""
+    if out == '':
+        return '%s | %s' % (CFG['title'], CFG['tagline'])
+    return '%s | %s' % (bare_title(meta), CFG['title'])
+
+
 def cite_block(out, meta):
     """How to cite the page: built here in English, with the build's hash
     (scripts/stamp.py) and a date; sir.js puts today's date in its place."""
-    title = re.sub(r':\s*%s$' % re.escape(CFG['title']), '', meta['title'])
+    title = bare_title(meta)
     when = BF.long_date(LATEST)
     ref = ('%s. "%s." <i>%s</i>, %s. %s%s. Build <span class="cite-build"></span>, %s. Accessed <span class="cite-acc">%s</span>.'
            % (html.escape(CITE_AUTHOR), html.escape(title), html.escape(CFG['title']), html.escape(CFG['credit']), CFG['url'],
@@ -382,7 +396,7 @@ def embed_shell(out, meta, content, scripts, place, root):
         '<script src="%sassets/i18n.js"></script>\n<title>%s</title>\n<meta name="description" content="%s">\n'
         '<link rel="canonical" href="%s">\n<link rel="stylesheet" href="%sassets/sir.css">\n</head>\n'
         '<body class="embed %s" data-place="%s" data-root="%s" data-back="%s">\n%s\n<p class="emcredit" lang="en" dir="ltr" data-no-i18n>@@CREDIT@@</p>\n%s\n</body>\n</html>\n'
-    ) % (root, html.escape(meta['title'], quote=False), html.escape(meta['description']), back, root,
+    ) % (root, html.escape(doc_title(out, meta), quote=False), html.escape(meta['description']), back, root,
          place.get('class', place['id']), place['id'], root, back, content, scripts)
     page = page.replace('@@CREDIT@@', CREDIT_LINE)
     return i18n_files(out, page)
@@ -550,7 +564,7 @@ def shell(out, meta, content, scripts):
     # need absolute addresses, so this is the one place the head carries
     # the site's own; no visible text does.
     og = CFG['url'] + 'assets/og/%s.png' % place['id']
-    t, d = html.escape(meta['title']), html.escape(meta['description'])
+    t, d = html.escape(doc_title(out, meta) if out == '' else bare_title(meta)), html.escape(meta['description'])
     head_extra = ('\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="%s">\n'
                   '<meta property="og:title" content="%s">\n<meta property="og:description" content="%s">\n'
                   '<meta property="og:url" content="%s%s">\n<meta property="og:image" content="%s">\n'
@@ -590,7 +604,7 @@ def shell(out, meta, content, scripts):
         '<link rel="apple-touch-icon" href="%sassets/app/apple-touch-icon.png">\n<link rel="stylesheet" href="%sassets/sir.css">%s\n</head>\n'
         '<body class="%s" data-place="%s" data-root="%s"%s>\n%s%s%s\n%s\n%s\n'
         '<script src="%sassets/dyslexia-font.js" data-accent="var(--fill-red)" data-radius="10px" defer></script>\n</body>\n</html>\n'
-    ) % (root, html.escape(meta['title'], quote=False), html.escape(meta['description']), favicon(place['color']), root, root, root, head_extra,
+    ) % (root, html.escape(doc_title(out, meta), quote=False), html.escape(meta['description']), favicon(place['color']), root, root, root, head_extra,
          cls, place['id'], root, ''.join(' %s="%s"' % (k, html.escape(v)) for k, v in sorted(meta.get('body', {}).items())),
          header, nav, content, footer, scripts, root)
     return i18n_files(out, page)
@@ -655,12 +669,12 @@ def ldjson(out, meta, place):
     if out == '':
         d = dict(site, **{'@context': 'https://schema.org', 'description': meta['description']})
     else:
-        d = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': meta['title'], 'description': meta['description'],
+        d = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': bare_title(meta), 'description': meta['description'],
              'url': url, 'inLanguage': 'en-IN', 'isPartOf': site, 'publisher': pub}
         csvs = [x for x in place.get('downloads', []) if x[0].endswith('.csv')]
         first = (place.get('pages') or [[None]])[0][0]
         if csvs and out == first:
-            d = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': meta['title'], 'description': meta['description'],
+            d = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': bare_title(meta), 'description': meta['description'],
                  'url': url, 'inLanguage': 'en-IN', 'isAccessibleForFree': True, 'creator': pub, 'publisher': pub,
                  'license': 'https://creativecommons.org/licenses/by/4.0/', 'spatialCoverage': 'India',
                  'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'name': x[1],
