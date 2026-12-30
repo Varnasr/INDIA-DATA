@@ -31,6 +31,27 @@ is the CEO's as reported in the press, and is marked primary=false.
 | toi_2026-10-01_claims_bulletin.txt | Times of India (Ranchi), "officials rush to resolve 11.8 lakh claims", citing the CEO's SIR bulletin | 1 Oct 2026 | curl | Forms 6, 6A, 7, 8 received to 30 Sep; last-day district intake |
 | pioneer_2026-09-29_claims.txt | The Pioneer (PTI), "claims and objections deadline ends on September 30" | 29 Sep 2026 | curl | Forms to 28 Sep (rounded), draft by sex (rounded, third gender 260) |
 
+## The final roll, 29 December 2026
+
+- PTI, 29 December 2026,
+  https://www.ptinews.com/story/national/jharkhand-final-electoral-roll-lists-2-30-crore-voters-45-28-lakh-names-deleted/4407665,
+  and India Today the same day,
+  https://www.indiatoday.in/india/story/jharkhand-sir-voter-list-34-lakh-names-dropped-10-67-lakh-new-voters-added-3071178-2026-12-29,
+  both reporting the Chief Electoral Officer's press conference of that day.
+  The Chief Electoral Officer's site and press-note page could not be reached.
+  PTI's free text gives the total and the figures by sex. India Today, read
+  in full, gives the rest and is the address recorded in final.csv.
+- Gives: 2,30,00,244 general electors and 44,135 service electors (2,30,44,379
+  in all); 10,67,211 added after the draft; 59,53,909 electors sent notices, of
+  whom 1,66,616 were found ineligible and deleted; 45,28,603 deleted in all,
+  which is the 43,61,987 left off plus those 1,66,616; men 1,17,04,143, women
+  1,13,39,936 and third gender 300, which add to the roll with service electors.
+- Does not give: the final roll by district or constituency, or the general
+  roll by sex.
+- Check: draft 2,21,01,249 + 10,67,211 − 1,66,616 = 2,30,01,844, which is
+  1,600 more than the 2,30,00,244 general electors. Recorded as reported
+  (`no` in final.csv).
+
 ## Checks
 
 - roll_before less draft equals left_off: 2,64,63,236 − 2,21,01,249 =
@@ -58,6 +79,6 @@ is the CEO's as reported in the press, and is marked primary=false.
 - No district or assembly constituency table of the roll before, the draft or
   the names left off, from the CEO or in the press.
 - No split of the names left off by sex.
-- The final roll (due 19 October 2026) is not yet out.
+- The final roll by district or constituency, and the general roll by sex.
 - Claims and objections admitted (as opposed to received), and notices by
   district.

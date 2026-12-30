@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-29",
  "adults": {
   "states": 19,
   "rho_rate": 0.0465,
@@ -1051,17 +1051,17 @@
   "Tripura"
  ],
  "after_draft": {
-  "states": 26,
-  "removed": 4362516
+  "states": 27,
+  "removed": 4529132
  },
  "final": {
-  "states": 28,
-  "removed": 104096111,
-  "net_after_draft": 13536999,
+  "states": 29,
+  "removed": 108458098,
+  "net_after_draft": 14435994,
   "withheld": 6006675,
   "gross": 21,
-  "per_100": 12.8188,
-  "net_per_100": 11.1518,
+  "per_100": 12.9345,
+  "net_per_100": 11.2129,
   "shrank": [
    "West Bengal",
    "Goa",
@@ -1071,13 +1071,12 @@
   ],
   "waiting": [
    "Maharashtra",
-   "Delhi",
-   "Jharkhand"
+   "Delhi"
   ],
-  "made_up_pct": 13.0,
+  "made_up_pct": 13.3,
   "made_up_pct_ex_withheld": 18.8,
-  "net_per_100_ex_withheld": 10.4121,
-  "rho_made_up": -0.2625
+  "net_per_100_ex_withheld": 10.4965,
+  "rho_made_up": -0.2276
  },
  "states": [
   {
@@ -2291,17 +2290,21 @@
    "roll_adult_pct": 95.2,
    "draft_adult_pct": 79.5,
    "removed_pct_votes24": 25.2,
-   "removed_after_draft": null,
-   "added_after_draft": null,
+   "removed_after_draft": 166616,
+   "added_after_draft": 1067211,
    "withheld": null,
-   "electors_final": null,
-   "final_date": null,
-   "reconciles": null,
-   "net_after_draft": null,
-   "net_fall": null,
-   "net_fall_per_100": null,
-   "made_up_pct": null,
-   "final_source": null
+   "electors_final": 23000244,
+   "final_date": "2026-12-29",
+   "reconciles": "no",
+   "net_after_draft": 898995,
+   "net_fall": 3462992,
+   "net_fall_per_100": 13.086,
+   "made_up_pct": 20.6,
+   "final_source": {
+    "source": "press",
+    "url": "https://www.indiatoday.in/india/story/jharkhand-sir-voter-list-34-lakh-names-dropped-10-67-lakh-new-voters-added-3071178-2026-12-29",
+    "note": "The Chief Electoral Officer's figures at the press conference of 29 December 2026, as India Today reported them, with PTI reporting the total: 2,30,00,244 general electors and 44,135 service electors, 2,30,44,379 in all. 10,67,211 were added after the draft. 59,53,909 electors were sent notices, and 13,29,511 in the no-mapping category and 44,63,340 with logical discrepancies were found eligible. After verification, 2,19,32,880 existing general electors were found eligible and 1,66,616 ineligible and deleted. As reported, the draft plus those added less those deleted is 1,600 more than the general electors on the final roll. The figures by sex (1,17,04,143 men, 1,13,39,936 women and 300 third gender) add to the roll with service electors included. The figures are kept as reported."
+   }
   },
   {
    "state": "Haryana",
