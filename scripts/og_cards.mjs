@@ -69,6 +69,12 @@ const CARDS = [
     `${n(as.d_voters_draft)} D-voters carried onto the draft unchanged`],
 ];
 
+// a page with a card of its own (its "og" field), drawn in its place's band
+const yr = J('india/states.json').states.filter((s) => s.electors_final != null && (s.final_date || '').startsWith('2026'));
+const yd = J('india/states.json').states.filter((s) => s.removed != null && (s.draft_date || '').startsWith('2026'));
+CARDS.push(['india-2026', 'The revision in 2026', n(yr.length), 'final rolls of the Special Intensive Revision published in 2026',
+  `${n(yd.length)} draft rolls in the year, state by state and month by month`, 'india']);
+
 // The states and territories drawn by assets/statepage.js, each read from its
 // own summary (scripts/build_states.py). Their places carry the CSV download.
 const MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -98,7 +104,7 @@ body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"
 .big{font-size:112px;font-weight:800;line-height:1;color:var(--fill-red)}
 .l1{font-size:38px;line-height:1.25;margin-top:16px;max-width:1040px}
 .l2{font-size:30px;color:var(--muted);margin-top:18px}
-</style></head><body data-theme="light"><div class="band ${place[c[0]].band}"></div><div class="c">
+</style></head><body data-theme="light"><div class="band ${place[c[5] || c[0]].band}"></div><div class="c">
 <div class="k">Off the Roll</div><div class="pl"${c[1].length > 30 ? ' style="font-size:44px;margin-bottom:26px"' : ''}>${esc(c[1])}</div>
 <div class="big">${esc(c[2])}</div><div class="l1">${esc(c[3])}</div><div class="l2">${esc(c[4])}</div></div></body></html>`;
 
